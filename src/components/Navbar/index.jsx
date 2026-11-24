@@ -1,9 +1,10 @@
-import { useState, React, useEffect, useRef, useLayoutEffect } from "react";
+import { useState, React, useEffect } from "react";
 import "./style.css";
 
 import { FiSun, FiMoon, FiMenu, FiX } from "react-icons/fi";
 
 import { useConfig } from "../../contexts/config";
+import { usePillIndicator } from "../../hooks/usePillIndicator";
 
 import { HashLink } from "react-router-hash-link";
 import { useLocation } from "react-router-dom";
@@ -26,9 +27,6 @@ export default function Navbar() {
   const [activeSection, setActiveSection] = useState("hero");
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
-
-  const pillNavRef = useRef(null);
-  const pillIndicatorRef = useRef(null);
 
   const { language, setLanguage, theme, setTheme, t } = useConfig();
   const location = useLocation();
@@ -107,33 +105,19 @@ export default function Navbar() {
     return () => observer.disconnect();
   }, [location.pathname]);
 
-  useLayoutEffect(() => {
-    function updateIndicator() {
-      const nav = pillNavRef.current;
-      const indicator = pillIndicatorRef.current;
-      if (!nav || !indicator) return;
-
-      const activeLink = nav.querySelector('.pill-link[data-active="true"]');
-      if (!activeLink) {
-        indicator.style.width = "0px";
-        return;
-      }
-
-      indicator.style.width = `${activeLink.offsetWidth}px`;
-      indicator.style.transform = `translateX(${activeLink.offsetLeft}px)`;
-    }
-
-    updateIndicator();
-    window.addEventListener("resize", updateIndicator);
-
-    return () => window.removeEventListener("resize", updateIndicator);
-  }, [activeSection, location.pathname]);
-
   function isPillActive({ sectionId, to }) {
     return sectionId
       ? location.pathname === "/" && activeSection === sectionId
       : location.pathname === to;
   }
+
+  const activeLinkKey = PILL_LINKS.find(isPillActive)?.key;
+  const { indicatorRef, registerItem } = usePillIndicator(activeLinkKey, [
+    location.pathname,
+  ]);
+
+  const { indicatorRef: langIndicatorRef, registerItem: registerLangItem } =
+    usePillIndicator(language);
 
   return (
     <header>
@@ -150,17 +134,18 @@ export default function Navbar() {
             />
           </HashLink>
 
-          <div className="pill-nav" aria-label="Main" ref={pillNavRef}>
+          <div className="pill-track pill-nav" aria-label="Main">
             <span
-              className="pill-nav-indicator"
+              className="pill-indicator"
               aria-hidden="true"
-              ref={pillIndicatorRef}
+              ref={indicatorRef}
             />
             {PILL_LINKS.map((link) => (
               <HashLink
                 key={link.key}
                 to={link.to}
-                className="pill-link"
+                ref={registerItem(link.key)}
+                className="pill-item"
                 aria-current={isPillActive(link) ? "page" : undefined}
                 data-active={isPillActive(link)}
                 scroll={scrollToHash}
@@ -171,10 +156,20 @@ export default function Navbar() {
           </div>
         
           <div className="menu-wrapper">
-            <div className="language-switcher" role="group" aria-label="Language">
+            <div
+              className="pill-track language-switcher"
+              role="group"
+              aria-label="Language"
+            >
+              <span
+                className="pill-indicator"
+                aria-hidden="true"
+                ref={langIndicatorRef}
+              />
               <button
                 type="button"
-                className="lang-btn"
+                ref={registerLangItem("en")}
+                className="pill-item lang-btn"
                 data-active={language === "en"}
                 onClick={() => setLanguage("en")}
               >
@@ -182,7 +177,8 @@ export default function Navbar() {
               </button>
               <button
                 type="button"
-                className="lang-btn"
+                ref={registerLangItem("pt")}
+                className="pill-item lang-btn"
                 data-active={language === "pt"}
                 onClick={() => setLanguage("pt")}
               >
@@ -230,7 +226,7 @@ export default function Navbar() {
                 <li key={link.key}>
                   <HashLink
                     to={link.to}
-                    className="pill-link"
+                    className="pill-item"
                     aria-current={isPillActive(link) ? "page" : undefined}
                     data-active={isPillActive(link)}
                     scroll={scrollToHash}

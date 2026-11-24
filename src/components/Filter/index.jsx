@@ -1,14 +1,12 @@
 import "./style.css";
-import { useEffect, useLayoutEffect, useRef } from "react";
 import { useConfig } from "../../contexts/config";
+import { usePillIndicator } from "../../hooks/usePillIndicator";
 import { keys } from "../../locales/keys";
 import { skills } from "../../data/skills";
 import { projects } from "../../data/projects";
 
 export default function Filter({ value, onChange }) {
   const { t } = useConfig();
-  const indicatorRef = useRef(null);
-  const buttonRefs = useRef({});
 
   const chips = [
     { key: "all", label: t("projects.all"), count: projects.length },
@@ -24,39 +22,23 @@ export default function Filter({ value, onChange }) {
       .filter((chip) => chip.count > 0),
   ];
 
-  const moveIndicator = () => {
-    const indicator = indicatorRef.current;
-    const active = buttonRefs.current[value];
-    if (!indicator || !active) return;
-
-    indicator.style.width = `${active.offsetWidth}px`;
-    indicator.style.height = `${active.offsetHeight}px`;
-    indicator.style.transform = `translate(${active.offsetLeft}px, ${active.offsetTop}px)`;
-  };
-
-  useLayoutEffect(() => {
-    moveIndicator();
-  }, [value, chips.length]);
-
-  useEffect(() => {
-    window.addEventListener("resize", moveIndicator);
-    return () => window.removeEventListener("resize", moveIndicator);
-  }, [value]);
+  const { indicatorRef, registerItem } = usePillIndicator(value, [chips.length]);
 
   return (
     <div
-      className="filter"
+      className="pill-track filter"
       role="toolbar"
       aria-label={t("projects.filter-by")}
     >
-      <span className="filter-indicator" aria-hidden="true" ref={indicatorRef} />
+      <span className="pill-indicator" aria-hidden="true" ref={indicatorRef} />
 
       {chips.map((chip) => (
         <button
           key={chip.key}
           type="button"
-          ref={(el) => (buttonRefs.current[chip.key] = el)}
-          className={`filter-chip${value === chip.key ? " is-active" : ""}`}
+          ref={registerItem(chip.key)}
+          className="pill-item"
+          data-active={value === chip.key}
           aria-pressed={value === chip.key}
           onClick={() => onChange(chip.key)}
         >

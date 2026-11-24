@@ -187,13 +187,13 @@ header {
     transition: .3s;
 }
 
-.navbar ul .pill-link {
+.navbar ul .pill-item {
     display: inline-flex;
     background: var(--bg-light-strong);
     box-shadow: rgba(0, 0, 0, 0.04) 0px 1px 0px;
 }
 
-.navbar ul .pill-link[data-active="true"] {
+.navbar ul .pill-item[data-active="true"] {
     background: var(--tag-color-solid);
 }
 
@@ -293,52 +293,8 @@ header {
 }
 
 .pill-nav {
-    position: relative;
     display: none;
-    align-items: center;
-    gap: 4px;
-    padding: 5px;
-    border-radius: 999px;
-    background: var(--bg-light-strong);
-    box-shadow: rgba(0, 0, 0, 0.04) 0px 1px 0px;
     transition: background-color .4s, box-shadow .4s;
-}
-
-.pill-nav-indicator {
-    position: absolute;
-    left: 0;
-    top: 5px;
-    bottom: 5px;
-    width: 0;
-    border-radius: 999px;
-    background: var(--tag-color);
-    transition: transform .5s cubic-bezier(.2, .7, .3, 1), width .5s cubic-bezier(.2, .7, .3, 1);
-}
-
-.pill-link {
-    position: relative;
-    z-index: 1;
-    padding: 8px 16px;
-    border-radius: 999px;
-    font-family: 'Manrope', sans-serif;
-    font-weight: 600;
-    font-size: .88rem;
-    color: var(--text-secondary);
-    transition: background-color .25s, color .25s;
-    white-space: nowrap;
-}
-
-.pill-link:hover {
-    color: var(--primary-stronger);
-}
-
-.pill-link[data-active="true"] {
-    background: var(--tag-color);
-    color: var(--primary-stronger);
-}
-
-.pill-nav .pill-link[data-active="true"] {
-    background: transparent;
 }
 
 .resume-pill {
@@ -384,31 +340,14 @@ header {
 }
 
 .language-switcher {
-    display: flex;
     gap: 2px;
     padding: 4px;
-    border-radius: 999px;
-    background: var(--bg-light-strong);
-    box-shadow: rgba(0, 0, 0, 0.04) 0px 1px 0px;
 }
 
 .lang-btn {
-    appearance: none;
-    border: none;
-    cursor: pointer;
-    background: transparent;
     font-family: 'Source Code Pro', monospace;
-    font-weight: 600;
     font-size: .74rem;
     padding: 6px 10px;
-    border-radius: 999px;
-    color: var(--text-secondary);
-    transition: background-color .25s, color .25s;
-}
-
-.lang-btn[data-active="true"] {
-    background: var(--tag-color);
-    color: var(--primary-stronger);
 }
 
 .fade-menu{
