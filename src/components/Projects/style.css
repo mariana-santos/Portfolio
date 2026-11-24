@@ -2,6 +2,22 @@
     margin-bottom: 4em;
 }
 
+.projects-group{
+    margin-bottom: 2.5em;
+}
+
+.section-label{
+    font-family: 'Source Code Pro', sans-serif;
+    opacity: .6;
+    margin-bottom: 1em;
+}
+
+.coming-soon-card{
+    border: 1px dashed var(--border-color);
+    border-radius: 8px;
+    padding: 1.5em;
+}
+
 .projects-header{
     width: 100%;
     display: flex;

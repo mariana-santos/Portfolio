@@ -1,5 +1,8 @@
 export const projects = {
   title: "Projetos",
+  featured: "Destaques",
+  "more-projects": "Mais projetos",
+  "coming-soon": "Em breve",
   "know-more": "Saiba mais",
   "filter-by": "Filtrar projetos por habilidade",
   all: "Todos",
@@ -60,6 +63,24 @@ export const projects = {
       subtitle: "Aplicativo de gerenciamento de bagagens",
       description:
         '<p>Durante o <strong>Hackathon</strong> promovido pela <a href="https://www.copastur.com.br/" target="_blank" rel="noreferrer">Copastur</a> e a <a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a>, fomos desafiados a encontrar uma forma de humanizar a experiência dos viajantes de companhias aéreas.</p><p>Desse problema surgiu o <strong>Bagify</strong>: um app de gerenciamento para o usuário ter controle de suas bagagens enquanto viaja, e assim viajar sem preocupações com a segurança de seus pertences.</p>',
+    },
+  },
+
+  comingSoon: {
+    "design-system-monorepo": {
+      title: "Monorepo de design system",
+      description:
+        "Tokens, componentes e documentação compartilhados entre apps em um único monorepo.",
+    },
+    "investment-simulator": {
+      title: "Simulador de investimentos",
+      description:
+        "Compare como CDB, Tesouro Direto e fundos rendem ao longo do tempo, lado a lado.",
+    },
+    "ai-expense-report": {
+      title: "Relatório de despesas com IA",
+      description:
+        "Fotografe um recibo e deixe a IA extrair os dados e montar o relatório para você.",
     },
   },
 };

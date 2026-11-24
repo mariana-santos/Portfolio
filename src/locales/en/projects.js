@@ -1,5 +1,8 @@
 export const projects = {
   title: "Projects",
+  featured: "Featured",
+  "more-projects": "More projects",
+  "coming-soon": "Coming soon",
   "know-more": "See details",
   "filter-by": "Filter projects by skill",
   all: "All",
@@ -59,6 +62,23 @@ export const projects = {
       subtitle: "Luggage management app",
       description:
         '<p>During the <strong>Hackathon</strong> promoted by <a href="https://www.copastur.com.br/" target="_blank" rel="noreferrer">Copastur</a> and <a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a>, we were challenged to find a way to humanize the experience of airline travelers.</p><p>From this problem, <strong>Bagify</strong> was born: a baggage management app that allows users to have control over their belongings while traveling, ensuring a worry-free journey and the security of their belongings.</p>',
+    },
+  },
+
+  comingSoon: {
+    "design-system-monorepo": {
+      title: "Design system monorepo",
+      description:
+        "Tokens, components and docs shared across apps in a single monorepo.",
+    },
+    "investment-simulator": {
+      title: "Investment simulator",
+      description:
+        "Compare how CDB, Tesouro Direto and funds grow over time, side by side.",
+    },
+    "ai-expense-report": {
+      title: "AI expense report",
+      description: "Snap a receipt, let AI extract the data and build the report for you.",
     },
   },
 };

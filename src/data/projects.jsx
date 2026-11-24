@@ -224,3 +224,9 @@ export const projects = [
     ],
   },
 ];
+
+export const comingSoonProjects = [
+  { id: "design-system-monorepo" },
+  { id: "investment-simulator" },
+  { id: "ai-expense-report" },
+];
