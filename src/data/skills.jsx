@@ -50,6 +50,7 @@ export const skills = [
     id: "git",
     type: "tool",
     icon: { lib: "bi", name: "BiLogoGit", color: "#F05033" },
+    hide: true,
   },
   {
     id: "next",
@@ -65,6 +66,7 @@ export const skills = [
     id: "sql",
     type: "other",
     icon: { lib: "bs", name: "BsFillDatabaseFill", color: "#0088D3" },
+    hide: true,
   },
   {
     id: "scss",
@@ -81,11 +83,13 @@ export const skills = [
     id: "java",
     type: "language",
     icon: { lib: "img", src: javaLogo, alt: "Java" },
+    hide: true,
   },
   {
     id: "python",
     type: "language",
     icon: { lib: "img", src: pythonLogo, alt: "Python" },
+    hide: true,
   },
   {
     id: "figma",
@@ -101,6 +105,7 @@ export const skills = [
     id: "radix-ui",
     type: "library",
     icon: { lib: "si", name: "SiRadixui", color: "#007FFF" },
+    hide: true,
   },
   {
     id: "bootstrap",
