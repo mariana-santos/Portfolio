@@ -257,6 +257,9 @@ a {
 .pill-item {
   position: relative;
   z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   appearance: none;
   border: none;
   cursor: pointer;

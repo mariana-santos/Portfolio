@@ -292,7 +292,7 @@ header {
     align-items: center;
 }
 
-.pill-nav {
+.pill-track.pill-nav {
     display: none;
     transition: background-color .4s, box-shadow .4s;
 }
@@ -319,7 +319,7 @@ header {
 }
 
 @media screen and (min-width: 1025px) {
-    .pill-nav {
+    .pill-track.pill-nav {
         display: flex;
     }
 
@@ -339,12 +339,12 @@ header {
     cursor: pointer;
 }
 
-.language-switcher {
+.pill-track.language-switcher {
     gap: 2px;
     padding: 4px;
 }
 
-.lang-btn {
+.pill-item.lang-btn {
     font-family: 'Source Code Pro', monospace;
     font-size: .74rem;
     padding: 6px 10px;
