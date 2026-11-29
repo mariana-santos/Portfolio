@@ -28,19 +28,11 @@ export default function Projects({ setIsOpen, setSelected }) {
 
       <div className="wrap-projects">
         {filteredProjects.map((project) => (
-          <Card
-            setIsOpen={setIsOpen}
-            project={project}
-            setSelected={setSelected}
-            key={project.id}
-          />
+          <Card project={project} key={project.id} />
         ))}
 
         {comingSoonProjects.map((project) => (
-          <div className="coming-soon-card" key={project.id}>
-            <h3>{t(`projects.comingSoon.${project.id}.title`)}</h3>
-            <p>{t(`projects.comingSoon.${project.id}.description`)}</p>
-          </div>
+          <Card project={project} comingSoon key={project.id} />
         ))}
       </div>
 

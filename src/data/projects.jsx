@@ -130,6 +130,7 @@ export const projects = [
     github: "https://github.com/AlehSouza/Valorant-Web",
     deploy: "https://valorant-web.vercel.app/",
     video_id: "v7-2ZHXoqwM",
+    category: "personal",
     skills: [
       getSkillById("next"),
       getSkillById("typescript"),
@@ -151,6 +152,7 @@ export const projects = [
     github: "https://github.com/mariana-santos/alura-studies",
     deploy: "https://alura-studies-mariana-santos.vercel.app/",
     video_id: "9NvLtuW9PwA",
+    category: "personal",
     skills: [
       getSkillById("react"),
       getSkillById("typescript"),
@@ -165,6 +167,7 @@ export const projects = [
     deploy: "https://solar-seven.vercel.app/",
     github: "https://github.com/mariana-santos/gs1",
     video_id: "nihtg3UWumg",
+    category: "academic",
     skills: [
       getSkillById("javascript"),
       getSkillById("figma"),
@@ -179,6 +182,7 @@ export const projects = [
     deploy: "https://nutri-tips.vercel.app/",
     github: "https://github.com/mariana-santos/Nutri-Tips",
     video_id: "yguCXU8AqJM",
+    category: "personal",
     skills: [
       getSkillById("react"),
       getSkillById("javascript"),
@@ -193,6 +197,7 @@ export const projects = [
     figma:
       "https://www.figma.com/design/tyvf7T8X9Q4iEKbUC6Xqmy/Wireframe?node-id=23-2028&p=f&t=rzA5lfewKbvYaOYR-0",
     video_id: "nihtg3UWumg",
+    category: "academic",
     skills: [
       getSkillById("react-native"),
       getSkillById("javascript"),
@@ -226,7 +231,28 @@ export const projects = [
 ];
 
 export const comingSoonProjects = [
-  { id: "design-system-monorepo" },
-  { id: "investment-simulator" },
-  { id: "ai-expense-report" },
+  {
+    id: "design-system-monorepo",
+    skills: [
+      getSkillById("figma"),
+      getSkillById("react"),
+      getSkillById("typescript"),
+    ],
+  },
+  {
+    id: "investment-simulator",
+    skills: [
+      getSkillById("react"),
+      getSkillById("typescript"),
+      getSkillById("node"),
+    ],
+  },
+  {
+    id: "ai-expense-report",
+    skills: [
+      getSkillById("react-native"),
+      getSkillById("python"),
+      getSkillById("node"),
+    ],
+  },
 ];

@@ -1,48 +1,112 @@
 import "./style.css";
+import { BsStarFill, BsStars } from "react-icons/bs";
 
 import { useConfig } from "../../contexts/config";
 import { useModal } from "../../contexts/modal";
 import { keys } from "../../locales/keys";
 import ProjectDetails from "../ProjectDetails";
-import SkillsList from "../SkillsList";
+import Tooltip from "../Tooltip";
+import SkillIcon from "../Icon";
 
-export default function Card({ project, size }) {
+const MAX_VISIBLE_SKILLS = 4;
 
+export default function Card({ project, comingSoon }) {
   const { setModalData, toggleModal, setModalTitle } = useModal();
+  const { t } = useConfig();
 
   function handleClickCard() {
-    setModalData(
-      <ProjectDetails project={project} />
-    );
+    if (comingSoon) return;
 
+    setModalData(<ProjectDetails project={project} />);
     setModalTitle(project.title);
     toggleModal();
   }
 
-  const { t } = useConfig();
-
   const projectKeys = keys.project(project.id);
 
+  const title = comingSoon
+    ? t(`projects.comingSoon.${project.id}.title`)
+    : project.title;
+
+  const subtitle = comingSoon
+    ? t(`projects.comingSoon.${project.id}.description`)
+    : t(projectKeys.subtitle);
+
+  const context = comingSoon ? null : t(projectKeys.context);
+
+  const badgeType = comingSoon
+    ? "coming-soon"
+    : project.relevant
+    ? "featured"
+    : project.category ?? "personal";
+
+  const badgeLabel = t(`projects.${badgeType}`);
+
+  const visibleSkills = project.skills.slice(0, MAX_VISIBLE_SKILLS);
+  const hiddenSkillsCount = project.skills.length - visibleSkills.length;
+
   return (
-    <div className={`card size-${size ?? 'default'}`} onClick={handleClickCard}>
-      <div className="wrap-img-card">
-        <img
-          src={project.image}
-          alt={`${t("projects.video-thumbnail-alt")} ${project.title}`}
-        />
+    <article
+      className={`card ${comingSoon ? "card--placeholder" : ""}`}
+      onClick={handleClickCard}
+    >
+      <div className={`card-media ${comingSoon ? "card-media--placeholder" : ""}`}>
+        {comingSoon ? (
+          <BsStars aria-hidden="true" />
+        ) : (
+          <div className="card-window">
+            <div className="card-window-bar">
+              <span />
+              <span />
+              <span />
+            </div>
+            <div className="card-window-view">
+              <img
+                src={project.image}
+                alt={`${t("projects.video-thumbnail-alt")} ${title}`}
+              />
+            </div>
+          </div>
+        )}
+
+        <span className={`card-badge card-badge--${badgeType}`}>
+          {badgeType === "featured" && <BsStarFill aria-hidden="true" />}
+          {(badgeType === "personal" || badgeType === "academic") && (
+            <span className="card-badge-dot" />
+          )}
+          {badgeType === "coming-soon" && (
+            <span className="card-badge-pulse" />
+          )}
+          {badgeLabel}
+        </span>
+
+        {context && <span className="card-eyebrow">{context}</span>}
       </div>
 
-      {size !== 'small' && (
-        <SkillsList skills={project.skills} style="badge" max={3} keyPrefix={project.id} showTopBorder  />
-      )}
+      <div className="card-body">
+        <div className="card-row">
+          <h3>{title}</h3>
 
-      <h3>{project.title}</h3>
-      <p className="card-footer">
-        <span className="subtitle">{t(projectKeys.subtitle)}</span>
-        <span className="see-details btn-secondary btn-line">
-          {t("projects.know-more")}
-        </span>
-      </p>
-    </div>
+          <span className="card-skills">
+            {visibleSkills.map((skill) => (
+              <Tooltip
+                key={skill.id}
+                className="card-skill"
+                trigger={<SkillIcon icon={skill.icon} size={16} />}
+                content={t(keys.skill(skill.id).name)}
+              />
+            ))}
+
+            {hiddenSkillsCount > 0 && (
+              <span className="card-skill card-skill-more">
+                +{hiddenSkillsCount}
+              </span>
+            )}
+          </span>
+        </div>
+
+        <p className="card-sub">{subtitle}</p>
+      </div>
+    </article>
   );
 }

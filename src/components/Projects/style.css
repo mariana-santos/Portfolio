@@ -3,12 +3,6 @@
     margin: 0 auto 4em;
 }
 
-.coming-soon-card{
-    border: 1px dashed var(--border-color);
-    border-radius: 8px;
-    padding: 1.5em;
-}
-
 .projects-header{
     width: 100%;
     display: flex;
@@ -29,7 +23,7 @@
     display: grid;
     width: 100%;
     grid-template-columns: repeat(3, 1fr);
-    gap: 1em;
+    gap: 2em 1.4em;
     flex-wrap: wrap;
     justify-content: space-between;
 }

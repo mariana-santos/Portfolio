@@ -20,6 +20,7 @@ const skill = (id) => ({
 
 const project = (id) => ({
   subtitle: `projects.list.${id}.subtitle`,
+  context: `projects.list.${id}.context`,
   description: `projects.list.${id}.description`,
   summaryDescription: `projects.list.${id}.summary-description`,
 });
