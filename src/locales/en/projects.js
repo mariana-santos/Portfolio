@@ -1,8 +1,5 @@
 export const projects = {
   title: "Projects",
-  featured: "Featured",
-  "more-projects": "More projects",
-  "coming-soon": "Coming soon",
   "know-more": "See details",
   "filter-by": "Filter projects by skill",
   all: "All",

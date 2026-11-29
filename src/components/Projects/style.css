@@ -1,15 +1,6 @@
 #projects{
-    margin-bottom: 4em;
-}
-
-.projects-group{
-    margin-bottom: 2.5em;
-}
-
-.section-label{
-    font-family: 'Source Code Pro', sans-serif;
-    opacity: .6;
-    margin-bottom: 1em;
+    max-width: 1240px;
+    margin: 0 auto 4em;
 }
 
 .coming-soon-card{
