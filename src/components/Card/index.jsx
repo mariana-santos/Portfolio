@@ -41,8 +41,7 @@ export default function Card({ project, comingSoon }) {
 
   const badgeLabel = t(`projects.${badgeType}`);
 
-  const isMobileApp =
-    !comingSoon && project.skills.some((skill) => skill.id === "react-native");
+  const phoneScreens = comingSoon ? null : project.phoneScreens;
 
   const visibleSkills = project.skills.slice(0, MAX_VISIBLE_SKILLS);
   const hiddenSkillsCount = project.skills.length - visibleSkills.length;
@@ -55,24 +54,19 @@ export default function Card({ project, comingSoon }) {
       <div className={`card-media ${comingSoon ? "card-media--placeholder" : ""}`}>
         {comingSoon ? (
           <BsStars aria-hidden="true" />
-        ) : isMobileApp ? (
+        ) : phoneScreens ? (
           <div className="card-phones">
             <div className="card-phone card-phone--l">
-              <div
-                className="card-phone-screen"
-                style={{ backgroundImage: `url(${project.image})` }}
-              />
+              <img className="card-phone-screen" src={phoneScreens[0]} alt="" />
             </div>
             <div className="card-phone card-phone--r">
-              <div
-                className="card-phone-screen"
-                style={{ backgroundImage: `url(${project.image})` }}
-              />
+              <img className="card-phone-screen" src={phoneScreens[2]} alt="" />
             </div>
             <div className="card-phone card-phone--front">
-              <div
+              <img
                 className="card-phone-screen"
-                style={{ backgroundImage: `url(${project.image})` }}
+                src={phoneScreens[1]}
+                alt={`${t("projects.video-thumbnail-alt")} ${title}`}
               />
               <span className="card-phone-notch" />
             </div>

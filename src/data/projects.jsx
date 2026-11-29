@@ -1,6 +1,9 @@
 import { getSkillById } from "../utils/getSkillById";
 
 import refinances from "../assets/projects/refinances.webp";
+import refinancesPhone1 from "../assets/projects/refinances-phone-1.webp";
+import refinancesPhone2 from "../assets/projects/refinances-phone-2.webp";
+import refinancesPhone3 from "../assets/projects/refinances-phone-3.webp";
 import dzero from "../assets/projects/DZERO.webp";
 import investium from "../assets/projects/investium.webp";
 import raizes from "../assets/projects/raízes solidárias.webp";
@@ -8,6 +11,9 @@ import valorant from "../assets/projects/valorant web.webp";
 import aluraStudies from "../assets/projects/alura studies.webp";
 import solar from "../assets/projects/solar.webp";
 import bagify from "../assets/projects/bagify.webp";
+import bagifyPhone1 from "../assets/projects/bagify-phone-1.webp";
+import bagifyPhone2 from "../assets/projects/bagify-phone-2.webp";
+import bagifyPhone3 from "../assets/projects/bagify-phone-3.webp";
 import nutriTips from "../assets/projects/nutri tips.webp";
 
 export const projects = [
@@ -15,6 +21,7 @@ export const projects = [
     id: "refinances",
     title: "Refinances",
     image: refinances,
+    phoneScreens: [refinancesPhone1, refinancesPhone2, refinancesPhone3],
     github: "https://github.com/mariana-santos/refinances",
     figma:
       "https://www.figma.com/file/l6NjNdvmTZ3H7ttO5mG8Pz/Evoke-team-library?node-id=0%3A1",
@@ -193,6 +200,7 @@ export const projects = [
     id: "bagify",
     title: "Bagify",
     image: bagify,
+    phoneScreens: [bagifyPhone1, bagifyPhone2, bagifyPhone3],
     github: "https://github.com/mariana-santos/hackaton-copastur",
     figma:
       "https://www.figma.com/design/tyvf7T8X9Q4iEKbUC6Xqmy/Wireframe?node-id=23-2028&p=f&t=rzA5lfewKbvYaOYR-0",
