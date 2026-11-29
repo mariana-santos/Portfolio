@@ -5,7 +5,6 @@ import { useConfig } from "../../contexts/config";
 import { useModal } from "../../contexts/modal";
 import { keys } from "../../locales/keys";
 import ProjectDetails from "../ProjectDetails";
-import Tooltip from "../Tooltip";
 import SkillIcon from "../Icon";
 
 const MAX_VISIBLE_SKILLS = 4;
@@ -42,6 +41,9 @@ export default function Card({ project, comingSoon }) {
 
   const badgeLabel = t(`projects.${badgeType}`);
 
+  const isMobileApp =
+    !comingSoon && project.skills.some((skill) => skill.id === "react-native");
+
   const visibleSkills = project.skills.slice(0, MAX_VISIBLE_SKILLS);
   const hiddenSkillsCount = project.skills.length - visibleSkills.length;
 
@@ -53,6 +55,28 @@ export default function Card({ project, comingSoon }) {
       <div className={`card-media ${comingSoon ? "card-media--placeholder" : ""}`}>
         {comingSoon ? (
           <BsStars aria-hidden="true" />
+        ) : isMobileApp ? (
+          <div className="card-phones">
+            <div className="card-phone card-phone--l">
+              <div
+                className="card-phone-screen"
+                style={{ backgroundImage: `url(${project.image})` }}
+              />
+            </div>
+            <div className="card-phone card-phone--r">
+              <div
+                className="card-phone-screen"
+                style={{ backgroundImage: `url(${project.image})` }}
+              />
+            </div>
+            <div className="card-phone card-phone--front">
+              <div
+                className="card-phone-screen"
+                style={{ backgroundImage: `url(${project.image})` }}
+              />
+              <span className="card-phone-notch" />
+            </div>
+          </div>
         ) : (
           <div className="card-window">
             <div className="card-window-bar">
@@ -89,12 +113,9 @@ export default function Card({ project, comingSoon }) {
 
           <span className="card-skills">
             {visibleSkills.map((skill) => (
-              <Tooltip
-                key={skill.id}
-                className="card-skill"
-                trigger={<SkillIcon icon={skill.icon} size={16} />}
-                content={t(keys.skill(skill.id).name)}
-              />
+              <span className="card-skill" key={skill.id}>
+                <SkillIcon icon={skill.icon} size={16} />
+              </span>
             ))}
 
             {hiddenSkillsCount > 0 && (
