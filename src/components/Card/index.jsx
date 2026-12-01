@@ -4,21 +4,18 @@ import { BsStarFill } from "react-icons/bs";
 import { useConfig } from "../../contexts/config";
 import { useModal } from "../../contexts/modal";
 import { keys } from "../../locales/keys";
-import ProjectDetails from "../ProjectDetails";
 import SkillIcon from "../Icon";
 
 const MAX_VISIBLE_SKILLS = 4;
 
 export default function Card({ project, comingSoon }) {
-  const { setModalData, toggleModal, setModalTitle } = useModal();
+  const { openProject } = useModal();
   const { t } = useConfig();
 
   function handleClickCard() {
     if (comingSoon) return;
 
-    setModalData(<ProjectDetails project={project} />);
-    setModalTitle(project.title);
-    toggleModal();
+    openProject(project.id);
   }
 
   const projectKeys = keys.project(project.id);

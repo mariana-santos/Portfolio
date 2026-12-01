@@ -3,76 +3,131 @@ export const projects = {
   featured: "Destaque",
   personal: "Pessoal",
   academic: "Acadêmico",
+  professional: "Profissional",
   "coming-soon": "Em breve",
-  "know-more": "Saiba mais",
   "filter-by": "Filtrar projetos por habilidade",
   all: "Todos",
   "more-info": "Mais informações",
-  test: "Testar",
-  "other-involved": "Outras pessoas envolvidas no projeto:",
+  test: "Testar ao vivo",
+  "watch-demo": "Assistir à demonstração",
   "video-thumbnail-alt": "Thumbnail do vídeo demonstrando o projeto",
   "image-alt": "Imagem do projeto",
   "tech-logo-alt": "Logo da tecnologia",
   "figma-logo-alt": "Logo do Figma",
 
+  "meta-role": "Função",
+  "meta-year": "Ano",
+  "meta-type": "Tipo",
+  "year-tbd": "a confirmar",
+  "role-solo": "Projeto solo",
+  "role-developer": "Desenvolvedora",
+  "role-frontend": "Desenvolvedora Frontend",
+
+  "story-context-label": "// contexto",
+  "story-build-label": "// o que construímos",
+  "story-credits-label": "// feito com",
+
   list: {
     refinances: {
       subtitle: "Aplicativo de gerenciamento financeiro",
       context: "ETEC de Guaianazes",
-      description:
-        '<p>O <strong>Refinances</strong> nasceu de uma necessidade observada pelo grupo: a organização financeira. O projeto foi desenvolvido como nosso <strong>Trabalho de Conclusão de Curso</strong> na <a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">ETEC de Guaianazes</a>.</p><p>O app conta com o gerenciamento completo das finanças: entradas, saídas, contas, metas financeiras e possui uma dashboard para acompanhar os gastos por categoria.</p>',
+      story: {
+        context:
+          "Nosso grupo percebeu como é difícil para as pessoas manterem as finanças organizadas, e transformou isso no nosso Trabalho de Conclusão de Curso na ETEC de Guaianazes.",
+        build:
+          "Um app em React Native para gerenciamento financeiro completo: entradas, saídas, contas, metas financeiras e uma dashboard que acompanha os gastos por categoria.",
+        credits:
+          "David Almeida, Isabela Saori, Italo Cabral, Samuel Guerra, Phillip Anselmo, Wallace Moura",
+      },
     },
     dzero: {
       subtitle: "Biblioteca de componentes internos",
       context: "FTD Educação",
-      description:
-        '<p>Um grande problema em diversos times de desenvolvimento é a falta de padronização no código e no design em diferentes projetos. O DZERO é uma <strong>biblioteca de componentes</strong> internos desenvolvida para padronizar a interface do usuário em projetos da empresa.</p><p>Nele estruturamos um template para cada projeto futuro da empresa, criando padrões de dados e opções de interfaces <strong>robustas e customizáveis.</strong> Utilizamos a metodologia <a href="https://atomicdesign.bradfrost.com/chapter-2/" target="_blank" rel="noreferrer">Atomic Design</a> como base de estrutura da biblioteca.</p>',
+      story: {
+        context:
+          "Os times da empresa viviam recriando os mesmos padrões de interface em cada projeto, sem um padrão compartilhado de código ou design.",
+        build:
+          "Uma biblioteca de componentes interna baseada em Atomic Design, além de um template para projetos futuros que define padrões de dados e opções de interface robustas e customizáveis.",
+        credits: "Time digital da FTD",
+      },
     },
     investium: {
       subtitle:
-        "Website criado para facilitar e incentivar o investimento em IPO",
+        "Website criado para facilitar e incentivar o investimento em IPOs",
       context: "FIAP × B3",
-      description:
-        '<p>A <a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a> em parceria com a <a href="https://www.b3.com.br/pt_br/" target="_blank" rel="noreferrer">B3</a> nos desafiou a usar a tecnologia para desmistificar o investimento em <strong>IPO</strong> no Brasil.</p><p>Pensando nisso, a <strong>Investium</strong> foi criada. Uma solução para investidores iniciantes que não possuem acesso fácil às informações das IPOs, com funcionalidades como comparação de IPOs e gráficos detalhados sobre as informações financeiras das empresas.</p>',
-      "summary-description":
-        "<p>A <strong>Investium</strong> foi criada para desmistificar o investimento em <strong>IPO</strong> no Brasil, com funcionalidades como comparação de IPOs e gráficos detalhados sobre as informações financeiras das empresas. O projeto foi desenvolvido com <strong>React</strong> e <strong>Javascript</strong>.</p>",
+      story: {
+        context:
+          "A FIAP em parceria com a B3 nos desafiou a usar a tecnologia para desmistificar o investimento em IPO no Brasil.",
+        build:
+          "Um site para investidores iniciantes sem acesso fácil às informações das IPOs, com comparação de IPOs e gráficos detalhados das informações financeiras de cada empresa.",
+        credits:
+          "Nosso grupo foi selecionado para apresentar o projeto diretamente para a B3.",
+      },
     },
     "raizes-solidarias": {
       subtitle:
         "Website criado para gerenciar uma fictícia horta solidária contra a fome",
       context: "FIAP",
-      description:
-        '<p>A <a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a> nos propôs encontrar uma forma de utilizar tecnologia e inovação no problema da <strong>fome</strong>. Com isso em mente, desenvolvemos a <strong>Raízes Solidárias</strong> como um projeto de horta urbana comunitária.</p><p>Os usuários podem ser voluntários diretos e também podem doar e gerenciar a horta de forma <strong>gamificada</strong>. O valor doado é convertido em moedas virtuais para serem utilizadas na compra de sementes, adubo e fertilizantes.</p>',
+      story: {
+        context:
+          "A FIAP nos desafiou a usar tecnologia e inovação para combater a fome.",
+        build:
+          "Uma plataforma de horta urbana comunitária onde as pessoas podem ser voluntárias ou doar. As doações viram moedas virtuais usadas para comprar sementes, adubo e insumos, tornando a participação mais lúdica.",
+        credits: "Kaue Caponero, Bruna Menegatti",
+      },
     },
     "valorant-web": {
       subtitle: "Website com informações do jogo Valorant",
       context: "Com Alexandre Souza",
-      description:
-        '<p>O projeto foi criado em parceria com o <strong>Alexandre</strong>, que é um grande fã do jogo e me chamou para ajudá-lo a utilizar a <a href="https://valorant-api.com/">API da Riot Games</a> para criar um sistema web com informações sobre o game.</p><p>Além de um gerador de banner personalizável e compartilhável, no site é possível encontrar as principais informações do jogo, como agentes, mapas e armas.</p>',
+      story: {
+        context:
+          "O Alexandre, grande fã do jogo, me chamou para ajudá-lo a construir um sistema web sobre a API da Riot Games.",
+        build:
+          "Um site com as principais informações do jogo (agentes, mapas, armas e mais) além de um gerador de banner personalizável e compartilhável.",
+        credits: "Alexandre Souza",
+      },
     },
     "alura-studies": {
       subtitle: "Website para gerenciamento de estudos",
       context: "Curso da Alura",
-      description:
-        '<p>O projeto foi criado junto ao curso <strong>"React: escrevendo com Typescript"</strong> da <a href="https://www.alura.com.br/" target="_blank" rel="noreferrer">Alura</a>, uma plataforma de cursos de tecnologia.</p><p>Com ele aprendi mais sobre Typescript, CSS modules, Hooks no React e boas práticas como <strong>DRY (Don\'t repeat yourself) e SRP (Single Responsibility Principle).</strong></p>',
+      story: {
+        context: 'Criado junto ao curso "React: escrevendo com Typescript" da Alura.',
+        build:
+          "Um app de gerenciamento de estudos onde pratiquei Typescript, CSS modules e Hooks do React, além de princípios como DRY e SRP.",
+        credits: "",
+      },
     },
     solar: {
       subtitle: "Website de aluguel de carros elétricos",
       context: "FIAP",
-      description:
-        '<p>A <a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a> nos desafiou a usar a tecnologia para melhorar a mobilidade urbana no Brasil.</p><p>Pensando nisso, criamos o Solar, uma solução baseada no desenvolvimento de um website de <strong>aluguel de carros elétricos movidos a energia solar</strong>, visando a popularização do carro elétrico, sustentabilidade, otimização do trânsito, preservação da fauna e flora e redução da quantidade de carros parados.</p>',
+      story: {
+        context:
+          "A FIAP nos desafiou a usar a tecnologia para melhorar a mobilidade urbana no Brasil.",
+        build:
+          "Um website de aluguel de carros elétricos movidos a energia solar, visando popularizar o carro elétrico, promover sustentabilidade e reduzir a quantidade de carros parados.",
+        credits: "Alunos da FIAP",
+      },
     },
     "nutri-tips": {
       subtitle: "Blog de nutrição consumindo uma API externa",
       context: "Projeto pessoal",
-      description:
-        '<p>Durante o início dos meus estudos com <strong>React</strong>, construí esse projeto simples de um blog sobre nutrição com filtros.</p><p>Os dados são consumidos da API disponibilizada gratuitamente pelo <a href="https://sujeitoprogramador.com/rn-api/?api=posts" target="_blank" rel="noreferrer">Sujeito Programador</a>.</p>',
+      story: {
+        context: "Um dos meus primeiros projetos em React, feito no início dos meus estudos.",
+        build:
+          "Um blog de nutrição com filtros, consumindo posts da API gratuita do Sujeito Programador.",
+        credits: "",
+      },
     },
     bagify: {
       subtitle: "Aplicativo de gerenciamento de bagagens",
       context: "FIAP × Hackathon Copastur",
-      description:
-        '<p>Durante o <strong>Hackathon</strong> promovido pela <a href="https://www.copastur.com.br/" target="_blank" rel="noreferrer">Copastur</a> e a <a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a>, fomos desafiados a encontrar uma forma de humanizar a experiência dos viajantes de companhias aéreas.</p><p>Desse problema surgiu o <strong>Bagify</strong>: um app de gerenciamento para o usuário ter controle de suas bagagens enquanto viaja, e assim viajar sem preocupações com a segurança de seus pertences.</p>',
+      story: {
+        context:
+          "Durante um hackathon promovido pela Copastur e a FIAP, fomos desafiados a humanizar a experiência dos viajantes de companhias aéreas.",
+        build:
+          "Um app de gerenciamento de bagagens que permite aos viajantes acompanhar seus pertences para uma viagem sem preocupações.",
+        credits: "David Almeida, Juliana Gonzales, Max Fernandes, Rafael Dibe",
+      },
     },
   },
 

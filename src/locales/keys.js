@@ -21,8 +21,11 @@ const skill = (id) => ({
 const project = (id) => ({
   subtitle: `projects.list.${id}.subtitle`,
   context: `projects.list.${id}.context`,
-  description: `projects.list.${id}.description`,
-  summaryDescription: `projects.list.${id}.summary-description`,
+  story: {
+    context: `projects.list.${id}.story.context`,
+    build: `projects.list.${id}.story.build`,
+    credits: `projects.list.${id}.story.credits`,
+  },
 });
 
 const expertise = (key) => ({

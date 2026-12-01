@@ -31,6 +31,7 @@ export const projects = [
     video_id: "i9xEfPATjSk",
     params: "?start=681&autoplay=1",
     relevant: true,
+    category: "academic",
     skills: [
       getSkillById("react-native"),
       getSkillById("typescript"),
@@ -76,6 +77,7 @@ export const projects = [
     deploy:
       "https://app.souionicahml.com/public-viewer/bb848de0-57bc-11f0-898f-91106d9a2d68",
     relevant: true,
+    category: "professional",
     skills: [
       getSkillById("react"),
       getSkillById("typescript"),
@@ -95,6 +97,7 @@ export const projects = [
       "https://www.figma.com/design/UugKtNr32F4NW7UR14p5Ml/DEVZILLA?node-id=1-2&p=f&t=ReL7Qn4DE6Yp4J1D-0",
     video_id: "3nP4r-L_qqk",
     relevant: true,
+    category: "academic",
     skills: [
       getSkillById("react"),
       getSkillById("javascript"),
@@ -112,6 +115,7 @@ export const projects = [
     github: "https://github.com/mariana-santos/GS2",
     video_id: "SJV4n5QrA_Y",
     relevant: true,
+    category: "academic",
     skills: [
       getSkillById("next"),
       getSkillById("java"),
@@ -213,7 +217,6 @@ export const projects = [
       getSkillById("react-native"),
       getSkillById("javascript"),
       getSkillById("figma"),
-      getSkillById("react-native"),
       getSkillById("git"),
     ],
     team: [
