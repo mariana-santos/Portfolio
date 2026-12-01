@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cs-ill" viewBox="0 0 320 200" aria-hidden="true">
+  <style>
+    .cs-line{stroke-dasharray:400;stroke-dashoffset:400;animation:csDraw 4.5s cubic-bezier(.4,0,.2,1) infinite}
+    .cs-line.l2{animation-delay:.25s}
+    .cs-line.l3{stroke-dasharray:2 7;stroke-dashoffset:0;animation:none}
+    @keyframes csDraw{0%{stroke-dashoffset:400}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-400}}
+  </style>
+  <rect x="28" y="24" width="10" height="10" rx="5" fill="rgb(149,49,244)"/>
+  <rect x="42" y="26" width="34" height="6" rx="3" fill="#cfcdd6"/>
+  <rect x="92" y="24" width="10" height="10" rx="5" fill="#c395f2"/>
+  <rect x="106" y="26" width="34" height="6" rx="3" fill="#cfcdd6"/>
+  <rect x="156" y="24" width="10" height="10" rx="5" fill="#a9a6b3"/>
+  <rect x="170" y="26" width="34" height="6" rx="3" fill="#cfcdd6"/>
+  <path d="M28 150H292M28 118H292M28 86H292M28 54H292" stroke="#e4e1ea" stroke-width="1.5"/>
+  <path class="cs-line" d="M28 148C80 140 120 128 160 110S240 66 292 50" fill="none" stroke="rgb(149,49,244)" stroke-width="3" stroke-linecap="round"/>
+  <path class="cs-line l2" d="M28 148C90 142 140 132 190 120S260 96 292 88" fill="none" stroke="#c395f2" stroke-width="3" stroke-linecap="round"/>
+  <path class="cs-line l3" d="M28 148C100 146 170 140 230 134S280 126 292 124" fill="none" stroke="#a9a6b3" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7"/>
+  <circle cx="292" cy="50" r="5" fill="rgb(149,49,244)" stroke="#f3f1f7" stroke-width="3"/>
+  <rect x="28" y="168" width="264" height="6" rx="3" fill="#e4e1ea"/>
+  <rect x="28" y="168" width="150" height="6" rx="3" fill="rgb(149,49,244)"/>
+  <circle cx="178" cy="171" r="8" fill="#fff" stroke="rgb(149,49,244)" stroke-width="3"/>
+</svg>

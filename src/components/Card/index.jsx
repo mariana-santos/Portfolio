@@ -1,5 +1,5 @@
 import "./style.css";
-import { BsStarFill, BsStars } from "react-icons/bs";
+import { BsStarFill } from "react-icons/bs";
 
 import { useConfig } from "../../contexts/config";
 import { useModal } from "../../contexts/modal";
@@ -53,7 +53,11 @@ export default function Card({ project, comingSoon }) {
     >
       <div className={`card-media ${comingSoon ? "card-media--placeholder" : ""}`}>
         {comingSoon ? (
-          <BsStars aria-hidden="true" />
+          <img
+            className="card-media-illustration"
+            src={project.illustration}
+            alt=""
+          />
         ) : phoneScreens ? (
           <div className="card-phones">
             <div className="card-phone card-phone--l">
@@ -68,7 +72,6 @@ export default function Card({ project, comingSoon }) {
                 src={phoneScreens[1]}
                 alt={`${t("projects.video-thumbnail-alt")} ${title}`}
               />
-              <span className="card-phone-notch" />
             </div>
           </div>
         ) : (
@@ -98,7 +101,11 @@ export default function Card({ project, comingSoon }) {
           {badgeLabel}
         </span>
 
-        {context && <span className="card-eyebrow">{context}</span>}
+        {context && (
+          <span className="card-eyebrow">
+            <span className="card-eyebrow-text">{context}</span>
+          </span>
+        )}
       </div>
 
       <div className="card-body">

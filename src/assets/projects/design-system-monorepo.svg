@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cs-ill" viewBox="0 0 320 200" aria-hidden="true">
+  <style>
+    .cs-caret{animation:csCar 1s steps(1) infinite}
+    @keyframes csCar{50%{opacity:0}}
+  </style>
+  <rect x="28" y="30" width="86" height="28" rx="14" fill="rgb(149,49,244)"/>
+  <rect x="48" y="41" width="46" height="6" rx="3" fill="#fff" opacity=".85"/>
+  <rect x="124" y="30" width="86" height="28" rx="14" fill="none" stroke="rgb(149,49,244)" stroke-width="2"/>
+  <rect x="144" y="41" width="46" height="6" rx="3" fill="rgb(149,49,244)" opacity=".5"/>
+  <rect x="222" y="34" width="40" height="20" rx="10" fill="rgb(149,49,244)"/>
+  <circle cx="252" cy="44" r="7" fill="#fff"/>
+  <rect x="270" y="34" width="22" height="20" rx="6" fill="#fff" stroke="#d9c8ef" stroke-width="2"/>
+  <path d="m275 44 4 4 8-8" fill="none" stroke="rgb(149,49,244)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="28" y="76" width="182" height="34" rx="10" fill="#fff" stroke="#d9c8ef" stroke-width="2"/>
+  <rect x="40" y="89" width="70" height="8" rx="4" fill="#cfcdd6"/>
+  <rect class="cs-caret" x="114" y="86" width="2" height="14" fill="rgb(149,49,244)"/>
+  <circle cx="236" cy="93" r="13" fill="#d9c8ef"/>
+  <circle cx="256" cy="93" r="13" fill="#e6dbf6" stroke="#f3f1f7" stroke-width="3"/>
+  <circle cx="276" cy="93" r="13" fill="rgb(149,49,244)" opacity=".55" stroke="#f3f1f7" stroke-width="3"/>
+  <rect x="28" y="128" width="264" height="44" rx="12" fill="#fff" stroke="#d9c8ef" stroke-width="2"/>
+  <rect x="40" y="140" width="20" height="20" rx="5" fill="rgb(117,17,212)"/>
+  <rect x="66" y="140" width="20" height="20" rx="5" fill="rgb(149,49,244)"/>
+  <rect x="92" y="140" width="20" height="20" rx="5" fill="#c395f2"/>
+  <rect x="118" y="140" width="20" height="20" rx="5" fill="#d9c8ef"/>
+  <rect x="144" y="140" width="20" height="20" rx="5" fill="#363535"/>
+  <rect x="182" y="143" width="94" height="6" rx="3" fill="#cfcdd6"/>
+  <rect x="182" y="153" width="60" height="5" rx="2.5" fill="#d9c8ef"/>
+</svg>

@@ -1,9 +1,9 @@
 import { getSkillById } from "../utils/getSkillById";
 
 import refinances from "../assets/projects/refinances.webp";
-import refinancesPhone1 from "../assets/projects/refinances-phone-1.webp";
-import refinancesPhone2 from "../assets/projects/refinances-phone-2.webp";
-import refinancesPhone3 from "../assets/projects/refinances-phone-3.webp";
+import refinancesPhone1 from "../assets/projects/refinances-phone-1.png";
+import refinancesPhone2 from "../assets/projects/refinances-phone-2.png";
+import refinancesPhone3 from "../assets/projects/refinances-phone-3.png";
 import dzero from "../assets/projects/DZERO.webp";
 import investium from "../assets/projects/investium.webp";
 import raizes from "../assets/projects/raízes solidárias.webp";
@@ -11,10 +11,13 @@ import valorant from "../assets/projects/valorant web.webp";
 import aluraStudies from "../assets/projects/alura studies.webp";
 import solar from "../assets/projects/solar.webp";
 import bagify from "../assets/projects/bagify.webp";
-import bagifyPhone1 from "../assets/projects/bagify-phone-1.webp";
-import bagifyPhone2 from "../assets/projects/bagify-phone-2.webp";
-import bagifyPhone3 from "../assets/projects/bagify-phone-3.webp";
+import bagifyPhone1 from "../assets/projects/bagify-phone-1.png";
+import bagifyPhone2 from "../assets/projects/bagify-phone-2.png";
+import bagifyPhone3 from "../assets/projects/bagify-phone-3.png";
 import nutriTips from "../assets/projects/nutri tips.webp";
+import designSystemMonorepoIllustration from "../assets/projects/design-system-monorepo.svg";
+import investmentSimulatorIllustration from "../assets/projects/investment-simulator.svg";
+import aiExpenseReportIllustration from "../assets/projects/ai-expense-report.svg";
 
 export const projects = [
   {
@@ -241,6 +244,7 @@ export const projects = [
 export const comingSoonProjects = [
   {
     id: "design-system-monorepo",
+    illustration: designSystemMonorepoIllustration,
     skills: [
       getSkillById("figma"),
       getSkillById("react"),
@@ -249,6 +253,7 @@ export const comingSoonProjects = [
   },
   {
     id: "investment-simulator",
+    illustration: investmentSimulatorIllustration,
     skills: [
       getSkillById("react"),
       getSkillById("typescript"),
@@ -257,6 +262,7 @@ export const comingSoonProjects = [
   },
   {
     id: "ai-expense-report",
+    illustration: aiExpenseReportIllustration,
     skills: [
       getSkillById("react-native"),
       getSkillById("python"),

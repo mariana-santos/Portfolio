@@ -25,11 +25,15 @@
     justify-content: center;
 }
 
-.card-media--placeholder svg{
-    width: 2.2em;
-    height: 2.2em;
-    color: var(--primary-stronger);
-    opacity: .45;
+.card--placeholder .card-media{
+    border: 1.5px dashed rgba(150, 49, 244, .22);
+}
+
+.card-media-illustration{
+    width: 84%;
+    height: auto;
+    display: block;
+    opacity: .7;
 }
 
 .card-window{
@@ -92,11 +96,7 @@
 .card-phone{
     position: absolute;
     aspect-ratio: 9 / 19;
-    border-radius: 15px;
-    background: var(--bg-light-strong);
-    padding: 5px;
-    box-sizing: border-box;
-    box-shadow: 0 0 0 1px rgba(54, 53, 53, .06), 0 24px 48px -24px rgba(54, 53, 53, .45);
+    filter: drop-shadow(0 20px 30px rgba(54, 53, 53, .25));
     transition: transform .5s cubic-bezier(.2, .7, .3, 1);
 }
 
@@ -120,27 +120,14 @@
     width: 30%;
     margin-left: -15%;
     z-index: 1;
-    box-shadow: 0 0 0 1px rgba(54, 53, 53, .06), 0 30px 56px -22px rgba(54, 53, 53, .55);
+    filter: drop-shadow(0 24px 34px rgba(54, 53, 53, .3));
 }
 
 .card-phone-screen{
     display: block;
     width: 100%;
     height: 100%;
-    border-radius: 10px;
-    object-fit: cover;
-    background-color: var(--bg-light);
-}
-
-.card-phone-notch{
-    position: absolute;
-    left: 50%;
-    top: 9px;
-    width: 26%;
-    height: 7px;
-    border-radius: 999px;
-    background: #1d1a22;
-    transform: translateX(-50%);
+    object-fit: contain;
 }
 
 .card:hover .card-phone--front{
@@ -240,9 +227,32 @@
     font-weight: 600;
     letter-spacing: .06em;
     text-transform: uppercase;
+}
+
+.card-eyebrow-text{
+    display: block;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+}
+
+.card-eyebrow::before,
+.card-eyebrow::after{
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: radial-gradient(circle at 100% 0, transparent 15.5px, var(--bg-light) 16px);
+}
+
+.card-eyebrow::before{
+    left: 0;
+    top: -16px;
+}
+
+.card-eyebrow::after{
+    right: -16px;
+    bottom: 0;
 }
 
 .card-body{
@@ -272,7 +282,7 @@
     transition: color .3s;
 }
 
-.card:hover .card-row h3{
+.card:not(.card--placeholder):hover .card-row h3{
     color: var(--primary-stronger);
 }
 
@@ -316,6 +326,7 @@
     color: var(--text-secondary);
     display: -webkit-box;
     -webkit-line-clamp: 2;
+    line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
@@ -323,6 +334,11 @@
 .card--placeholder .card-skills{
     opacity: .55;
     filter: grayscale(.4);
+}
+
+.card--placeholder .card-row h3,
+.card--placeholder .card-sub{
+    opacity: .6;
 }
 
 @media screen and (max-width: 768px) {

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cs-ill" viewBox="0 0 320 200" aria-hidden="true">
+  <style>
+    .cs-scan{animation:csScan 2.6s ease-in-out infinite;opacity:.85}
+    @keyframes csScan{0%{transform:translateY(0)}50%{transform:translateY(140px)}100%{transform:translateY(0)}}
+  </style>
+  <path d="M40 22h104v150l-8.7-6-8.6 6-8.7-6-8.7 6-8.6-6-8.7 6-8.7-6-8.6 6-8.7-6-8.7 6-8.6-6-8.7 6Z" fill="#fff" stroke="#d9c8ef" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="58" y="40" width="44" height="7" rx="3.5" fill="#bdb9c7"/>
+  <rect x="58" y="62" width="50" height="5" rx="2.5" fill="#cfcdd6"/>
+  <rect x="112" y="62" width="16" height="5" rx="2.5" fill="#cfcdd6"/>
+  <rect x="58" y="76" width="40" height="5" rx="2.5" fill="#cfcdd6"/>
+  <rect x="112" y="76" width="16" height="5" rx="2.5" fill="#cfcdd6"/>
+  <rect x="58" y="90" width="56" height="5" rx="2.5" fill="#cfcdd6"/>
+  <rect x="112" y="90" width="16" height="5" rx="2.5" fill="#cfcdd6"/>
+  <path d="M58 110H128" stroke="#d9c8ef" stroke-width="2" stroke-dasharray="3 4"/>
+  <rect x="58" y="120" width="30" height="7" rx="3.5" fill="#bdb9c7"/>
+  <rect x="104" y="120" width="24" height="7" rx="3.5" fill="rgb(149,49,244)"/>
+  <rect class="cs-scan" x="34" y="22" width="116" height="3" rx="1.5" fill="rgb(149,49,244)"/>
+  <path d="M156 96h24" stroke="rgb(149,49,244)" stroke-width="2" stroke-dasharray="3 4"/>
+  <path d="m176 91 6 5-6 5" fill="none" stroke="rgb(149,49,244)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="192" y="42" width="102" height="30" rx="9" fill="#fff" stroke="#d9c8ef" stroke-width="2"/>
+  <rect x="202" y="50" width="26" height="5" rx="2.5" fill="#cfcdd6"/>
+  <rect x="202" y="59" width="56" height="6" rx="3" fill="#363535" opacity=".7"/>
+  <rect x="192" y="80" width="102" height="30" rx="9" fill="#fff" stroke="#d9c8ef" stroke-width="2"/>
+  <rect x="202" y="88" width="20" height="5" rx="2.5" fill="#cfcdd6"/>
+  <rect x="202" y="97" width="40" height="6" rx="3" fill="#363535" opacity=".7"/>
+  <rect x="192" y="118" width="102" height="30" rx="9" fill="#f5eefd" stroke="rgb(149,49,244)" stroke-width="2"/>
+  <rect x="202" y="126" width="24" height="5" rx="2.5" fill="#c395f2"/>
+  <rect x="202" y="135" width="34" height="6" rx="3" fill="rgb(149,49,244)"/>
+  <path d="m276 128 4 4 8-8" fill="none" stroke="rgb(149,49,244)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
