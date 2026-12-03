@@ -26,3 +26,16 @@
     align-items: center;
     justify-content: center;
 }
+
+.skill-pill-dot{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex: none;
+    background: #c395f2;
+}
+
+.skill-pills--bordered{
+    border-top: 1px solid var(--border-color);
+    padding-top: 14px;
+}

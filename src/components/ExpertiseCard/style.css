@@ -19,10 +19,11 @@
   right: -10px;
   top: -10px;
   font-size: 8rem;
-  opacity: 0.05;
-  transform: rotate(-15deg);
+  color: var(--primary-stronger);
+  opacity: 0;
+  transform: rotate(-15deg) scale(0.82);
   pointer-events: none;
-  visibility: hidden;
+  transition: opacity 0.5s, transform 0.7s cubic-bezier(0.2, 0.7, 0.3, 1);
 }
 
 .expertise-card.highlighted {
@@ -32,7 +33,8 @@
 }
 
 .expertise-card.highlighted .card-icon {
-  visibility: visible;
+  opacity: 0.06;
+  transform: rotate(-15deg) scale(1);
 }
 
 .expertise-card.highlighted .expertise-card-title {
@@ -52,7 +54,8 @@
 }
 
 .expertise-card:hover .card-icon {
-  visibility: visible;
+  opacity: 0.06;
+  transform: rotate(-15deg) scale(1);
 }
 
 
@@ -106,6 +109,24 @@
   gap: 10px;
 }
 
+.impact-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.impact-stat-n {
+  font: 800 2.1rem / 1 "Aleo", serif;
+  letter-spacing: -0.05em;
+  color: var(--primary-stronger);
+}
+
+.impact-stat-c {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
 .impact-icon {
   display: flex;
   align-items: center;
@@ -132,5 +153,13 @@
 
   .expertise-card-description p {
     font-size: 1rem;
+  }
+
+  .impact-stat {
+    flex-wrap: wrap;
+  }
+
+  .impact-stat-n {
+    font-size: 1.8rem;
   }
 }

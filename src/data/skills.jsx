@@ -13,7 +13,16 @@ import {
   SiBootstrap,
   SiStyledcomponents,
   SiRadixui,
+  SiKotlin,
+  SiCypress,
+  SiVitest,
+  SiTestinglibrary,
 } from "react-icons/si";
+
+import { IoLanguageSharp, IoDocumentTextOutline } from "react-icons/io5";
+import { VscDebugConsole } from "react-icons/vsc";
+import { HiOutlineTemplate } from "react-icons/hi";
+import { PiPaintBrushDuotone } from "react-icons/pi";
 
 import { BsFillDatabaseFill, BsWordpress } from "react-icons/bs";
 import { DiSass } from "react-icons/di";
@@ -145,5 +154,61 @@ export const skills = [
     id: "webflow",
     type: "platform",
     icon: { lib: "img", src: webflowLogo, alt: "Webflow" },
+  },
+  {
+    id: "kotlin",
+    type: "language",
+    icon: { lib: "si", name: "SiKotlin", color: "#7F52FF" },
+  },
+  {
+    id: "cypress",
+    type: "tool",
+    icon: { lib: "si", name: "SiCypress", color: "#17202C" },
+  },
+  {
+    id: "vitest",
+    type: "tool",
+    icon: { lib: "si", name: "SiVitest", color: "#729B1A" },
+  },
+  {
+    id: "react-testing-library",
+    type: "tool",
+    icon: { lib: "si", name: "SiTestinglibrary", color: "#E33332" },
+  },
+  {
+    id: "wireframes",
+    type: "other",
+    icon: { lib: "hi", name: "HiOutlineTemplate", color: "#6B7280" },
+    hide: true,
+  },
+  {
+    id: "prototyping",
+    type: "other",
+    icon: { lib: "pi", name: "PiPaintBrushDuotone", color: "#6B7280" },
+    hide: true,
+  },
+  {
+    id: "automated-tests",
+    type: "other",
+    icon: null,
+    hide: true,
+  },
+  {
+    id: "debugging",
+    type: "other",
+    icon: { lib: "vsc", name: "VscDebugConsole", color: "#6B7280" },
+    hide: true,
+  },
+  {
+    id: "documentation",
+    type: "other",
+    icon: { lib: "io", name: "IoDocumentTextOutline", color: "#6B7280" },
+    hide: true,
+  },
+  {
+    id: "english-portuguese",
+    type: "other",
+    icon: { lib: "io", name: "IoLanguageSharp", color: "#6B7280" },
+    hide: true,
   },
 ];

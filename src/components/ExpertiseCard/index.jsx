@@ -17,17 +17,30 @@ export default function ExpertiseCard({ card, skills }) {
         ))}
       </div>
       <div className="impact-badges">
-        {card.impact.map((impact, index) => (
-          <span className="impact-badge" key={index}>
-            <span className="impact-icon"><MdOutlineArrowOutward /></span>
-            {impact}
-          </span>
-        ))}
+        {card.impact.map((impact, index) => {
+          const statMatch = /^([+-]?\d+%)\s+(.+)$/.exec(impact);
+
+          if (statMatch) {
+            return (
+              <span className="impact-stat" key={index}>
+                <span className="impact-stat-n">{statMatch[1]}</span>
+                <span className="impact-stat-c">{statMatch[2]}</span>
+              </span>
+            );
+          }
+
+          return (
+            <span className="impact-badge" key={index}>
+              <span className="impact-icon"><MdOutlineArrowOutward /></span>
+              {impact}
+            </span>
+          );
+        })}
       </div>
 
-      <SkillPills skills={skills} />
+      <SkillPills skills={skills} bordered />
 
-      {<card.Icon className="card-icon" />}
+      <card.Icon className="card-icon" />
     </div>
   )
 }

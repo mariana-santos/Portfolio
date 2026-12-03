@@ -11,6 +11,8 @@ export const expertise = {
       impact: [
         "-40% no tempo de carregamento com otimizações de performance",
         "Milhares de usuários impactados",
+        "Interfaces totalmente responsivas e acessíveis",
+        "SEO otimizado com SSR do Next.js",
       ],
     },
     "arch": {

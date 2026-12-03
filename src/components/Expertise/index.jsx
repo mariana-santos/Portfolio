@@ -18,12 +18,12 @@ import { getSkillById } from "../../utils/getSkillById";
 // Skills por card: cada card mostra só as tecnologias relevantes para
 // aquela frente, em vez da lista completa repetida em todos.
 const SKILLS_BY_CARD = {
-  "web": ["javascript", "typescript", "react", "next", "wordpress"],
-  "arch": ["react", "typescript", "material-ui", "bootstrap", "tailwind"],
-  "mobile": ["react-native", "typescript", "javascript"],
-  "ux": ["figma", "webflow", "material-ui"],
-  "test": ["typescript", "javascript"],
-  "comm": ["scrum"],
+  "web": ["react", "next", "typescript", "javascript", "scss", "webflow"],
+  "arch": ["typescript", "styled-components", "tailwind"],
+  "mobile": ["react-native", "typescript", "kotlin", "java"],
+  "ux": ["figma", "wireframes", "prototyping"],
+  "test": ["automated-tests", "debugging", "cypress", "vitest", "react-testing-library"],
+  "comm": ["english-portuguese", "scrum", "documentation"],
 };
 
 export default function Expertise() {

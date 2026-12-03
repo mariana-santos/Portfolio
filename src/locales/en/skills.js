@@ -110,5 +110,55 @@ export const skills = {
       summary:
         "Webflow is a web design tool, CMS, and hosting platform in one. I use it to <strong>design, build, and launch responsive websites visually</strong>.",
     },
+    kotlin: {
+      name: "Kotlin",
+      summary:
+        "Kotlin is a modern language for native Android development. I use it to <strong>build native mobile features and applications</strong>.",
+    },
+    cypress: {
+      name: "Cypress",
+      summary:
+        "Cypress is an end-to-end testing framework for the web. I use it to <strong>write and run automated tests for user flows</strong>.",
+    },
+    vitest: {
+      name: "Vitest",
+      summary:
+        "Vitest is a fast unit testing framework built for Vite projects. I use it to <strong>test components and logic with quick feedback loops</strong>.",
+    },
+    "react-testing-library": {
+      name: "React Testing Library",
+      summary:
+        "React Testing Library is a testing utility focused on user behavior. I use it to <strong>write tests that reflect how users interact with the UI</strong>.",
+    },
+    wireframes: {
+      name: "Wireframes",
+      summary:
+        "Wireframes are low-fidelity layouts used to plan structure and flow. I use them to <strong>define interfaces before moving into visual design</strong>.",
+    },
+    prototyping: {
+      name: "Prototyping",
+      summary:
+        "Prototyping turns static screens into navigable flows. I use it to <strong>validate interactions and usability before development</strong>.",
+    },
+    "automated-tests": {
+      name: "Automated Tests",
+      summary:
+        "Automated tests catch regressions and verify behavior continuously. I write them to <strong>keep applications reliable as they grow</strong>.",
+    },
+    debugging: {
+      name: "Debugging",
+      summary:
+        "Debugging is the process of locating and fixing issues in code. I rely on it to <strong>analyze and resolve problems efficiently</strong>.",
+    },
+    documentation: {
+      name: "Documentation",
+      summary:
+        "Documentation keeps teams aligned on how and why things work. I write it to <strong>make projects easier to maintain and hand off</strong>.",
+    },
+    "english-portuguese": {
+      name: "English & Portuguese",
+      summary:
+        "I'm fluent in both English and Portuguese, which I use to <strong>communicate clearly with international and local teams</strong>.",
+    },
   },
 };
