@@ -57,14 +57,14 @@ export default function ProjectDetails({ project, isOpen }) {
         )}
       </div>
 
-      <div className="pd-heading">
+      <div className="pd-heading pd-anim">
         <span className="pd-eyebrow">{t(projectKeys.contextLong)}</span>
 
         <h2>{project.title}</h2>
         <p>{t(projectKeys.subtitle)}</p>
       </div>
 
-      <div className="pd-meta">
+      <div className="pd-meta pd-anim">
         <div>
           <span className="pd-k">{t("projects.meta-role")}</span>
           <span className="pd-v">{roleFor(project, t)}</span>
@@ -79,7 +79,7 @@ export default function ProjectDetails({ project, isOpen }) {
         </div>
       </div>
 
-      <div className="pd-pills">
+      <div className="pd-pills pd-anim">
         {project.skills.map((skill) => (
           <span className="pd-pill" key={skill.id}>
             <span className="pd-pill-icon">
@@ -90,18 +90,18 @@ export default function ProjectDetails({ project, isOpen }) {
         ))}
       </div>
 
-      <div className="pd-sec">
+      <div className="pd-sec pd-anim">
         <h3>{t("projects.story-context-label")}</h3>
         <p>{t(projectKeys.story.context)}</p>
       </div>
 
-      <div className="pd-sec">
+      <div className="pd-sec pd-anim">
         <h3>{t("projects.story-build-label")}</h3>
         <p>{t(projectKeys.story.build)}</p>
       </div>
 
       {credits && (
-        <div className="pd-sec">
+        <div className="pd-sec pd-anim">
           <h3>{t("projects.story-credits-label")}</h3>
           <p>{credits}</p>
         </div>

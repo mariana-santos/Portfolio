@@ -5,8 +5,9 @@ import { HiChevronLeft, HiChevronRight } from "react-icons/hi2";
 import { BsFillPlayFill } from "react-icons/bs";
 import figmaLogo from "../../assets/skills-logos/figma.webp";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { createPortal } from "react-dom";
+import gsap from "gsap";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
 import { useModal } from "../../contexts/modal";
 import { useConfig } from "../../contexts/config";
@@ -28,11 +29,48 @@ export default function Modal() {
   const activeIndex = lastIndexRef.current;
   const project = projects[activeIndex];
 
+  const dirRef = useRef(1);
+  const wasOpenRef = useRef(false);
+
   function goTo(offset) {
+    dirRef.current = offset > 0 ? 1 : -1;
     const nextIndex =
       (activeIndex + offset + projects.length) % projects.length;
     openProject(projects[nextIndex].id);
   }
+
+  // Anima a entrada do conteúdo: um fade+subida com stagger na primeira
+  // abertura, e um fade+slide na direção da navegação ao trocar de projeto.
+  useLayoutEffect(() => {
+    if (!isOpen || !panelRef.current) {
+      wasOpenRef.current = isOpen;
+      return;
+    }
+
+    const justOpened = !wasOpenRef.current;
+    wasOpenRef.current = true;
+
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+    if (reduceMotion) return;
+
+    if (justOpened) {
+      const targets = panelRef.current.querySelectorAll(".pd-anim");
+      gsap.fromTo(
+        targets,
+        { opacity: 0, y: 14 },
+        { opacity: 1, y: 0, duration: 0.5, stagger: 0.06, delay: 0.25, ease: "power2.out" }
+      );
+    } else {
+      const targets = panelRef.current.querySelectorAll(".pd-media, .pd-anim");
+      gsap.fromTo(
+        targets,
+        { opacity: 0, x: 18 * dirRef.current },
+        { opacity: 1, x: 0, duration: 0.45, stagger: 0.04, ease: "power2.out" }
+      );
+    }
+  }, [isOpen, activeIndex]);
 
   // Fecha o modal ao clicar fora dele
   useEffect(() => {
