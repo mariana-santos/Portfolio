@@ -16,32 +16,42 @@
 }
 
 .experience-profile img {
-  width: 60px;
-  border-radius: 50%;
+  width: 52px;
+  border-radius: 14px;
   aspect-ratio: 1;
 }
 
 .experience-title {
   margin-bottom: .3rem;
   margin-top: 0;
-  font-size: 1.4rem;
+  font: 800 1.5rem / 1.15 'Aleo', serif;
+  letter-spacing: -.035em;
 }
 
 .experience-subtitle {
   display: flex;
-  gap: .5rem;
+  gap: 4px;
+  font: 500 .95rem 'Manrope', sans-serif;
 }
 
 .experience-level::before {
   content: "•";
   color: var(--secondary);
-  margin-right: .5rem;
+  margin-right: 4px;
 }
 
-.experience-name, .experience-level {
-  font-size: 1.05rem;
-  font-weight: 300;
-  color: var(--text-secondary);
+.experience-name {
+  font-weight: 700;
+  background-image: linear-gradient(rgba(150, 49, 244, .35), rgba(150, 49, 244, .35));
+  background-repeat: no-repeat;
+  background-size: 100% 1.5px;
+  background-position: 0 100%;
+  transition: color .25s;
+  color: var(--text-primary);
+}
+
+.experience-name:hover {
+  color: var(--primary);
 }
 
 .column.timeline-content {
@@ -71,7 +81,7 @@
 }
 
 .profile-detail svg {
-  color: var(--secondary);
+  color: var(--primary);
 }
 
 .profile-detail.date {
@@ -176,8 +186,9 @@
     padding-bottom: .5rem;
   }
 
-  .experience-details, .experience-summary {
-    font-size: .85rem;
+  .experience-summary {
+    font: 400 1.08rem / 1.6 'Aleo', serif;
+    letter-spacing: -.01em;
   }
 
   .experiences-skills {
