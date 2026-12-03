@@ -8,7 +8,7 @@ export const projects = {
   "filter-by": "Filtrar projetos por habilidade",
   all: "Todos",
   "more-info": "Mais informações",
-  test: "Testar ao vivo",
+  test: "Testar",
   "watch-demo": "Assistir à demonstração",
   "video-thumbnail-alt": "Thumbnail do vídeo demonstrando o projeto",
   "image-alt": "Imagem do projeto",
@@ -31,6 +31,7 @@ export const projects = {
     refinances: {
       subtitle: "Aplicativo de gerenciamento financeiro",
       context: "ETEC de Guaianazes",
+      "context-long": "Feito na ETEC de Guaianazes",
       story: {
         context:
           "Nosso grupo percebeu como é difícil para as pessoas manterem as finanças organizadas, e transformou isso no nosso Trabalho de Conclusão de Curso na ETEC de Guaianazes.",
@@ -43,6 +44,7 @@ export const projects = {
     dzero: {
       subtitle: "Biblioteca de componentes internos",
       context: "FTD Educação",
+      "context-long": "Feito na FTD Educação",
       story: {
         context:
           "Os times da empresa viviam recriando os mesmos padrões de interface em cada projeto, sem um padrão compartilhado de código ou design.",
@@ -55,6 +57,7 @@ export const projects = {
       subtitle:
         "Website criado para facilitar e incentivar o investimento em IPOs",
       context: "FIAP × B3",
+      "context-long": "Feito na FIAP × B3",
       story: {
         context:
           "A FIAP em parceria com a B3 nos desafiou a usar a tecnologia para desmistificar o investimento em IPO no Brasil.",
@@ -68,6 +71,7 @@ export const projects = {
       subtitle:
         "Website criado para gerenciar uma fictícia horta solidária contra a fome",
       context: "FIAP",
+      "context-long": "Feito na FIAP",
       story: {
         context:
           "A FIAP nos desafiou a usar tecnologia e inovação para combater a fome.",
@@ -79,6 +83,7 @@ export const projects = {
     "valorant-web": {
       subtitle: "Website com informações do jogo Valorant",
       context: "Com Alexandre Souza",
+      "context-long": "Com Alexandre Souza",
       story: {
         context:
           "O Alexandre, grande fã do jogo, me chamou para ajudá-lo a construir um sistema web sobre a API da Riot Games.",
@@ -90,6 +95,7 @@ export const projects = {
     "alura-studies": {
       subtitle: "Website para gerenciamento de estudos",
       context: "Curso da Alura",
+      "context-long": "Feito durante o curso da Alura",
       story: {
         context: 'Criado junto ao curso "React: escrevendo com Typescript" da Alura.',
         build:
@@ -100,6 +106,7 @@ export const projects = {
     solar: {
       subtitle: "Website de aluguel de carros elétricos",
       context: "FIAP",
+      "context-long": "Feito na FIAP",
       story: {
         context:
           "A FIAP nos desafiou a usar a tecnologia para melhorar a mobilidade urbana no Brasil.",
@@ -111,6 +118,7 @@ export const projects = {
     "nutri-tips": {
       subtitle: "Blog de nutrição consumindo uma API externa",
       context: "Projeto pessoal",
+      "context-long": "Um projeto pessoal",
       story: {
         context: "Um dos meus primeiros projetos em React, feito no início dos meus estudos.",
         build:
@@ -121,6 +129,7 @@ export const projects = {
     bagify: {
       subtitle: "Aplicativo de gerenciamento de bagagens",
       context: "FIAP × Hackathon Copastur",
+      "context-long": "Feito no Hackathon FIAP × Copastur",
       story: {
         context:
           "Durante um hackathon promovido pela Copastur e a FIAP, fomos desafiados a humanizar a experiência dos viajantes de companhias aéreas.",

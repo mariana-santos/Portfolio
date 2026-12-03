@@ -11,12 +11,12 @@ export default function Projects({ setIsOpen, setSelected }) {
 
   const [filterSelected, setFilterSelected] = useState("all");
 
-  const filteredProjects =
-    filterSelected === "all"
-      ? projects
-      : projects.filter((project) =>
-          project.skills.some((skill) => skill.id === filterSelected)
-        );
+  function isHidden(project) {
+    return (
+      filterSelected !== "all" &&
+      !project.skills.some((skill) => skill.id === filterSelected)
+    );
+  }
 
   return (
     <section className="container" id="projects">
@@ -27,8 +27,8 @@ export default function Projects({ setIsOpen, setSelected }) {
       </div>
 
       <div className="wrap-projects">
-        {filteredProjects.map((project) => (
-          <Card project={project} key={project.id} />
+        {projects.map((project) => (
+          <Card project={project} hidden={isHidden(project)} key={project.id} />
         ))}
 
         {comingSoonProjects.map((project) => (

@@ -31,6 +31,7 @@ export const projects = {
     refinances: {
       subtitle: "Financial management app built with React Native",
       context: "ETEC de Guaianazes",
+      "context-long": "Made at ETEC de Guaianazes",
       story: {
         context:
           "Our group noticed how hard it is for people to keep their finances organized, and turned that into our Final Course Project at ETEC de Guaianazes.",
@@ -43,6 +44,7 @@ export const projects = {
     dzero: {
       subtitle: "Internal component library",
       context: "FTD Educação",
+      "context-long": "Made at FTD Educação",
       story: {
         context:
           "Teams across the company kept rebuilding the same interface patterns in every project, with no shared standard for code or design.",
@@ -54,6 +56,7 @@ export const projects = {
     investium: {
       subtitle: "Website created to facilitate and encourage investment in IPOs",
       context: "FIAP × B3",
+      "context-long": "Made at FIAP × B3",
       story: {
         context:
           "FIAP and B3, the Brazilian Stock Exchange, challenged us to use technology to demystify IPO investments in Brazil.",
@@ -67,6 +70,7 @@ export const projects = {
       subtitle:
         "Website created to manage a fictional solidarity garden against hunger",
       context: "FIAP",
+      "context-long": "Made at FIAP",
       story: {
         context: "FIAP challenged us to use technology and innovation to fight hunger.",
         build:
@@ -77,6 +81,7 @@ export const projects = {
     "valorant-web": {
       subtitle: "Website with information about the game Valorant",
       context: "With Alexandre Souza",
+      "context-long": "With Alexandre Souza",
       story: {
         context:
           "Alexandre, a big fan of the game, invited me to help him build a web app on top of the Riot Games API.",
@@ -88,6 +93,7 @@ export const projects = {
     "alura-studies": {
       subtitle: "Website for study management",
       context: "Alura course",
+      "context-long": "Made during the Alura course",
       story: {
         context: 'Built alongside Alura\'s "React: Writing with TypeScript" course.',
         build:
@@ -98,6 +104,7 @@ export const projects = {
     solar: {
       subtitle: "Electric car rental website",
       context: "FIAP",
+      "context-long": "Made at FIAP",
       story: {
         context: "FIAP challenged us to use technology to improve urban mobility in Brazil.",
         build:
@@ -108,6 +115,7 @@ export const projects = {
     "nutri-tips": {
       subtitle: "Nutrition blog consuming an external API",
       context: "Side project",
+      "context-long": "A personal side project",
       story: {
         context: "One of my first React projects, built early in my studies.",
         build:
@@ -118,6 +126,7 @@ export const projects = {
     bagify: {
       subtitle: "Luggage management app",
       context: "FIAP × Copastur Hackathon",
+      "context-long": "Made at the FIAP × Copastur Hackathon",
       story: {
         context:
           "During a hackathon by Copastur and FIAP, we were challenged to humanize the experience of air travelers.",

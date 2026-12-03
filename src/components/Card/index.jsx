@@ -8,12 +8,12 @@ import SkillIcon from "../Icon";
 
 const MAX_VISIBLE_SKILLS = 4;
 
-export default function Card({ project, comingSoon }) {
+export default function Card({ project, comingSoon, hidden }) {
   const { openProject } = useModal();
   const { t } = useConfig();
 
   function handleClickCard() {
-    if (comingSoon) return;
+    if (comingSoon || hidden) return;
 
     openProject(project.id);
   }
@@ -45,8 +45,11 @@ export default function Card({ project, comingSoon }) {
 
   return (
     <article
-      className={`card ${comingSoon ? "card--placeholder" : ""}`}
+      className={`card ${comingSoon ? "card--placeholder" : ""} ${
+        hidden ? "card--hidden" : ""
+      }`}
       onClick={handleClickCard}
+      aria-hidden={hidden || undefined}
     >
       <div className={`card-media ${comingSoon ? "card-media--placeholder" : ""}`}>
         {comingSoon ? (

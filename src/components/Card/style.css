@@ -3,10 +3,26 @@
     flex-direction: column;
     gap: .9em;
     cursor: pointer;
+    opacity: 1;
+    transform: scale(1);
+    transition: opacity .3s ease, transform .3s ease, display .3s allow-discrete;
 }
 
 .card--placeholder{
     cursor: default;
+}
+
+.card--hidden{
+    display: none;
+    opacity: 0;
+    transform: scale(.94);
+}
+
+@starting-style{
+    .card{
+        opacity: 0;
+        transform: scale(.94);
+    }
 }
 
 .card-media{

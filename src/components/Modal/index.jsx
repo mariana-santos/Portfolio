@@ -5,7 +5,7 @@ import { HiChevronLeft, HiChevronRight } from "react-icons/hi2";
 import { BsFillPlayFill } from "react-icons/bs";
 import figmaLogo from "../../assets/skills-logos/figma.webp";
 
-import { Fragment, useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
 import { useModal } from "../../contexts/modal";
@@ -18,9 +18,15 @@ export default function Modal() {
   const { t } = useConfig();
   const { activeProjectId, openProject, closeModal } = useModal();
 
-  const activeIndex = projects.findIndex((p) => p.id === activeProjectId);
-  const isOpen = activeIndex !== -1;
-  const project = isOpen ? projects[activeIndex] : null;
+  const rawIndex = projects.findIndex((p) => p.id === activeProjectId);
+  const isOpen = rawIndex !== -1;
+
+  // Mantém o último projeto exibido durante a transição de fechamento, em
+  // vez de voltar ao índice 0 enquanto o painel ainda está desaparecendo.
+  const lastIndexRef = useRef(0);
+  if (rawIndex !== -1) lastIndexRef.current = rawIndex;
+  const activeIndex = lastIndexRef.current;
+  const project = projects[activeIndex];
 
   function goTo(offset) {
     const nextIndex =
@@ -83,94 +89,92 @@ export default function Modal() {
         aria-label={t("common.close")}
       />
 
-      {project && (
-        <aside className="pp" ref={panelRef}>
-          <div className="pp-head">
-            <span>
-              <span className="pp-current">
-                {String(activeIndex + 1).padStart(2, "0")}
-              </span>
-              {" / "}
-              <span>{String(projects.length).padStart(2, "0")}</span>
+      <aside className="pp" ref={panelRef}>
+        <div className="pp-head">
+          <span>
+            <span className="pp-current">
+              {String(activeIndex + 1).padStart(2, "0")}
             </span>
+            {" / "}
+            <span>{String(projects.length).padStart(2, "0")}</span>
+          </span>
 
-            <div className="pp-nav">
-              <button
-                type="button"
-                className="pp-ib"
-                onClick={() => goTo(-1)}
-                aria-label={t("common.previous")}
-              >
-                <HiChevronLeft />
-              </button>
-              <button
-                type="button"
-                className="pp-ib"
-                onClick={() => goTo(1)}
-                aria-label={t("common.next")}
-              >
-                <HiChevronRight />
-              </button>
-              <button
-                type="button"
-                className="pp-ib pp-close"
-                onClick={closeModal}
-                aria-label={t("common.close")}
-              >
-                <AiOutlineClose />
-              </button>
-            </div>
+          <div className="pp-nav">
+            <button
+              type="button"
+              className="pp-ib"
+              onClick={() => goTo(-1)}
+              aria-label={t("common.previous")}
+            >
+              <HiChevronLeft />
+            </button>
+            <button
+              type="button"
+              className="pp-ib"
+              onClick={() => goTo(1)}
+              aria-label={t("common.next")}
+            >
+              <HiChevronRight />
+            </button>
+            <button
+              type="button"
+              className="pp-ib pp-close"
+              onClick={closeModal}
+              aria-label={t("common.close")}
+            >
+              <AiOutlineClose />
+            </button>
           </div>
+        </div>
 
-          <div className="pp-scroll">
-            <ProjectDetails project={project} />
+        <div className="pp-scroll">
+          <ProjectDetails project={project} isOpen={isOpen} key={project.id} />
+        </div>
+
+        {(project.github || project.figma || project.deploy) && (
+          <div className="pp-foot">
+            {project.github && (
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noreferrer"
+                className="pb pb-g"
+              >
+                <AiOutlineGithub />
+                GitHub
+              </a>
+            )}
+
+            {project.figma && (
+              <a
+                href={project.figma}
+                target="_blank"
+                rel="noreferrer"
+                className="pb pb-g"
+              >
+                <img
+                  src={figmaLogo}
+                  alt={t("projects.figma-logo-alt")}
+                  className="pb-figma-icon"
+                />
+                Figma
+              </a>
+            )}
+
+            {project.deploy && (
+              <a
+                href={project.deploy}
+                target="_blank"
+                rel="noreferrer"
+                className="pb pb-p"
+              >
+                <BsFillPlayFill />
+                {t("projects.test")}
+              </a>
+            )}
           </div>
-
-          {(project.github || project.figma || project.deploy) && (
-            <div className="pp-foot">
-              {project.github && (
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="pb pb-g"
-                >
-                  <AiOutlineGithub />
-                  GitHub
-                </a>
-              )}
-
-              {project.figma && (
-                <a
-                  href={project.figma}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="pb pb-g"
-                >
-                  <img
-                    src={figmaLogo}
-                    alt={t("projects.figma-logo-alt")}
-                    className="pb-figma-icon"
-                  />
-                  Figma
-                </a>
-              )}
-
-              {project.deploy && (
-                <a
-                  href={project.deploy}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="pb pb-p"
-                >
-                  <BsFillPlayFill />
-                  {t("projects.test")}
-                </a>
-              )}
-            </div>
-          )}
-        </aside>
-      )}
+        )}
+      </aside>
     </div>,
     document.getElementById("smooth-wrapper") ?? document.body
   );

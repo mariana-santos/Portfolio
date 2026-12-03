@@ -5,7 +5,7 @@ import { BsFillPlayFill } from "react-icons/bs";
 import { useConfig } from "../../contexts/config";
 import { keys } from "../../locales/keys";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import SkillIcon from "../Icon";
 
 function roleFor(project, t) {
@@ -14,9 +14,15 @@ function roleFor(project, t) {
   return t("projects.role-developer");
 }
 
-export default function ProjectDetails({ project }) {
+export default function ProjectDetails({ project, isOpen }) {
   const { t } = useConfig();
   const [demoOpen, setDemoOpen] = useState(false);
+
+  // Volta para a thumbnail (e para o vídeo) quando o modal é fechado, em vez
+  // de deixar o iframe tocando escondido atrás do overlay.
+  useEffect(() => {
+    if (!isOpen) setDemoOpen(false);
+  }, [isOpen]);
 
   const projectKeys = keys.project(project.id);
   const typeLabel = t(`projects.${project.category ?? "personal"}`);
@@ -52,12 +58,7 @@ export default function ProjectDetails({ project }) {
       </div>
 
       <div className="pd-heading">
-        <span className="pd-eyebrow">
-          <span className={`pd-dot pd-dot--${project.category ?? "personal"}`} />
-          {t(projectKeys.context)}
-          <span className="pd-eyebrow-sep">·</span>
-          {typeLabel}
-        </span>
+        <span className="pd-eyebrow">{t(projectKeys.contextLong)}</span>
 
         <h2>{project.title}</h2>
         <p>{t(projectKeys.subtitle)}</p>
