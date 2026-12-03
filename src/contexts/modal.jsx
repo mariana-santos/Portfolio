@@ -9,23 +9,22 @@ const ModalContext = createContext({});
 
 const ModalProvider = ({ children }) => {
 
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [modalData, setModalData] = useState();
-  const [modalTitle, setModalTitle] = useState('');
+  const [activeProjectId, setActiveProjectId] = useState(null);
 
-  const toggleModal = () => {
-    setIsModalOpen(prevState => !prevState);
+  const openProject = (id) => {
+    setActiveProjectId(id);
+  };
+
+  const closeModal = () => {
+    setActiveProjectId(null);
   };
 
   return (
     <ModalContext.Provider
       value={{
-        toggleModal,
-        setModalData,
-        modalData,
-        isModalOpen,
-        modalTitle,
-        setModalTitle
+        activeProjectId,
+        openProject,
+        closeModal,
       }}
     >
       {children}

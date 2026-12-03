@@ -229,6 +229,59 @@ a {
   position: absolute;
 }
 
+.pill-track {
+  position: relative;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--bg-light-strong);
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 1px 0px;
+}
+
+.pill-indicator {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-radius: 999px;
+  background: var(--tag-color);
+  transition: transform .5s cubic-bezier(.2, .7, .3, 1),
+    width .5s cubic-bezier(.2, .7, .3, 1),
+    height .5s cubic-bezier(.2, .7, .3, 1);
+}
+
+.pill-item {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  appearance: none;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: .88rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: background-color .25s, color .25s;
+}
+
+.pill-item:hover {
+  color: var(--primary-stronger);
+}
+
+.pill-item[data-active="true"] {
+  color: var(--primary-stronger);
+}
+
 .Toastify__toast-body{
   font-family: 'Manrope', 'Roboto', 'Oxygen', 'Cantarell', 'Helvetica Neue', sans-serif;
   font-weight: 500;

@@ -1,6 +1,9 @@
 import { getSkillById } from "../utils/getSkillById";
 
 import refinances from "../assets/projects/refinances.webp";
+import refinancesPhone1 from "../assets/projects/refinances-phone-1.png";
+import refinancesPhone2 from "../assets/projects/refinances-phone-2.png";
+import refinancesPhone3 from "../assets/projects/refinances-phone-3.png";
 import dzero from "../assets/projects/DZERO.webp";
 import investium from "../assets/projects/investium.webp";
 import raizes from "../assets/projects/raízes solidárias.webp";
@@ -8,19 +11,28 @@ import valorant from "../assets/projects/valorant web.webp";
 import aluraStudies from "../assets/projects/alura studies.webp";
 import solar from "../assets/projects/solar.webp";
 import bagify from "../assets/projects/bagify.webp";
+import bagifyPhone1 from "../assets/projects/bagify-phone-1.png";
+import bagifyPhone2 from "../assets/projects/bagify-phone-2.png";
+import bagifyPhone3 from "../assets/projects/bagify-phone-3.png";
 import nutriTips from "../assets/projects/nutri tips.webp";
+import designSystemMonorepoIllustration from "../assets/projects/design-system-monorepo.svg";
+import investmentSimulatorIllustration from "../assets/projects/investment-simulator.svg";
+import aiExpenseReportIllustration from "../assets/projects/ai-expense-report.svg";
 
 export const projects = [
   {
     id: "refinances",
     title: "Refinances",
     image: refinances,
+    phoneScreens: [refinancesPhone1, refinancesPhone2, refinancesPhone3],
     github: "https://github.com/mariana-santos/refinances",
     figma:
       "https://www.figma.com/file/l6NjNdvmTZ3H7ttO5mG8Pz/Evoke-team-library?node-id=0%3A1",
     video_id: "i9xEfPATjSk",
     params: "?start=681&autoplay=1",
     relevant: true,
+    category: "academic",
+    year: 2021,
     skills: [
       getSkillById("react-native"),
       getSkillById("typescript"),
@@ -66,6 +78,8 @@ export const projects = [
     deploy:
       "https://app.souionicahml.com/public-viewer/bb848de0-57bc-11f0-898f-91106d9a2d68",
     relevant: true,
+    category: "professional",
+    year: 2025,
     skills: [
       getSkillById("react"),
       getSkillById("typescript"),
@@ -85,6 +99,8 @@ export const projects = [
       "https://www.figma.com/design/UugKtNr32F4NW7UR14p5Ml/DEVZILLA?node-id=1-2&p=f&t=ReL7Qn4DE6Yp4J1D-0",
     video_id: "3nP4r-L_qqk",
     relevant: true,
+    category: "academic",
+    year: 2023,
     skills: [
       getSkillById("react"),
       getSkillById("javascript"),
@@ -102,6 +118,8 @@ export const projects = [
     github: "https://github.com/mariana-santos/GS2",
     video_id: "SJV4n5QrA_Y",
     relevant: true,
+    category: "academic",
+    year: 2023,
     skills: [
       getSkillById("next"),
       getSkillById("java"),
@@ -130,6 +148,8 @@ export const projects = [
     github: "https://github.com/AlehSouza/Valorant-Web",
     deploy: "https://valorant-web.vercel.app/",
     video_id: "v7-2ZHXoqwM",
+    category: "personal",
+    year: 2023,
     skills: [
       getSkillById("next"),
       getSkillById("typescript"),
@@ -151,6 +171,8 @@ export const projects = [
     github: "https://github.com/mariana-santos/alura-studies",
     deploy: "https://alura-studies-mariana-santos.vercel.app/",
     video_id: "9NvLtuW9PwA",
+    category: "personal",
+    year: 2023,
     skills: [
       getSkillById("react"),
       getSkillById("typescript"),
@@ -165,6 +187,8 @@ export const projects = [
     deploy: "https://solar-seven.vercel.app/",
     github: "https://github.com/mariana-santos/gs1",
     video_id: "nihtg3UWumg",
+    category: "academic",
+    year: 2022,
     skills: [
       getSkillById("javascript"),
       getSkillById("figma"),
@@ -179,6 +203,8 @@ export const projects = [
     deploy: "https://nutri-tips.vercel.app/",
     github: "https://github.com/mariana-santos/Nutri-Tips",
     video_id: "yguCXU8AqJM",
+    category: "personal",
+    year: 2022,
     skills: [
       getSkillById("react"),
       getSkillById("javascript"),
@@ -189,15 +215,17 @@ export const projects = [
     id: "bagify",
     title: "Bagify",
     image: bagify,
+    phoneScreens: [bagifyPhone1, bagifyPhone2, bagifyPhone3],
     github: "https://github.com/mariana-santos/hackaton-copastur",
     figma:
       "https://www.figma.com/design/tyvf7T8X9Q4iEKbUC6Xqmy/Wireframe?node-id=23-2028&p=f&t=rzA5lfewKbvYaOYR-0",
     video_id: "nihtg3UWumg",
+    category: "academic",
+    year: 2023,
     skills: [
       getSkillById("react-native"),
       getSkillById("javascript"),
       getSkillById("figma"),
-      getSkillById("react-native"),
       getSkillById("git"),
     ],
     team: [
@@ -221,6 +249,36 @@ export const projects = [
         name: "Rafael Dibe",
         link: "https://www.linkedin.com/in/rafael-dibe-5aba5847",
       },
+    ],
+  },
+];
+
+export const comingSoonProjects = [
+  {
+    id: "design-system-monorepo",
+    illustration: designSystemMonorepoIllustration,
+    skills: [
+      getSkillById("figma"),
+      getSkillById("react"),
+      getSkillById("typescript"),
+    ],
+  },
+  {
+    id: "investment-simulator",
+    illustration: investmentSimulatorIllustration,
+    skills: [
+      getSkillById("react"),
+      getSkillById("typescript"),
+      getSkillById("node"),
+    ],
+  },
+  {
+    id: "ai-expense-report",
+    illustration: aiExpenseReportIllustration,
+    skills: [
+      getSkillById("react-native"),
+      getSkillById("python"),
+      getSkillById("node"),
     ],
   },
 ];

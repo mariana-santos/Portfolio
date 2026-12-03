@@ -1,140 +1,113 @@
 import "./style.css";
 
-import { AiOutlineGithub } from "react-icons/ai";
 import { BsFillPlayFill } from "react-icons/bs";
-import figmaLogo from "../../assets/skills-logos/figma.webp";
 
 import { useConfig } from "../../contexts/config";
 import { keys } from "../../locales/keys";
 
-import { Fragment, useState } from "react";
-import SkillsList from "../SkillsList";
+import { useEffect, useState } from "react";
+import SkillIcon from "../Icon";
 
-export default function ProjectDetails({ project }) {
-  const { t } = useConfig();
-
-  const projectKeys = keys.project(project?.id);
-
-  return (
-    <Fragment>
-      <div className="column project-info">
-        <p className="subtitle">{t(projectKeys.subtitle)}</p>
-        
-        <SkillsList skills={project.skills} style="icon" keyPrefix={project.id} />
-
-        <div>{t(projectKeys.description)}</div>
-
-        {project?.team && (
-          <p className="involved">
-            <strong>{t("projects.other-involved")}</strong>
-            {project?.team?.map((member, index) => {
-              return (
-                <span key={member.id}>
-                  {member.link ? (
-                    <a href={member.link} target="_blank" rel="noreferrer">
-                      {member.name}
-                    </a>
-                  ) : (
-                    <Fragment>{member.name}</Fragment>
-                  )}
-                  {index === project?.team.length - 2 ? (
-                    <Fragment> {t("common.and")} </Fragment>
-                  ) : index !== project?.team.length - 1 ? (
-                    <Fragment>, </Fragment>
-                  ) : (
-                    <Fragment></Fragment>
-                  )}
-                </span>
-              );
-            })}
-          </p>
-        )}
-      </div>
-
-      <div className="column wrap-iframe">
-        {project?.video_id ? (
-          <Iframe project={project} />
-        ) : (
-          project?.title && (
-            <img
-              className="img-project"
-              src={project?.image}
-              alt={`${t("projects.image-alt")} ${project.title}`}
-            />
-          )
-        )}
-
-        <div className="modal_footer">
-          {project?.github && (
-            <a
-              href={project?.github}
-              target="_blank"
-              className="btn"
-              rel="noreferrer"
-            >
-              Github
-              <AiOutlineGithub />
-            </a>
-          )}
-
-          {project?.figma && (
-            <a
-              href={project?.figma}
-              target="_blank"
-              className="btn"
-              rel="noreferrer"
-            >
-              Figma
-              <img src={figmaLogo} alt={t("projects.figma-logo-alt")} className='figma-icon' />
-            </a>
-          )}
-
-          {project?.deploy && (
-            <a
-              href={project?.deploy}
-              target="_blank"
-              className="btn"
-              rel="noreferrer"
-            >
-              {t("projects.test")}
-              <BsFillPlayFill />
-            </a>
-          )}
-        </div>
-      </div>
-    </Fragment>
-  );
+function roleFor(project, t) {
+  if (!project.team?.length) return t("projects.role-solo");
+  if (project.category === "professional") return t("projects.role-frontend");
+  return t("projects.role-developer");
 }
 
-function Iframe({ project }) {
+export default function ProjectDetails({ project, isOpen }) {
   const { t } = useConfig();
-  const [clicked, setClicked] = useState(false);
+  const [demoOpen, setDemoOpen] = useState(false);
+
+  // Volta para a thumbnail (e para o vídeo) quando o modal é fechado, em vez
+  // de deixar o iframe tocando escondido atrás do overlay.
+  useEffect(() => {
+    if (!isOpen) setDemoOpen(false);
+  }, [isOpen]);
+
+  const projectKeys = keys.project(project.id);
+  const typeLabel = t(`projects.${project.category ?? "personal"}`);
+  const credits = t(projectKeys.story.credits);
 
   return (
-    <Fragment>
-      {clicked ? (
-        <iframe
-          src={`https://www.youtube.com/embed/${project?.video_id}${
-            project?.params ? project?.params : "?autoplay=1"
-          }`}
-          title={t("common.video-player-title")}
-          autoplay
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowFullScreen
-        />
-      ) : (
-        <div className="wrap-img-iframe" onClick={() => setClicked(true)}>
-          <img
-            className="img-project"
-            src={project?.image}
-            alt={`${t("projects.image-alt")} ${project?.title}`}
+    <div className="pd">
+      <div className="pd-media">
+        {demoOpen && project.video_id ? (
+          <iframe
+            src={`https://www.youtube.com/embed/${project.video_id}${
+              project.params ? project.params : "?autoplay=1"
+            }`}
+            title={t("common.video-player-title")}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
           />
+        ) : (
+          <img
+            src={project.image}
+            alt={`${t("projects.image-alt")} ${project.title}`}
+          />
+        )}
 
-          <div className="wrap-play-icon">
-            <BsFillPlayFill className="play-icon" />
-          </div>
+        {!demoOpen && project.video_id && (
+          <button className="pd-play" onClick={() => setDemoOpen(true)}>
+            <span>
+              <BsFillPlayFill />
+            </span>
+            {t("projects.watch-demo")}
+          </button>
+        )}
+      </div>
+
+      <div className="pd-heading pd-anim">
+        <span className="pd-eyebrow">{t(projectKeys.contextLong)}</span>
+
+        <h2>{project.title}</h2>
+        <p>{t(projectKeys.subtitle)}</p>
+      </div>
+
+      <div className="pd-meta pd-anim">
+        <div>
+          <span className="pd-k">{t("projects.meta-role")}</span>
+          <span className="pd-v">{roleFor(project, t)}</span>
+        </div>
+        <div>
+          <span className="pd-k">{t("projects.meta-year")}</span>
+          <span className={`pd-v ${project.year ? "" : "pd-tbd"}`}>
+            {project.year ?? t("projects.year-tbd")}
+          </span>
+        </div>
+        <div>
+          <span className="pd-k">{t("projects.meta-type")}</span>
+          <span className="pd-v">{typeLabel}</span>
+        </div>
+      </div>
+
+      <div className="pd-pills pd-anim">
+        {project.skills.map((skill) => (
+          <span className="pd-pill" key={skill.id}>
+            <span className="pd-pill-icon">
+              <SkillIcon icon={skill.icon} size={13} />
+            </span>
+            {t(keys.skill(skill.id).name)}
+          </span>
+        ))}
+      </div>
+
+      <div className="pd-sec pd-anim">
+        <h3>{t("projects.story-context-label")}</h3>
+        <p>{t(projectKeys.story.context)}</p>
+      </div>
+
+      <div className="pd-sec pd-anim">
+        <h3>{t("projects.story-build-label")}</h3>
+        <p>{t(projectKeys.story.build)}</p>
+      </div>
+
+      {credits && (
+        <div className="pd-sec pd-anim">
+          <h3>{t("projects.story-credits-label")}</h3>
+          <p>{credits}</p>
         </div>
       )}
-    </Fragment>
+    </div>
   );
 }

@@ -1,69 +1,156 @@
 export const projects = {
   title: "Projects",
-  "know-more": "See details",
-  "filter-by": "Filter by skill",
-  techs: "Skills",
-  relevant: "Most relevant",
+  featured: "Featured",
+  personal: "Personal",
+  academic: "Academic",
+  professional: "Professional",
+  "coming-soon": "Coming soon",
+  "filter-by": "Filter projects by skill",
   all: "All",
-  "select-all": "All the skills",
-  "no-options": "Sorry, no options left.",
-  "no-results": "Sorry, no project was found in the selected options :(",
   "more-info": "More info",
-  test: "Try it out",
-  "other-involved": "Other people involved in this project:",
+  test: "Try it live",
+  "watch-demo": "Watch the demo",
   "video-thumbnail-alt": "Thumbnail of the video showcasing the project",
   "image-alt": "Image of the project",
   "tech-logo-alt": "Logo of the technology",
   "figma-logo-alt": "Figma logo",
 
+  "meta-role": "Role",
+  "meta-year": "Year",
+  "meta-type": "Type",
+  "year-tbd": "to confirm",
+  "role-solo": "Solo project",
+  "role-developer": "Developer",
+  "role-frontend": "Frontend Developer",
+
+  "story-context-label": "// context",
+  "story-build-label": "// what we built",
+  "story-credits-label": "// built with",
+
   list: {
     refinances: {
       subtitle: "Financial management app built with React Native",
-      description:
-        '<p><strong>Refinances</strong> was born out of a need observed by the group: financial organization. The project was developed as our <strong>Final Course Project</strong> at <a href="https://www.etecdeguaianazes.com.br/" target="_blank" rel="noreferrer">ETEC de Guaianazes</a>.</p><p>The app features full financial management: income, expenses, accounts, financial goals, and a dashboard to track expenses by category.</p>',
+      context: "ETEC de Guaianazes",
+      "context-long": "Made at ETEC de Guaianazes",
+      story: {
+        context:
+          "Our group noticed how hard it is for people to keep their finances organized, and turned that into our Final Course Project at ETEC de Guaianazes.",
+        build:
+          "A React Native app for complete financial management: income, expenses, accounts, financial goals and a dashboard that tracks spending by category.",
+        credits:
+          "David Almeida, Isabela Saori, Italo Cabral, Samuel Guerra, Phillip Anselmo, Wallace Moura",
+      },
     },
     dzero: {
       subtitle: "Internal component library",
-      description:
-        '<p>A major challenge across many development teams is the lack of code and design standardization across different projects. DZERO is an internal <strong>component library</strong> built to standardize the user interface across the company\'s projects.</p><p>Within it, we structured a template for each future company project, establishing data patterns as well as <strong>robust and customizable interface options.</strong> The library is based on the <a href="https://atomicdesign.bradfrost.com/chapter-2/" target="_blank" rel="noreferrer">Atomic Design</a> methodology as its core structural foundation.</p>',
+      context: "FTD Educação",
+      "context-long": "Made at FTD Educação",
+      story: {
+        context:
+          "Teams across the company kept rebuilding the same interface patterns in every project, with no shared standard for code or design.",
+        build:
+          "An internal component library based on Atomic Design, plus a template for future projects that sets data patterns and robust, customizable interface options.",
+        credits: "FTD's digital team",
+      },
     },
     investium: {
-      subtitle: "Website created to facilitate and encourage investment in IPO",
-      description:
-        '<p><a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP University</a> in partnership with <a href="https://www.b3.com.br/pt_br/" target="_blank" rel="noreferrer">B3</a> challenged us to use technology to demystify <strong>IPO investments</strong> in Brazil.</p><p>With that in mind, <strong>Investium</strong> was created. A website for novice investors who don\'t have easy access to IPO information, containing features such as IPO comparison and detailed graphics about the companies financial information.</p>',
-      "summary-description":
-        "<p><strong>Investium</strong> was created to demystify <strong>IPO investments</strong> in Brazil, containing features such as IPO comparison and detailed graphics about the companies financial information. The project was developed with <strong>React</strong> and <strong>Javascript</strong>.</p>",
+      subtitle: "Website created to facilitate and encourage investment in IPOs",
+      context: "FIAP × B3",
+      "context-long": "Made at FIAP × B3",
+      story: {
+        context:
+          "FIAP and B3, the Brazilian Stock Exchange, challenged us to use technology to demystify IPO investments in Brazil.",
+        build:
+          "A website for beginner investors without easy access to IPO information, with an IPO comparison tool and detailed charts of each company's financials.",
+        credits:
+          "Our group was selected to present the project directly to B3.",
+      },
     },
     "raizes-solidarias": {
       subtitle:
         "Website created to manage a fictional solidarity garden against hunger",
-      description:
-        '<p><a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a> challenged us to find a way to use technology and innovation to address the issue of <strong>hunger</strong>. With that in mind, we developed <strong>Raizes Solidarias</strong> as a community urban garden project.</p><p>Users can participate as direct volunteers and also donate to and manage the garden in a <strong>gamified</strong> way. The donated amount is converted into virtual coins that can be used to purchase seeds, fertilizer, and other gardening supplies.</p>',
+      context: "FIAP",
+      "context-long": "Made at FIAP",
+      story: {
+        context: "FIAP challenged us to use technology and innovation to fight hunger.",
+        build:
+          "A community urban garden platform where people can volunteer or donate. Donations turn into virtual coins used to buy seeds, fertilizer and supplies, so taking part feels like a game.",
+        credits: "Kaue Caponero, Bruna Menegatti",
+      },
     },
     "valorant-web": {
       subtitle: "Website with information about the game Valorant",
-      description:
-        '<p>The project was created in partnership with <strong>Alexandre</strong>, who is a big fan of the game and invited me to help him utilize the <a href="https://valorant-api.com/">Riot Games API</a> to create a web system with information about the game.</p><p>In addition to a customizable and shareable banner generator, the website provides the main game information, such as agents, maps, weapons, and more.</p>',
+      context: "With Alexandre Souza",
+      "context-long": "With Alexandre Souza",
+      story: {
+        context:
+          "Alexandre, a big fan of the game, invited me to help him build a web app on top of the Riot Games API.",
+        build:
+          "A website with the game's main information (agents, maps, weapons and more) plus a customizable, shareable banner generator.",
+        credits: "Alexandre Souza",
+      },
     },
     "alura-studies": {
       subtitle: "Website for study management",
-      description:
-        '<p>The project was created along with the course <strong>"React: Writing with Typescript"</strong> from <a href="https://www.alura.com.br/" target="_blank" rel="noreferrer">Alura</a>, a technology course platform.</p><p>Through this course, I learned more about the Typescript language, CSS modules, React Hooks, and best practices such as <strong>DRY (Don\'t repeat yourself) and SRP (Single Responsibility Principle).</strong></p>',
+      context: "Alura course",
+      "context-long": "Made during the Alura course",
+      story: {
+        context: 'Built alongside Alura\'s "React: Writing with TypeScript" course.',
+        build:
+          "A study management app where I practiced TypeScript, CSS modules and React Hooks, along with principles like DRY and SRP.",
+        credits: "",
+      },
     },
     solar: {
       subtitle: "Electric car rental website",
-      description:
-        '<p><a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a> challenged us to use technology to improve urban mobility in Brazil.</p><p>With that in mind, we created Solar, a website for <strong>renting solar-powered electric cars</strong>, aiming to popularize electric vehicles, promote sustainability, optimize traffic flow, preserve wildlife, and reduce the number of parked cars.</p>',
+      context: "FIAP",
+      "context-long": "Made at FIAP",
+      story: {
+        context: "FIAP challenged us to use technology to improve urban mobility in Brazil.",
+        build:
+          "A website for renting solar-powered electric cars, aiming to popularize electric vehicles, promote sustainability and reduce the number of parked cars.",
+        credits: "FIAP students",
+      },
     },
     "nutri-tips": {
       subtitle: "Nutrition blog consuming an external API",
-      description:
-        '<p>During the early stages of my studies with <strong>React</strong>, I built this simple project of a nutrition blog with filters.</p><p>The data is consumed from the API provided for free by <a href="https://sujeitoprogramador.com/rn-api/?api=posts" target="_blank" rel="noreferrer">Sujeito Programador</a>.</p>',
+      context: "Side project",
+      "context-long": "A personal side project",
+      story: {
+        context: "One of my first React projects, built early in my studies.",
+        build:
+          "A nutrition blog with filters, consuming posts from Sujeito Programador's free API.",
+        credits: "",
+      },
     },
     bagify: {
       subtitle: "Luggage management app",
+      context: "FIAP × Copastur Hackathon",
+      "context-long": "Made at the FIAP × Copastur Hackathon",
+      story: {
+        context:
+          "During a hackathon by Copastur and FIAP, we were challenged to humanize the experience of air travelers.",
+        build:
+          "A baggage management app that lets travelers keep track of their belongings for a worry-free trip.",
+        credits: "David Almeida, Juliana Gonzales, Max Fernandes, Rafael Dibe",
+      },
+    },
+  },
+
+  comingSoon: {
+    "design-system-monorepo": {
+      title: "Design system monorepo",
       description:
-        '<p>During the <strong>Hackathon</strong> promoted by <a href="https://www.copastur.com.br/" target="_blank" rel="noreferrer">Copastur</a> and <a href="https://www.fiap.com.br/" target="_blank" rel="noreferrer">FIAP</a>, we were challenged to find a way to humanize the experience of airline travelers.</p><p>From this problem, <strong>Bagify</strong> was born: a baggage management app that allows users to have control over their belongings while traveling, ensuring a worry-free journey and the security of their belongings.</p>',
+        "Tokens, components and docs shared across apps in a single monorepo.",
+    },
+    "investment-simulator": {
+      title: "Investment simulator",
+      description:
+        "Compare how CDB, Tesouro Direto and funds grow over time, side by side.",
+    },
+    "ai-expense-report": {
+      title: "AI expense report",
+      description: "Snap a receipt, let AI extract the data and build the report for you.",
     },
   },
 };
