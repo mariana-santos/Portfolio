@@ -71,7 +71,9 @@ export default function ProjectDetails({ project, isOpen }) {
         </div>
         <div>
           <span className="pd-k">{t("projects.meta-year")}</span>
-          <span className="pd-v pd-tbd">{t("projects.year-tbd")}</span>
+          <span className={`pd-v ${project.year ? "" : "pd-tbd"}`}>
+            {project.year ?? t("projects.year-tbd")}
+          </span>
         </div>
         <div>
           <span className="pd-k">{t("projects.meta-type")}</span>

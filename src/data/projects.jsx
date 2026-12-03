@@ -32,6 +32,7 @@ export const projects = [
     params: "?start=681&autoplay=1",
     relevant: true,
     category: "academic",
+    year: 2021,
     skills: [
       getSkillById("react-native"),
       getSkillById("typescript"),
@@ -78,6 +79,7 @@ export const projects = [
       "https://app.souionicahml.com/public-viewer/bb848de0-57bc-11f0-898f-91106d9a2d68",
     relevant: true,
     category: "professional",
+    year: 2025,
     skills: [
       getSkillById("react"),
       getSkillById("typescript"),
@@ -98,6 +100,7 @@ export const projects = [
     video_id: "3nP4r-L_qqk",
     relevant: true,
     category: "academic",
+    year: 2023,
     skills: [
       getSkillById("react"),
       getSkillById("javascript"),
@@ -116,6 +119,7 @@ export const projects = [
     video_id: "SJV4n5QrA_Y",
     relevant: true,
     category: "academic",
+    year: 2023,
     skills: [
       getSkillById("next"),
       getSkillById("java"),
@@ -145,6 +149,7 @@ export const projects = [
     deploy: "https://valorant-web.vercel.app/",
     video_id: "v7-2ZHXoqwM",
     category: "personal",
+    year: 2023,
     skills: [
       getSkillById("next"),
       getSkillById("typescript"),
@@ -167,6 +172,7 @@ export const projects = [
     deploy: "https://alura-studies-mariana-santos.vercel.app/",
     video_id: "9NvLtuW9PwA",
     category: "personal",
+    year: 2023,
     skills: [
       getSkillById("react"),
       getSkillById("typescript"),
@@ -182,6 +188,7 @@ export const projects = [
     github: "https://github.com/mariana-santos/gs1",
     video_id: "nihtg3UWumg",
     category: "academic",
+    year: 2022,
     skills: [
       getSkillById("javascript"),
       getSkillById("figma"),
@@ -197,6 +204,7 @@ export const projects = [
     github: "https://github.com/mariana-santos/Nutri-Tips",
     video_id: "yguCXU8AqJM",
     category: "personal",
+    year: 2022,
     skills: [
       getSkillById("react"),
       getSkillById("javascript"),
@@ -213,6 +221,7 @@ export const projects = [
       "https://www.figma.com/design/tyvf7T8X9Q4iEKbUC6Xqmy/Wireframe?node-id=23-2028&p=f&t=rzA5lfewKbvYaOYR-0",
     video_id: "nihtg3UWumg",
     category: "academic",
+    year: 2023,
     skills: [
       getSkillById("react-native"),
       getSkillById("javascript"),
