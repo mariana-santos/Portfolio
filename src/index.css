@@ -26,6 +26,7 @@
   --tag-color-solid: #ebdafc;
   --primary25: rgba(150, 49, 244, 0.168) !important;
   --border-color: #e1e1e1;
+  --border-secondary: rgba(150, 49, 244, .3);
   --bg-wrap-img-card: #F3F4F8;
 }
 
@@ -54,6 +55,7 @@
   --tag-color-solid: #34194d;
   --primary25: rgba(82, 32, 128, 0.493) !important;
   --border-color: #261f2f;
+  --border-secondary: rgba(150, 49, 244, .3);;
   --bg-wrap-img-card: #16121b;
 }
 
@@ -84,6 +86,8 @@ a {
   column-gap: 5em;
   position: initial;
   scroll-margin-top: 6em;
+  max-width: 1240px;
+  margin: 0 auto;
 }
 
 .column{

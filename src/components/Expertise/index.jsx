@@ -13,20 +13,29 @@ import { useConfig } from "../../contexts/config";
 import { keys } from "../../locales/keys";
 import ExpertiseCard from "../ExpertiseCard";
 
-import { skills } from "../../data/skills";
+import { getSkillById } from "../../utils/getSkillById";
+
+// Skills por card: cada card mostra só as tecnologias relevantes para
+// aquela frente, em vez da lista completa repetida em todos.
+const SKILLS_BY_CARD = {
+  "web": ["javascript", "typescript", "react", "next", "wordpress"],
+  "arch": ["react", "typescript", "material-ui", "bootstrap", "tailwind"],
+  "mobile": ["react-native", "typescript", "javascript"],
+  "ux": ["figma", "webflow", "material-ui"],
+  "test": ["typescript", "javascript"],
+  "comm": ["scrum"],
+};
 
 export default function Expertise() {
   const { t } = useConfig();
 
-  const filteredSkills = skills.filter((skill) => !skill.hide);
-
   const cards = [
-    { key: "dev-web", Icon: HiOutlineCodeBracket, highlighted: true },
-    { key: "arq-frontend", Icon: HiOutlineSquares2X2 },
-    { key: "dev-mobile", Icon: HiOutlineDevicePhoneMobile },
-    { key: "ux-ui", Icon: HiOutlinePaintBrush },
-    { key: "test-quality", Icon: HiOutlineShieldCheck },
-    { key: "communication-collaboration", Icon: HiOutlineChatBubbleLeftRight },
+    { key: "web", Icon: HiOutlineCodeBracket, highlighted: true },
+    { key: "arch", Icon: HiOutlineSquares2X2 },
+    { key: "mobile", Icon: HiOutlineDevicePhoneMobile },
+    { key: "ux", Icon: HiOutlinePaintBrush },
+    { key: "test", Icon: HiOutlineShieldCheck },
+    { key: "comm", Icon: HiOutlineChatBubbleLeftRight },
   ].map((card) => {
     const expertiseKeys = keys.expertise(card.key);
 
@@ -35,6 +44,7 @@ export default function Expertise() {
       title: t(expertiseKeys.title),
       description: t(expertiseKeys.description),
       impact: t(expertiseKeys.impact),
+      skills: SKILLS_BY_CARD[card.key].map(getSkillById),
     };
   });
 
@@ -44,7 +54,7 @@ export default function Expertise() {
 
       <div className="expertise-cards">
         {cards.map((card) => (
-          <ExpertiseCard key={card.key} card={card} skills={filteredSkills} />
+          <ExpertiseCard key={card.key} card={card} skills={card.skills} />
         ))}
       </div>
 

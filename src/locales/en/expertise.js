@@ -2,7 +2,7 @@ export const expertise = {
   title: "Skills",
 
   list: {
-    "dev-web": {
+    "web": {
       title: "Frontend Development",
       description: [
         "I build modern, high-performance web applications using tools from the Javascript ecosystem, such as React and Next.js.",
@@ -13,7 +13,7 @@ export const expertise = {
         "Thousands of users impacted",
       ],
     },
-    "arq-frontend": {
+    "arch": {
       title: "Architecture",
       description: [
         "I design scalable frontend architectures, design tokens, UI kits, and standardization for large-scale projects.",
@@ -24,14 +24,14 @@ export const expertise = {
         "Reduced technical debt",
       ],
     },
-    "dev-mobile": {
+    "mobile": {
       title: "Mobile",
       description: [
         "I develop cross-platform mobile applications with a strong focus on user experience.",
       ],
       impact: ["High-performance apps", "Responsive and accessible projects"],
     },
-    "ux-ui": {
+    "ux": {
       title: "UI/UX Design",
       description: [
         "I build interfaces and prototypes, from low-fidelity wireframes to fully navigable interfaces.",
@@ -42,7 +42,7 @@ export const expertise = {
         "End-to-end projects, from design to implementation",
       ],
     },
-    "test-quality": {
+    "test": {
       title: "Testing and Quality",
       description: [
         "I value reliable, testable, clean, and maintainable code.",
@@ -50,7 +50,7 @@ export const expertise = {
       ],
       impact: ["Fewer bugs", "Pixel perfect UI"],
     },
-    "communication-collaboration": {
+    "comm": {
       title: "Communication",
       description: [
         "I recognize effective communication as a fundamental pillar for the success of any project.",

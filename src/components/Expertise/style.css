@@ -11,12 +11,9 @@
 
 .expertise-cards {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr 1.2fr 1fr;
-  grid-template-areas:
-    "dev-web dev-web arq-frontend test-quality"
-    "dev-mobile ux-ui ux-ui communication-collaboration";
-  grid-auto-rows: 1fr;
-  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-areas: "web web arch" "test ux ux" "comm comm mobile";
+  gap: 20px;
   align-content: center;
   justify-content: center;
 }
@@ -26,9 +23,9 @@
   .expertise-cards {
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-areas:
-      "dev-web dev-web arq-frontend"
-      "test-quality ux-ui ux-ui"
-      "communication-collaboration communication-collaboration dev-mobile"
+      "web web arch"
+      "test ux ux"
+      "comm comm mobile"
   }
 }
 
@@ -36,10 +33,10 @@
   .expertise-cards {
     grid-template-columns: 1.2fr 0.8fr;
     grid-template-areas:
-      "dev-web dev-web"
-      "test-quality arq-frontend"
-      "ux-ui ux-ui"
-      "communication-collaboration dev-mobile";
+      "web web"
+      "test arch"
+      "ux ux"
+      "comm mobile";
   }
 }
 
@@ -47,12 +44,12 @@
   .expertise-cards {
     grid-template-columns: 1fr;
     grid-template-areas:
-      "dev-web"
-      "test-quality"
-      "arq-frontend"
-      "ux-ui"
-      "communication-collaboration"
-      "dev-mobile"
+      "web"
+      "test"
+      "arch"
+      "ux"
+      "comm"
+      "mobile"
     ;
     align-items: start;
     grid-auto-rows: unset;
