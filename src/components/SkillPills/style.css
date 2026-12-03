@@ -39,3 +39,14 @@
     border-top: 1px solid var(--border-color);
     padding-top: 14px;
 }
+
+.skill-pills--outline .skill-pill{
+    background: var(--bg-light-strong);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .04);
+}
+
+.skill-pills--outline .skill-pill-icon{
+    width: 20px;
+    height: 20px;
+    background: var(--bg-light);
+}

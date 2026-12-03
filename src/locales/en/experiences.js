@@ -1,8 +1,11 @@
 export const experiences = {
   title: "Experience",
   technologies: "Technologies",
+  "stack-label": "stack",
   "filter-work": "Professional",
+  "filter-work-label": "Work history",
   "filter-academic": "Academic",
+  "filter-academic-label": "Education",
 
   list: {
     outliant: {

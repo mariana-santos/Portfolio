@@ -1,9 +1,6 @@
 import './style.css'
 
-import { BsBracesAsterisk, BsCalendarDate } from "react-icons/bs";
-import { GrLocationPin } from "react-icons/gr";
-import { FaCode } from "react-icons/fa6";
-import SkillsList from '../SkillsList';
+import { LuCalendar, LuMapPin, LuChevronRight } from "react-icons/lu";
 import Icon from '../Icon';
 import { useConfig } from '../../contexts/config';
 import { keys } from '../../locales/keys';
@@ -38,15 +35,15 @@ export default function ExperienceDetails({ experience }) {
 
         <div className="profile-details">
           <span className="profile-detail date">
-            <BsCalendarDate />
+            <LuCalendar />
             {t(experienceKeys.period)}
-            <span className="detail-extra">({t(experienceKeys.duration)})</span>
+            <em className="detail-pill">{t(experienceKeys.duration)}</em>
           </span>
 
           <span className="profile-detail">
-            <GrLocationPin />
+            <LuMapPin />
             {t(experienceKeys.location)}
-            <span className="detail-extra">({t(experienceKeys.workLocationType)})</span>
+            <em className="detail-pill">{t(experienceKeys.workLocationType)}</em>
           </span>
         </div>
       </div>
@@ -57,19 +54,18 @@ export default function ExperienceDetails({ experience }) {
 
           {details.map((detail) =>
             <li key={`${experience.id}-${detail}`}>
-              <BsBracesAsterisk />
+              <span className="detail-bullet-icon" aria-hidden="true">
+                <LuChevronRight />
+              </span>
               {detail}
             </li>
           )}
         </ul>
       }
 
-      <p className="experiences-subtitle">
-        <FaCode />
-        {t("experiences.technologies")}
-      </p>
+      <p className="experiences-subtitle">// {t("experiences.stack-label")}</p>
 
-      <SkillPills skills={experience.skills} keyPrefix={experience.id} />
+      <SkillPills skills={experience.skills} variant="outline" />
     </div>
   )
 }

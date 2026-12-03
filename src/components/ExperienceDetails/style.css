@@ -54,6 +54,12 @@
   color: var(--primary);
 }
 
+.experience-summary {
+  font: 400 1.08rem / 1.6 'Aleo', serif;
+  letter-spacing: -.01em;
+  color: var(--text-color);
+}
+
 .column.timeline-content {
   width: 1000px;
   max-width: 100%;
@@ -88,6 +94,15 @@
   margin-bottom: .5rem;
 }
 
+.detail-pill {
+  font: 600 .68rem "Source Code Pro", monospace;
+  font-style: normal;
+  color: var(--primary-stronger);
+  background: rgba(150, 49, 244, .1);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
 .headline-column {
   display: flex;
   flex-direction: column;
@@ -106,38 +121,46 @@
 }
 
 .experiences-subtitle {
-  font-weight: 600;
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  font-size: 1.1rem;
-  margin-top: 2rem;
-}
-
-.experiences-subtitle svg {
-  color: var(--secondary);
+  font: 500 .76rem "Source Code Pro", monospace;
+  color: var(--primary-stronger);
+  margin-top: 1.5rem;
+  margin-bottom: .6rem;
 }
 
 .experience-details {
   list-style: none;
+  margin: 0 0 1.5rem;
   padding: 0;
-  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: .95rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
 }
 
 .experience-details li {
-  display: inline-flex;
-  gap: .4rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
 }
 
-.experience-details li:not(:last-child) {
-  margin-bottom: 1rem;
+.detail-bullet-icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  border-radius: 6px;
+  background: rgba(150, 49, 244, .1);
+  color: var(--primary-stronger);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.experience-details svg {
-  color: var(--secondary);
-  min-width: 1.5rem;
-  font-size: 1.3rem;
-  margin-top: .1rem;
+.detail-bullet-icon svg {
+  width: 11px;
+  height: 11px;
 }
 
 @media screen and (max-width: 1000px) {
@@ -157,10 +180,6 @@
 
   .experience-title {
     font-size: 1.05rem;
-  }
-
-  .detail-extra {
-    display: none;
   }
 
   .experience-name, .experience-level {
@@ -184,11 +203,6 @@
     border-bottom: solid 1px var(--border-color);
     margin-bottom: .5rem;
     padding-bottom: .5rem;
-  }
-
-  .experience-summary {
-    font: 400 1.08rem / 1.6 'Aleo', serif;
-    letter-spacing: -.01em;
   }
 
   .experiences-skills {
