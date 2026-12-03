@@ -1,0 +1,41 @@
+.skill-pills{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-pill{
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 11px 5px 6px;
+    border-radius: 999px;
+    background: var(--bg-light);
+    font-size: .8rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.skill-pill-icon{
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    flex: none;
+    background: var(--bg-light-strong);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill-pill-dot{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex: none;
+    background: #c395f2;
+}
+
+.skill-pills--bordered{
+    border-top: 1px solid var(--border-color);
+    padding-top: 14px;
+}

@@ -2,7 +2,7 @@ export const expertise = {
   title: "Habilidades",
 
   list: {
-    "dev-web": {
+    "web": {
       title: "Desenvolvimento Frontend",
       description: [
         "Crio aplicações web modernas e de alta performance com ferramentas baseadas no ecossistema Javascript, como o React e o Next.js.",
@@ -11,9 +11,11 @@ export const expertise = {
       impact: [
         "-40% no tempo de carregamento com otimizações de performance",
         "Milhares de usuários impactados",
+        "Interfaces totalmente responsivas e acessíveis",
+        "SEO otimizado com SSR do Next.js",
       ],
     },
-    "arq-frontend": {
+    "arch": {
       title: "Arquitetura",
       description: [
         "Desenvolvo arquiteturas frontend escaláveis, design tokens, UI kits e padronização em projetos de grande porte.",
@@ -24,7 +26,7 @@ export const expertise = {
         "Redução de technical debt",
       ],
     },
-    "dev-mobile": {
+    "mobile": {
       title: "Mobile",
       description: [
         "Desenvolvo aplicações móveis cross-platform com ênfase na experiência do usuário.",
@@ -34,7 +36,7 @@ export const expertise = {
         "Projetos responsivos e acessíveis",
       ],
     },
-    "ux-ui": {
+    "ux": {
       title: "Design UI/UX",
       description: [
         "Implemento interfaces e protótipos, desde wireframes de baixa fidelidade até interfaces completas e navegáveis.",
@@ -45,7 +47,7 @@ export const expertise = {
         "Projetos completos, do design à implementação",
       ],
     },
-    "test-quality": {
+    "test": {
       title: "Testes e Qualidade",
       description: [
         "Prezo por código confiável, testável, limpo e fácil de manter.",
@@ -53,7 +55,7 @@ export const expertise = {
       ],
       impact: ["Redução de bugs", "Pixel perfect UI"],
     },
-    "communication-collaboration": {
+    "comm": {
       title: "Comunicação",
       description: [
         "Reconheço a comunicação eficaz como um pilar fundamental para o sucesso de qualquer projeto.",

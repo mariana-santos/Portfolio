@@ -13,10 +13,18 @@ import {
   SiBootstrap,
   SiStyledcomponents,
   SiRadixui,
+  SiKotlin,
+  SiCypress,
+  SiVitest,
+  SiTestinglibrary,
 } from "react-icons/si";
 
 import { BsFillDatabaseFill, BsWordpress } from "react-icons/bs";
 import { DiSass } from "react-icons/di";
+import { IoLanguageSharp, IoDocumentTextOutline } from "react-icons/io5";
+import { VscDebugConsole } from "react-icons/vsc";
+import { HiOutlineTemplate } from "react-icons/hi";
+import { PiPaintBrushDuotone } from "react-icons/pi";
 
 import './style.css'
 
@@ -35,6 +43,10 @@ const iconLibraries = {
     SiBootstrap,
     SiStyledcomponents,
     SiRadixui,
+    SiKotlin,
+    SiCypress,
+    SiVitest,
+    SiTestinglibrary,
   },
   bs: {
     BsFillDatabaseFill,
@@ -42,6 +54,19 @@ const iconLibraries = {
   },
   di: {
     DiSass,
+  },
+  io: {
+    IoLanguageSharp,
+    IoDocumentTextOutline,
+  },
+  vsc: {
+    VscDebugConsole,
+  },
+  hi: {
+    HiOutlineTemplate,
+  },
+  pi: {
+    PiPaintBrushDuotone,
   },
 };
 

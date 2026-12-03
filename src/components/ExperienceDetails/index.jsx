@@ -7,6 +7,7 @@ import SkillsList from '../SkillsList';
 import Icon from '../Icon';
 import { useConfig } from '../../contexts/config';
 import { keys } from '../../locales/keys';
+import SkillPills from '../SkillPills';
 
 export default function ExperienceDetails({ experience }) {
   const { t } = useConfig();
@@ -22,13 +23,14 @@ export default function ExperienceDetails({ experience }) {
         <div className="experience-headline">
           <Icon
             icon={{ ...experience.icon, alt: t(experienceKeys.logoAlt) }}
-            rounded
-            size={60}
+            size={52}
           />
           <div className="headline-column">
             <h3 className="experience-title">{t(experienceKeys.title)}</h3>
             <div className="experience-subtitle">
-              <span className="experience-name">{name}</span>
+              <a href={experience.link} target="_blank" rel="noopener noreferrer" className="experience-name">
+                {name}
+              </a>
               <span className="experience-level">{t(experienceKeys.level)}</span>
             </div>
           </div>
@@ -67,7 +69,7 @@ export default function ExperienceDetails({ experience }) {
         {t("experiences.technologies")}
       </p>
 
-      <SkillsList skills={experience.skills} style="icon" keyPrefix={experience.id} />
+      <SkillPills skills={experience.skills} keyPrefix={experience.id} />
     </div>
   )
 }

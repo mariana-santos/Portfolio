@@ -6,7 +6,7 @@ import { useConfig } from "../../contexts/config";
 import { keys } from "../../locales/keys";
 
 import { useEffect, useState } from "react";
-import SkillIcon from "../Icon";
+import SkillPills from "../SkillPills";
 
 function roleFor(project, t) {
   if (!project.team?.length) return t("projects.role-solo");
@@ -81,15 +81,8 @@ export default function ProjectDetails({ project, isOpen }) {
         </div>
       </div>
 
-      <div className="pd-pills pd-anim">
-        {project.skills.map((skill) => (
-          <span className="pd-pill" key={skill.id}>
-            <span className="pd-pill-icon">
-              <SkillIcon icon={skill.icon} size={13} />
-            </span>
-            {t(keys.skill(skill.id).name)}
-          </span>
-        ))}
+      <div className="pd-skills pd-anim">
+        <SkillPills skills={project.skills} />
       </div>
 
       <div className="pd-sec pd-anim">

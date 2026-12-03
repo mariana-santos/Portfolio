@@ -1,5 +1,7 @@
-import SkillsList from '../SkillsList'
+import SkillPills from '../SkillPills';
 import './style.css'
+
+import { MdOutlineArrowOutward } from "react-icons/md";
 
 export default function ExpertiseCard({ card, skills }) {
   return (
@@ -15,14 +17,30 @@ export default function ExpertiseCard({ card, skills }) {
         ))}
       </div>
       <div className="impact-badges">
-        {card.impact.map((impact, index) => (
-          <span key={index}>{impact}</span>
-        ))}
+        {card.impact.map((impact, index) => {
+          const statMatch = /^([+-]?\d+%)\s+(.+)$/.exec(impact);
+
+          if (statMatch) {
+            return (
+              <span className="impact-stat" key={index}>
+                <span className="impact-stat-n">{statMatch[1]}</span>
+                <span className="impact-stat-c">{statMatch[2]}</span>
+              </span>
+            );
+          }
+
+          return (
+            <span className="impact-badge" key={index}>
+              <span className="impact-icon"><MdOutlineArrowOutward /></span>
+              {impact}
+            </span>
+          );
+        })}
       </div>
 
-      <SkillsList skills={skills} style="badge" animate showTopBorder keyPrefix={card.key} />
+      <SkillPills skills={skills} bordered />
 
-      {<card.Icon className="card-icon" />}
+      <card.Icon className="card-icon" />
     </div>
   )
 }

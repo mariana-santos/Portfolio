@@ -102,5 +102,55 @@ export const skills = {
       summary:
         "Webflow é uma plataforma de desenvolvimento visual que integra design, CMS e hospedagem.",
     },
+    kotlin: {
+      name: "Kotlin",
+      summary:
+        "Kotlin é uma linguagem moderna para desenvolvimento nativo Android.",
+    },
+    cypress: {
+      name: "Cypress",
+      summary:
+        "Cypress é um framework de testes end-to-end para aplicações web.",
+    },
+    vitest: {
+      name: "Vitest",
+      summary:
+        "Vitest é um framework de testes unitários rápido, feito para projetos Vite.",
+    },
+    "react-testing-library": {
+      name: "React Testing Library",
+      summary:
+        "React Testing Library é uma biblioteca de testes focada no comportamento do usuário.",
+    },
+    wireframes: {
+      name: "Wireframes",
+      summary:
+        "Wireframes são layouts de baixa fidelidade usados para planejar estrutura e fluxo.",
+    },
+    prototyping: {
+      name: "Prototipação",
+      summary:
+        "Prototipação transforma telas estáticas em fluxos navegáveis para validar interações.",
+    },
+    "automated-tests": {
+      name: "Testes Automatizados",
+      summary:
+        "Testes automatizados garantem a qualidade do produto e evitam regressões.",
+    },
+    debugging: {
+      name: "Debugging",
+      summary:
+        "Debugging é o processo de localizar e corrigir problemas no código.",
+    },
+    documentation: {
+      name: "Documentação",
+      summary:
+        "Documentação mantém times alinhados sobre como e por que as coisas funcionam.",
+    },
+    "english-portuguese": {
+      name: "Inglês e Português",
+      summary:
+        "Fluente em inglês e português, o que facilita a comunicação com times locais e internacionais.",
+    },
   },
 };
