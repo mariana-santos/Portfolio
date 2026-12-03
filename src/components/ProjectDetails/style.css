@@ -118,34 +118,8 @@
     color: var(--text-secondary);
 }
 
-.pd-pills{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
+.pd-skills{
     margin-top: 22px;
-}
-
-.pd-pill{
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 5px 11px 5px 6px;
-    border-radius: 999px;
-    background: var(--bg-light);
-    font-size: .8rem;
-    font-weight: 600;
-    color: var(--text-color);
-}
-
-.pd-pill-icon{
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    flex: none;
-    background: var(--bg-light-strong);
-    display: flex;
-    align-items: center;
-    justify-content: center;
 }
 
 .pd-sec{
