@@ -4,7 +4,7 @@
 }
 
 @media screen and (max-width: 768px) {
-  .filter {
+  .pill-track.filter {
     display: flex;
     flex-wrap: nowrap;
     width: 100%;
