@@ -34,6 +34,7 @@ export const home = {
 
   about: {
     title: "Sobre mim",
+    heading: "Prazer em te conhecer",
     "image-alt": "Foto de Mariana Santos",
     body:
       "A tecnologia está presente na minha vida de diversas formas desde a infância. O início se deu com um curso de informática aos 10 anos, onde aprendi os básicos de <strong>Software, Hardware e Pacote Office</strong>.<br/><br/>" +

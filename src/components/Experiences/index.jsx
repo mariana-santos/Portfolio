@@ -7,6 +7,7 @@ import { LuBriefcase, LuGraduationCap } from "react-icons/lu";
 import ExperienceDetails from "../ExperienceDetails";
 import Timeline from "../Timeline";
 import Switcher from "../Switcher";
+import Heading from "../Heading";
 
 import { experiences } from "../../data/experiences";
 
@@ -20,7 +21,7 @@ export default function Experiences() {
 
   return (
     <section className="container" id="experience" data-aos="fade-up">
-      <h2 className="code">{t("experiences.title")}</h2>
+      <Heading eyebrow={t("experiences.title")} title={t("experiences.heading")} />
 
       <div className="experiences-wrapper">
         <Switcher
@@ -48,8 +49,6 @@ export default function Experiences() {
           renderItem={(experience) => <ExperienceDetails experience={experience} />}
         />
       </div>
-
-      <h2 className="code close">{t("experiences.title")}</h2>
     </section>
   );
 }

@@ -1,0 +1,78 @@
+.section-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 2em 0;
+}
+
+.section-heading-chip {
+  font: 600 .78rem "Source Code Pro", monospace;
+  text-transform: lowercase;
+  background: rgba(150, 49, 244, .13);
+  color: var(--primary-stronger);
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+.section-heading-title {
+  margin: 0;
+  font: 800 clamp(2rem, 4vw, 2.8rem) / 1.08 "Aleo", serif;
+  letter-spacing: -.045em;
+  color: var(--text-color);
+}
+
+.section-heading-sel {
+  position: relative;
+  display: inline-block;
+  cursor: default;
+}
+
+.section-heading-frame {
+  position: absolute;
+  inset: -6px -10px;
+  border: 1.5px solid var(--primary);
+  opacity: 0;
+  transform: scale(1.03);
+  pointer-events: none;
+  transition: opacity .25s, transform .4s cubic-bezier(.2, .7, .3, 1);
+}
+
+.section-heading-frame i {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--bg-light-strong);
+  border: 1.5px solid var(--primary);
+  box-sizing: border-box;
+}
+
+.section-heading-frame .corner-tl { left: -5px; top: -5px; }
+.section-heading-frame .corner-tr { right: -5px; top: -5px; }
+.section-heading-frame .corner-bl { left: -5px; bottom: -5px; }
+.section-heading-frame .corner-br { right: -5px; bottom: -5px; }
+
+.section-heading-cursor {
+  position: absolute;
+  right: -30px;
+  bottom: -24px;
+  opacity: 0;
+  transform: translate(36px, 28px);
+  pointer-events: none;
+  transition: opacity .25s, transform .55s cubic-bezier(.2, .7, .3, 1);
+  color: var(--primary);
+}
+
+.section-heading-sel:hover .section-heading-frame,
+.section-heading-sel:hover .section-heading-cursor {
+  opacity: 1;
+  transform: none;
+}
+
+@media screen and (max-width: 768px) {
+  .section-heading-frame,
+  .section-heading-cursor {
+    display: none;
+  }
+}

@@ -1,5 +1,6 @@
 export const projects = {
   title: "Projetos",
+  heading: "Coisas que eu construí",
   featured: "Destaque",
   personal: "Pessoal",
   academic: "Acadêmico",

@@ -12,17 +12,18 @@ import "./style.css";
 import { useConfig } from "../../contexts/config";
 import { keys } from "../../locales/keys";
 import ExpertiseCard from "../ExpertiseCard";
+import Heading from "../Heading";
 
 import { getSkillById } from "../../utils/getSkillById";
 
 // Skills por card: cada card mostra só as tecnologias relevantes para
-// aquela frente, em vez da lista completa repetida em todos.
+// aquela frente
 const SKILLS_BY_CARD = {
   "web": ["react", "next", "typescript", "javascript", "scss", "webflow"],
   "arch": ["typescript", "styled-components", "tailwind"],
   "mobile": ["react-native", "typescript", "kotlin", "java"],
   "ux": ["figma", "wireframes", "prototyping"],
-  "test": ["automated-tests", "debugging", "cypress", "vitest", "react-testing-library"],
+  "test": ["debugging", "cypress", "vitest", "react-testing-library"],
   "comm": ["english-portuguese", "scrum", "documentation"],
 };
 
@@ -50,15 +51,13 @@ export default function Expertise() {
 
   return (
     <section className="container" id="expertise" data-aos="fade-up">
-      <h2 className="code">{t("expertise.title")}</h2>
+      <Heading eyebrow={t("expertise.title")} title={t("expertise.heading")} />
 
       <div className="expertise-cards">
         {cards.map((card) => (
           <ExpertiseCard key={card.key} card={card} skills={card.skills} />
         ))}
       </div>
-
-      <h2 className="code close">{t("expertise.title")}</h2>
     </section>
   );
 }

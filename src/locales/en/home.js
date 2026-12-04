@@ -34,6 +34,7 @@ export const home = {
 
   about: {
     title: "About me",
+    heading: "Nice to meet you",
     "image-alt": "Photo of Mariana Santos",
     body:
       "Technology has been in my life in several ways since I was a kid. It all began when I took a basic computer course at the age of 10. There I learned the fundamentals of <strong>Software, Hardware, and the programs in the Office Suite</strong>.<br/><br/>" +

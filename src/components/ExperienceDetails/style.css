@@ -2,10 +2,6 @@
   padding-bottom: 1em;
 }
 
-#experience .close{
-  margin-top: .5em;
-}
-
 .experience-profile {
   display: flex;
   gap: 1rem;

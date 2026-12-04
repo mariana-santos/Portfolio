@@ -1,6 +1,7 @@
 import "./style.css";
 import Card from "../Card";
 import Filter from "../Filter";
+import Heading from "../Heading";
 import { useConfig } from "../../contexts/config";
 import { useState } from "react";
 
@@ -21,7 +22,7 @@ export default function Projects({ setIsOpen, setSelected }) {
   return (
     <section className="container" id="projects">
       <div className="projects-header">
-        <h2 className="code">{t("projects.title")}</h2>
+        <Heading eyebrow={t("projects.title")} title={t("projects.heading")} />
 
         <Filter value={filterSelected} onChange={setFilterSelected} />
       </div>
@@ -35,8 +36,6 @@ export default function Projects({ setIsOpen, setSelected }) {
           <Card project={project} comingSoon key={project.id} />
         ))}
       </div>
-
-      <h2 className="code close">{t("projects.title")}</h2>
     </section>
   );
 }

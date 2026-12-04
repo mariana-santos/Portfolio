@@ -1,5 +1,6 @@
 export const expertise = {
   title: "Skills",
+  heading: "What I bring to a team",
 
   list: {
     "web": {

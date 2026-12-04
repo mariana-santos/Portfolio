@@ -80,67 +80,6 @@ header {
     transform: rotate(0deg) scale(1);
 }
 
-.code,
-.code * {
-    font-family: 'Source Code Pro', sans-serif;
-    letter-spacing: .07em;
-    color: var(--text-color);
-    text-transform: lowercase;
-}
-
-.code::before {
-    content: '\3c';
-    letter-spacing: .2em;
-}
-
-.code::after {
-    content: '\3e';
-    letter-spacing: .2em;
-}
-
-.autoclose::after {
-    content: '/\3e';
-}
-
-.code::before,
-.code::after {
-    color: var(--primary);
-    font-weight: bold;
-}
-
-.navbar .code:not(:last-of-type) {
-    border-bottom: solid 1px var(--border-color);
-}
-
-.navbar .code:hover {
-    background-color: var(--primary25);
-}
-
-.code {
-    font-size: 2.3em;
-    margin-bottom: 1.5em;
-    width: 100%;
-    position: relative;
-    left: -2em;
-    display: block;
-}
-
-.code.close {
-    text-align: end;
-    opacity: .3;
-    margin-bottom: 1.5em;
-    margin-top: 1.5em;
-    left: 2em;
-}
-
-.code.close::before {
-    content: '\3c/';
-}
-
-.code {
-    display: block !important;
-}
-
 .logo{
     margin: auto 0;
 }
@@ -362,26 +301,12 @@ header {
     .navbar ul {
         right: 5em;
     }
-
-    .code {
-        font-size: 1.7em;
-    }
 }
 
 @media screen and (max-width: 768px) {
     .navbar ul {
         width: 100vw;
         left: 0;
-    }
-
-    .code {
-        font-size: 1.4em;
-        left: -1em;
-    }
-
-    .code.close{
-        right: -1em;
-        left: initial;
     }
 
     .navbar {

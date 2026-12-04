@@ -1,5 +1,6 @@
 export const experiences = {
   title: "Experience",
+  heading: "Where I've worked",
   technologies: "Technologies",
   "stack-label": "stack",
   "filter-work": "Professional",
