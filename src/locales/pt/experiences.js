@@ -3,6 +3,7 @@ export const experiences = {
   heading: "Onde eu já trabalhei",
   technologies: "Tecnologias",
   "stack-label": "stack",
+  "filter-hint": "// Escolha a sua origem",
   "filter-work": "Profissional",
   "filter-work-label": "Histórico profissional",
   "filter-academic": "Acadêmica",

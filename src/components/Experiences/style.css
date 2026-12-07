@@ -11,3 +11,16 @@
   max-width: 1200px;
   gap: 3rem;
 }
+
+.experiences-intro {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.experiences-intro-note {
+  margin: 0;
+  font: 400 .82rem "Source Code Pro", monospace;
+  color: var(--text-secondary);
+}

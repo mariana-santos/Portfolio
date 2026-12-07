@@ -24,23 +24,27 @@ export default function Experiences() {
       <Heading eyebrow={t("experiences.title")} title={t("experiences.heading")} />
 
       <div className="experiences-wrapper">
-        <Switcher
-          ariaLabel={t("experiences.title")}
-          value={selectedOption}
-          onChange={setSelectedOption}
-          options={[
-            {
-              value: "work",
-              icon: <LuBriefcase />,
-              title: t("experiences.filter-work"),
-            },
-            {
-              value: "academic",
-              icon: <LuGraduationCap />,
-              title: t("experiences.filter-academic"),
-            },
-          ]}
-        />
+        <div className="experiences-intro">
+          <p className="experiences-intro-note">{t("experiences.filter-hint")}</p>
+
+          <Switcher
+            ariaLabel={t("experiences.title")}
+            value={selectedOption}
+            onChange={setSelectedOption}
+            options={[
+              {
+                value: "work",
+                icon: <LuBriefcase />,
+                title: t("experiences.filter-work"),
+              },
+              {
+                value: "academic",
+                icon: <LuGraduationCap />,
+                title: t("experiences.filter-academic"),
+              },
+            ]}
+          />
+        </div>
 
         <Timeline
           items={filteredExperiences}
