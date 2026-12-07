@@ -214,37 +214,37 @@ export const skills = [
   {
     id: "claude",
     type: "tool",
-    icon: null,
+    icon: { lib: "lu", name: "LuBot", color: "#6B7280" },
     hide: true,
   },
   {
     id: "claude-code",
     type: "tool",
-    icon: null,
+    icon: { lib: "lu", name: "LuTerminal", color: "#6B7280" },
     hide: true,
   },
   {
     id: "claude-design",
     type: "tool",
-    icon: null,
+    icon: { lib: "lu", name: "LuPenTool", color: "#6B7280" },
     hide: true,
   },
   {
     id: "cursor",
     type: "tool",
-    icon: null,
+    icon: { lib: "lu", name: "LuTextCursor", color: "#6B7280" },
     hide: true,
   },
   {
     id: "mcp-agents",
     type: "other",
-    icon: null,
+    icon: { lib: "lu", name: "LuNetwork", color: "#6B7280" },
     hide: true,
   },
   {
     id: "prompt-engineering",
     type: "other",
-    icon: null,
+    icon: { lib: "lu", name: "LuSparkle", color: "#6B7280" },
     hide: true,
   },
 ];

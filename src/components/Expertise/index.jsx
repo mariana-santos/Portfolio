@@ -1,11 +1,11 @@
 import {
   HiOutlineChatBubbleLeftRight,
-  HiOutlineSparkles,
   HiOutlineSquares2X2,
   HiOutlinePaintBrush,
   HiOutlineShieldCheck,
   HiOutlineCodeBracket
 } from "react-icons/hi2";
+import { LuSparkles } from "react-icons/lu";
 
 import "./style.css";
 
@@ -34,7 +34,7 @@ export default function Expertise() {
     { key: "web", Icon: HiOutlineCodeBracket, highlighted: true },
     { key: "arch", Icon: HiOutlineSquares2X2 },
     { key: "test", Icon: HiOutlineShieldCheck },
-    { key: "ai", Icon: HiOutlineSparkles },
+    { key: "ai", Icon: LuSparkles, highlighted: true },
     { key: "ux", Icon: HiOutlinePaintBrush },
     { key: "comm", Icon: HiOutlineChatBubbleLeftRight },
   ].map((card) => {
