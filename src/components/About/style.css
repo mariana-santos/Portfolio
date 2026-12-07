@@ -36,10 +36,6 @@
   color: var(--text-secondary);
 }
 
-.intro-highlight {
-  color: var(--primary-stronger);
-}
-
 @media screen and (max-width: 768px) {
   #about {
     gap: 2em;

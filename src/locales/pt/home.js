@@ -55,7 +55,9 @@ export const home = {
       },
     },
     "milestones-empty-gallery": "Mais fotos em breve.",
-    "milestones-hint": "passe o mouse por um ano para saber mais",
+    "engineer-intro":
+      "Tenho bastante experiência transformando <span class=\"intro-highlight\">curiosidade em código</span>. Hoje construo soluções para clientes globais como Engenheira de Software Frontend. Aqui está a minha jornada.",
+    "milestones-hint": "passe o mouse em um ano para abrir as fotos",
     person: {
       music: {
         title: "Música",
@@ -128,8 +130,8 @@ export const home = {
     },
     milestones: {
       "milestone-1": {
-        tag: "Microcamp",
-        title: "O início",
+        tag: "o início",
+        title: "Onde tudo começou",
         description:
           "Eu fui uma criança curiosa, principalmente quando o assunto era <span class=\"milestone-highlight\">tecnologia</span>. Sempre quis entender por que as coisas eram do jeito que eram e como funcionavam. Essa curiosidade me levou a um curso de informática que fiz aos sábados, aos 10 anos de idade. Foi ali que percebi que a tecnologia seria o meu <span class=\"milestone-highlight\">futuro</span>.",
         images: {
@@ -139,29 +141,31 @@ export const home = {
         },
       },
       "milestone-2": {
-        tag: "ETEC de Guaianazes",
+        tag: "primeira linha de código",
         title: "Encontrando meu caminho",
         description:
           "Depois de muita dedicação, entrei na <span class=\"milestone-highlight\">ETEC de Guaianazes</span>, uma escola técnica pública de São Paulo, onde cursei o técnico em Desenvolvimento de Sistemas. Cercada de gente inteligente e talentosa, me apaixonei pela <span class=\"milestone-highlight\">Engenharia de Software</span> e soube que havia encontrado minha carreira.",
         images: {
           badge: "Exibindo o crachá de aluna da ETEC em um dos meus primeiros dias de aula.",
+          "exam-result": "Agradecendo ao meu professor após ficar em 8º lugar no vestibulinho da ETEC.",
           "final-project": "Telas do meu TCC do técnico: um app de finanças pessoais.",
           classmates: "A turma da ETEC de Guaianazes que sempre me inspirou.",
         },
       },
       "milestone-3": {
-        tag: "FIAP",
+        tag: "bolsa de 100%",
         title: "Ensino superior",
         description:
           "Com o caminho da carreira já definido, me dediquei e conquistei uma <span class=\"milestone-highlight\">bolsa de estudos 100%</span> para cursar Análise e Desenvolvimento de Sistemas na FIAP. Meu empenho e minha perseverança valeram a pena quando meu grupo foi selecionado para apresentar nosso projeto diretamente para a <span class=\"milestone-highlight\">B3</span>, a Bolsa de Valores brasileira.",
         images: {
           award: "Comemorando no palco após ganhar o segundo lugar em uma das competições da FIAP.",
+          graduation: "Dia da formatura — graduação em Análise e Desenvolvimento de Sistemas.",
           hackathon: "Concentrada programando durante um hackathon na FIAP.",
           "b3-presentation": "Apresentando nosso projeto sobre IPO diretamente para a B3, a Bolsa de Valores brasileira.",
         },
       },
       "milestone-4": {
-        tag: "Time global",
+        tag: "virada internacional",
         title: "Trabalhando e vivendo internacionalmente",
         description:
           "Em 2024, alcancei uma conquista da qual tenho muito orgulho: entrar para um time global, atendendo <span class=\"milestone-highlight\">clientes internacionais</span>. No ano seguinte, fui ainda mais longe e me mudei para Malta por dois meses para estudar <span class=\"milestone-highlight\">Business English</span>, aproveitando o período para também viajar sozinha pela Europa. Um momento de virada de chave para a menina curiosa e cheia de esperança que eu fui.",

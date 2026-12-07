@@ -42,7 +42,9 @@ export const home = {
       "Then I decided to study at <strong>FIAP</strong>, considered the top technology college in Brazil. With a lot of effort I got a full scholarship to pursue a degree in <strong>Analysis and Systems Development</strong>.<br/><br/>" +
       "In addition, I have been working professionally as a <strong>Frontend Developer</strong> since I was 18. (Literally. I signed the contract the exact day I turned 18.) Ever since then I have been enhancing my skills in prestigious companies, such as Agência Choveu (Marketing) and FTD Educação.",
     "milestones-empty-gallery": "More photos coming soon.",
-    "milestones-hint": "hover a year learn more",
+    "engineer-intro":
+      "I have a lot of experience turning <span class=\"intro-highlight\">curiosity into code</span>. Today building for global clients as a Frontend Engineer. Here's my journey so far.",
+    "milestones-hint": "hover a year to open its photos",
     switch: {
       intro: {
         note: "// I have two sides, pick one",
@@ -128,8 +130,8 @@ export const home = {
     },
     milestones: {
       "milestone-1": {
-        tag: "Microcamp",
-        title: "The beginning",
+        tag: "the beginning",
+        title: "Where it all started",
         description:
           "I was a curious kid, especially when it came to <span class=\"milestone-highlight\">technology</span>. I always wondered why things were the way they were and applied to things 100%, from pre-school to university. That curiosity eventually led me to a computer course I took on Saturdays at the age of 10. That's when I realized technology would be my <span class=\"milestone-highlight\">future</span>.",
         images: {
@@ -139,7 +141,7 @@ export const home = {
         },
       },
       "milestone-2": {
-        tag: "ETEC de Guaianazes",
+        tag: "first line of code",
         title: "Found my calling",
         description:
           "After a lot of dedication, I got into <span class=\"milestone-highlight\">ETEC de Guaianazes</span>, a public technical school in São Paulo, where I studied a technical program in Systems Development. Surrounded by intelligent, talented people, I fell in love with <span class=\"milestone-highlight\">Software Engineering</span> and I knew I had found my career.",
@@ -151,7 +153,7 @@ export const home = {
         },
       },
       "milestone-3": {
-        tag: "FIAP",
+        tag: "100% scholarship",
         title: "Higher education",
         description:
           "With my career path chosen, I dedicated myself and earned a <span class=\"milestone-highlight\">100% scholarship</span> to study Analysis and Systems Development at FIAP. My commitment and perseverance paid off when my group was selected to present our project directly to <span class=\"milestone-highlight\">B3</span>, the Brazilian Stock Exchange.",
@@ -163,7 +165,7 @@ export const home = {
         },
       },
       "milestone-4": {
-        tag: "Global experience",
+        tag: "going global",
         title: "Becoming international",
         description:
           "In 2024 I reached a milestone I'm especially proud of: joining a <span class=\"milestone-highlight\">global team</span> serving an international client base. The following year I pushed myself even further and moved to Malta for two months to study <span class=\"milestone-highlight\">Business English</span>, using the time to also travel solo through Greece and Italy. A full-circle moment for the curious, hopeful little girl I once was.",
