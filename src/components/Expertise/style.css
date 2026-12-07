@@ -11,7 +11,7 @@
 .expertise-cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-areas: "web web arch" "test ux ux" "comm comm mobile";
+  grid-template-areas: "web web arch" "test ai ai" "ux ux comm";
   gap: 20px;
   align-content: center;
   justify-content: center;
@@ -23,8 +23,8 @@
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-areas:
       "web web arch"
-      "test ux ux"
-      "comm comm mobile"
+      "test ai ai"
+      "ux ux comm"
   }
 }
 
@@ -34,8 +34,8 @@
     grid-template-areas:
       "web web"
       "test arch"
-      "ux ux"
-      "comm mobile";
+      "ai ai"
+      "ux comm";
   }
 }
 
@@ -46,14 +46,14 @@
       "web"
       "test"
       "arch"
+      "ai"
       "ux"
       "comm"
-      "mobile"
     ;
     align-items: start;
     grid-auto-rows: unset;
   }
-  
+
   .skill-card {
     align-self: start;
     height: auto;

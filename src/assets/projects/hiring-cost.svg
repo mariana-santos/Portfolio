@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cs-ill" viewBox="0 0 320 200" aria-hidden="true">
+  <rect x="28" y="24" width="60" height="18" rx="9" fill="none" stroke="#d9c8ef" stroke-width="2"/>
+  <rect x="100" y="22" width="70" height="20" rx="10" fill="rgb(149,49,244)"/>
+  <circle cx="40" cy="78" r="12" fill="#f3f1f7" stroke="rgb(149,49,244)" stroke-width="2"/>
+  <text x="40" y="81" font-size="8" text-anchor="middle" fill="rgb(117,17,212)" font-family="monospace" font-weight="700">BR</text>
+  <rect x="62" y="70" width="140" height="16" rx="8" fill="rgb(149,49,244)"/>
+  <rect x="210" y="70" width="40" height="16" rx="8" fill="#e4e1ea"/>
+  <circle cx="40" cy="110" r="12" fill="#f3f1f7" stroke="rgb(149,49,244)" stroke-width="2"/>
+  <text x="40" y="113" font-size="8" text-anchor="middle" fill="rgb(117,17,212)" font-family="monospace" font-weight="700">US</text>
+  <rect x="62" y="102" width="90" height="16" rx="8" fill="#c395f2"/>
+  <rect x="160" y="102" width="40" height="16" rx="8" fill="#e4e1ea"/>
+  <circle cx="40" cy="142" r="12" fill="#f3f1f7" stroke="rgb(149,49,244)" stroke-width="2"/>
+  <text x="40" y="145" font-size="8" text-anchor="middle" fill="rgb(117,17,212)" font-family="monospace" font-weight="700">PT</text>
+  <rect x="62" y="134" width="130" height="16" rx="8" fill="rgb(149,49,244)"/>
+  <rect x="200" y="134" width="40" height="16" rx="8" fill="#e4e1ea"/>
+  <circle cx="28" cy="172" r="3" fill="rgb(149,49,244)"/>
+  <circle cx="40" cy="172" r="3" fill="#d9c8ef"/>
+  <circle cx="52" cy="172" r="3" fill="#d9c8ef"/>
+</svg>

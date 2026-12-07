@@ -1,10 +1,10 @@
-import { 
-  HiOutlineChatBubbleLeftRight, 
-  HiOutlineDevicePhoneMobile, 
-  HiOutlineSquares2X2, 
-  HiOutlinePaintBrush, 
+import {
+  HiOutlineChatBubbleLeftRight,
+  HiOutlineSparkles,
+  HiOutlineSquares2X2,
+  HiOutlinePaintBrush,
   HiOutlineShieldCheck,
-  HiOutlineCodeBracket  
+  HiOutlineCodeBracket
 } from "react-icons/hi2";
 
 import "./style.css";
@@ -21,9 +21,9 @@ import { getSkillById } from "../../utils/getSkillById";
 const SKILLS_BY_CARD = {
   "web": ["react", "next", "typescript", "javascript", "scss", "webflow"],
   "arch": ["typescript", "styled-components", "tailwind"],
-  "mobile": ["react-native", "typescript", "kotlin", "java"],
-  "ux": ["figma", "wireframes", "prototyping"],
-  "test": ["debugging", "cypress", "vitest", "react-testing-library"],
+  "ai": ["claude", "claude-code", "claude-design", "cursor", "mcp-agents", "prompt-engineering"],
+  "ux": ["figma", "claude-design", "wireframes", "prototyping"],
+  "test": ["automated-tests", "debugging", "cypress", "vitest", "react-testing-library"],
   "comm": ["english-portuguese", "scrum", "documentation"],
 };
 
@@ -33,9 +33,9 @@ export default function Expertise() {
   const cards = [
     { key: "web", Icon: HiOutlineCodeBracket, highlighted: true },
     { key: "arch", Icon: HiOutlineSquares2X2 },
-    { key: "mobile", Icon: HiOutlineDevicePhoneMobile },
-    { key: "ux", Icon: HiOutlinePaintBrush },
     { key: "test", Icon: HiOutlineShieldCheck },
+    { key: "ai", Icon: HiOutlineSparkles },
+    { key: "ux", Icon: HiOutlinePaintBrush },
     { key: "comm", Icon: HiOutlineChatBubbleLeftRight },
   ].map((card) => {
     const expertiseKeys = keys.expertise(card.key);

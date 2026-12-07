@@ -211,4 +211,40 @@ export const skills = [
     icon: { lib: "io", name: "IoLanguageSharp", color: "#6B7280" },
     hide: true,
   },
+  {
+    id: "claude",
+    type: "tool",
+    icon: null,
+    hide: true,
+  },
+  {
+    id: "claude-code",
+    type: "tool",
+    icon: null,
+    hide: true,
+  },
+  {
+    id: "claude-design",
+    type: "tool",
+    icon: null,
+    hide: true,
+  },
+  {
+    id: "cursor",
+    type: "tool",
+    icon: null,
+    hide: true,
+  },
+  {
+    id: "mcp-agents",
+    type: "other",
+    icon: null,
+    hide: true,
+  },
+  {
+    id: "prompt-engineering",
+    type: "other",
+    icon: null,
+    hide: true,
+  },
 ];

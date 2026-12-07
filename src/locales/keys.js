@@ -25,6 +25,7 @@ const project = (id) => ({
   story: {
     context: `projects.list.${id}.story.context`,
     build: `projects.list.${id}.story.build`,
+    outcome: `projects.list.${id}.story.outcome`,
     credits: `projects.list.${id}.story.credits`,
   },
 });

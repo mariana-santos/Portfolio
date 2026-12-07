@@ -23,12 +23,40 @@ export const projects = {
   "role-solo": "Solo project",
   "role-developer": "Developer",
   "role-frontend": "Frontend Developer",
+  "role-frontend-design": "Front End & Web Design",
 
   "story-context-label": "// context",
   "story-build-label": "// what we built",
+  "story-outcome-label": "// outcome",
   "story-credits-label": "// built with",
 
   list: {
+    dzero: {
+      subtitle: "Internal component library",
+      context: "FTD Educação",
+      "context-long": "Made at FTD Educação",
+      story: {
+        context:
+          "Teams across the company kept rebuilding the same interface patterns in every project, with no shared standard for code or design.",
+        build:
+          "An internal component library based on Atomic Design, plus a template for future projects that sets data patterns and robust, customizable interface options.",
+        credits: "FTD's digital team",
+      },
+    },
+    buyit: {
+      subtitle: "Purchase automation for small businesses, with AI-suggested prices and suppliers",
+      context: "FIAP × Level Group",
+      "context-long": "Made at FIAP × Level Group",
+      story: {
+        context:
+          "Small and micro businesses still handle purchasing by hand, through emails, spreadsheets and calls. Our FIAP challenge with Level Group asked us to automate it.",
+        build:
+          "A React Native app backed by a Java/Spring API that automates quotes between companies and suppliers, centralizes communication and uses AI to suggest prices, deadlines and suppliers.",
+        outcome:
+          "2nd place in FIAP's annual competition among all the challenges built from the same brief.",
+        credits: "Gustavo Sanches, Kaue Caponero, Natan Cruz, Vitor Rubim",
+      },
+    },
     refinances: {
       subtitle: "Financial management app built with React Native",
       context: "ETEC de Guaianazes",
@@ -42,18 +70,6 @@ export const projects = {
           "David Almeida, Isabela Saori, Italo Cabral, Samuel Guerra, Phillip Anselmo, Wallace Moura",
       },
     },
-    dzero: {
-      subtitle: "Internal component library",
-      context: "FTD Educação",
-      "context-long": "Made at FTD Educação",
-      story: {
-        context:
-          "Teams across the company kept rebuilding the same interface patterns in every project, with no shared standard for code or design.",
-        build:
-          "An internal component library based on Atomic Design, plus a template for future projects that sets data patterns and robust, customizable interface options.",
-        credits: "FTD's digital team",
-      },
-    },
     investium: {
       subtitle: "Website created to facilitate and encourage investment in IPOs",
       context: "FIAP × B3",
@@ -63,13 +79,13 @@ export const projects = {
           "FIAP and B3, the Brazilian Stock Exchange, challenged us to use technology to demystify IPO investments in Brazil.",
         build:
           "A website for beginner investors without easy access to IPO information, with an IPO comparison tool and detailed charts of each company's financials.",
-        credits:
+        outcome:
           "Our group was selected to present the project directly to B3.",
+        credits: "FIAP students",
       },
     },
     "raizes-solidarias": {
-      subtitle:
-        "Website created to manage a fictional solidarity garden against hunger",
+      subtitle: "Platform to manage a solidarity urban garden against hunger",
       context: "FIAP",
       "context-long": "Made at FIAP",
       story: {
@@ -77,6 +93,18 @@ export const projects = {
         build:
           "A community urban garden platform where people can volunteer or donate. Donations turn into virtual coins used to buy seeds, fertilizer and supplies, so taking part feels like a game.",
         credits: "Kaue Caponero, Bruna Menegatti",
+      },
+    },
+    healthhear: {
+      subtitle: "Mobile app to review healthcare professionals and support patients",
+      context: "FIAP Global Solution",
+      "context-long": "Made at FIAP Global Solution",
+      story: {
+        context:
+          "Patients rarely have reliable information about the professionals who treat them, and bad experiences keep some from seeking care at all.",
+        build:
+          "A React Native app where patients review or report health professionals, anonymously if they prefer, and professionals verified by their license (CRM, CRO, CRN) can reply publicly.",
+        credits: "Gustavo Sanches, Kaue Caponero, Natan Cruz, Vitor Rubim",
       },
     },
     "valorant-web": {
@@ -89,39 +117,6 @@ export const projects = {
         build:
           "A website with the game's main information (agents, maps, weapons and more) plus a customizable, shareable banner generator.",
         credits: "Alexandre Souza",
-      },
-    },
-    "alura-studies": {
-      subtitle: "Website for study management",
-      context: "Alura course",
-      "context-long": "Made during the Alura course",
-      story: {
-        context: 'Built alongside Alura\'s "React: Writing with TypeScript" course.',
-        build:
-          "A study management app where I practiced TypeScript, CSS modules and React Hooks, along with principles like DRY and SRP.",
-        credits: "",
-      },
-    },
-    solar: {
-      subtitle: "Electric car rental website",
-      context: "FIAP",
-      "context-long": "Made at FIAP",
-      story: {
-        context: "FIAP challenged us to use technology to improve urban mobility in Brazil.",
-        build:
-          "A website for renting solar-powered electric cars, aiming to popularize electric vehicles, promote sustainability and reduce the number of parked cars.",
-        credits: "FIAP students",
-      },
-    },
-    "nutri-tips": {
-      subtitle: "Nutrition blog consuming an external API",
-      context: "Side project",
-      "context-long": "A personal side project",
-      story: {
-        context: "One of my first React projects, built early in my studies.",
-        build:
-          "A nutrition blog with filters, consuming posts from Sujeito Programador's free API.",
-        credits: "",
       },
     },
     bagify: {
@@ -144,14 +139,20 @@ export const projects = {
       description:
         "Tokens, components and docs shared across apps in a single monorepo.",
     },
+    "hiring-cost": {
+      title: "Hiring cost by country",
+      description:
+        "See the full cost of hiring someone in each country, with taxes and benefits included.",
+    },
+    "loan-stuck": {
+      title: "Why is this loan stuck?",
+      description:
+        "Replays a car loan application's event stream as a timeline and shows where it stalled and which rule blocked it.",
+    },
     "investment-simulator": {
       title: "Investment simulator",
       description:
         "Compare how CDB, Tesouro Direto and funds grow over time, side by side.",
-    },
-    "ai-expense-report": {
-      title: "AI expense report",
-      description: "Snap a receipt, let AI extract the data and build the report for you.",
     },
   },
 };

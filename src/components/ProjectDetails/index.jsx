@@ -9,6 +9,7 @@ import { useEffect, useState } from "react";
 import SkillPills from "../SkillPills";
 
 function roleFor(project, t) {
+  if (project.role === "frontend-design") return t("projects.role-frontend-design");
   if (!project.team?.length) return t("projects.role-solo");
   if (project.category === "professional") return t("projects.role-frontend");
   return t("projects.role-developer");
@@ -26,6 +27,7 @@ export default function ProjectDetails({ project, isOpen }) {
 
   const projectKeys = keys.project(project.id);
   const typeLabel = t(`projects.${project.category ?? "personal"}`);
+  const outcome = t(projectKeys.story.outcome);
   const credits = t(projectKeys.story.credits);
 
   return (
@@ -94,6 +96,13 @@ export default function ProjectDetails({ project, isOpen }) {
         <h3>{t("projects.story-build-label")}</h3>
         <p>{t(projectKeys.story.build)}</p>
       </div>
+
+      {outcome && (
+        <div className="pd-sec pd-anim">
+          <h3>{t("projects.story-outcome-label")}</h3>
+          <p>{outcome}</p>
+        </div>
+      )}
 
       {credits && (
         <div className="pd-sec pd-anim">
