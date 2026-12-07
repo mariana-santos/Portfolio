@@ -1,8 +1,24 @@
 import "./style.css";
 
 export default function Switcher({ options, value, onChange, ariaLabel }) {
+  const activeIndex = Math.max(0, options.findIndex((option) => option.value === value));
+
   return (
-    <div className="view-doors" role="tablist" aria-label={ariaLabel}>
+    <div
+      className="view-doors"
+      role="tablist"
+      aria-label={ariaLabel}
+      style={{ gridTemplateColumns: `repeat(${options.length}, 1fr)` }}
+    >
+      <span
+        className="view-doors-indicator"
+        aria-hidden="true"
+        style={{
+          width: `calc(${100 / options.length}% - 5px)`,
+          transform: `translateX(${activeIndex * 100}%)`,
+        }}
+      />
+
       {options.map((option) => {
         const isActive = value === option.value;
 
@@ -18,10 +34,7 @@ export default function Switcher({ options, value, onChange, ariaLabel }) {
             <span className="view-door-icon" aria-hidden="true">
               {option.icon}
             </span>
-            <span className="view-door-copy">
-              <span className="view-door-title">{option.title}</span>
-              <span className="view-door-label">{option.label}</span>
-            </span>
+            {option.title}
           </button>
         );
       })}

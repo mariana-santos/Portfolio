@@ -47,13 +47,11 @@ export default function About() {
               value: "engineer",
               icon: ENGINEER_ICON,
               title: t("home.about.switch.engineer.title"),
-              label: t("home.about.switch.engineer.label"),
             },
             {
               value: "person",
               icon: PERSON_ICON,
               title: t("home.about.switch.person.title"),
-              label: t("home.about.switch.person.label"),
             },
           ]}
         />

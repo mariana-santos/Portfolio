@@ -33,13 +33,11 @@ export default function Experiences() {
               value: "work",
               icon: <LuBriefcase />,
               title: t("experiences.filter-work"),
-              label: t("experiences.filter-work-label"),
             },
             {
               value: "academic",
               icon: <LuGraduationCap />,
               title: t("experiences.filter-academic"),
-              label: t("experiences.filter-academic-label"),
             },
           ]}
         />
