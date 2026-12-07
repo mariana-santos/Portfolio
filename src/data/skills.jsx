@@ -33,6 +33,8 @@ import pythonLogo from "../assets/skills-logos/python.webp";
 import scrumLogo from "../assets/skills-logos/scrum.webp";
 import chackraUILogo from "../assets/skills-logos/chackra-ui.webp";
 import webflowLogo from "../assets/skills-logos/webflow.png";
+import claudeLogo from "../assets/skills-logos/claude.webp";
+import cursorLogo from "../assets/skills-logos/cursor.svg";
 
 export const skills = [
   {
@@ -214,7 +216,7 @@ export const skills = [
   {
     id: "claude",
     type: "tool",
-    icon: { lib: "brand", name: "ClaudeLogo" },
+    icon: { lib: "img", src: claudeLogo, alt: "Claude" },
     hide: true,
   },
   {
@@ -232,7 +234,7 @@ export const skills = [
   {
     id: "cursor",
     type: "tool",
-    icon: { lib: "brand", name: "CursorLogo" },
+    icon: { lib: "img", src: cursorLogo, alt: "Cursor" },
     hide: true,
   },
   {

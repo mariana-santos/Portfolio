@@ -31,7 +31,6 @@ import {
   LuNetwork,
   LuTerminalSquare,
 } from "react-icons/lu";
-import { ClaudeLogo, CursorLogo } from "./BrandLogos";
 
 import './style.css'
 
@@ -80,10 +79,6 @@ const iconLibraries = {
     LuPenTool,
     LuNetwork,
     LuTerminalSquare,
-  },
-  brand: {
-    ClaudeLogo,
-    CursorLogo,
   },
 };
 
