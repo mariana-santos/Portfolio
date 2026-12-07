@@ -5,7 +5,7 @@ import {
   HiOutlineShieldCheck,
   HiOutlineCodeBracket
 } from "react-icons/hi2";
-import { LuSparkles } from "react-icons/lu";
+import { BsRobot } from "react-icons/bs";
 
 import "./style.css";
 
@@ -34,7 +34,7 @@ export default function Expertise() {
     { key: "web", Icon: HiOutlineCodeBracket, highlighted: true },
     { key: "arch", Icon: HiOutlineSquares2X2 },
     { key: "test", Icon: HiOutlineShieldCheck },
-    { key: "ai", Icon: LuSparkles, highlighted: true },
+    { key: "ai", Icon: BsRobot, highlighted: true },
     { key: "ux", Icon: HiOutlinePaintBrush },
     { key: "comm", Icon: HiOutlineChatBubbleLeftRight },
   ].map((card) => {

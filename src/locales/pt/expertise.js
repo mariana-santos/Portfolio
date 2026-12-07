@@ -31,11 +31,11 @@ export const expertise = {
       title: "Engenharia com IA",
       description: [
         "IA faz parte do meu dia a dia de trabalho. Trabalho junto com agentes de código para entregar mais rápido, prototipo interfaces no Claude Design e reviso cada saída com olhar de engenheira.",
-        "Também construo fluxos de IA para o meu time: QA automatizado para páginas localizadas, specs técnicas e handoffs redigidos, e skills reutilizáveis que transformam trabalho repetitivo em um único comando.",
+        "Também construo fluxos de IA para o meu time: QA inicial automatizado diminuindo a quantidade de bugs em cerca de 50%, specs técnicas e handoffs redigidos, e skills reutilizáveis que transformam trabalho repetitivo em um único comando.",
       ],
       impact: [
         "Entregas mais rápidas com pair programming via IA",
-        "QA de localização automatizado em dezenas de idiomas",
+        "QA inicial automatizado diminuindo a quantidade de bugs em cerca de 50%",
         "Fluxos de IA reutilizáveis compartilhados com o time",
       ],
     },

@@ -26,13 +26,12 @@ import { VscDebugConsole } from "react-icons/vsc";
 import { HiOutlineTemplate } from "react-icons/hi";
 import { PiPaintBrushDuotone } from "react-icons/pi";
 import {
-  LuBot,
   LuTerminal,
   LuPenTool,
-  LuTextCursor,
   LuNetwork,
-  LuSparkle,
+  LuTerminalSquare,
 } from "react-icons/lu";
+import { ClaudeLogo, CursorLogo } from "./BrandLogos";
 
 import './style.css'
 
@@ -77,12 +76,14 @@ const iconLibraries = {
     PiPaintBrushDuotone,
   },
   lu: {
-    LuBot,
     LuTerminal,
     LuPenTool,
-    LuTextCursor,
     LuNetwork,
-    LuSparkle,
+    LuTerminalSquare,
+  },
+  brand: {
+    ClaudeLogo,
+    CursorLogo,
   },
 };
 

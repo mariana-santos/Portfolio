@@ -25,6 +25,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    color: var(--text-secondary);
+    transition: color .25s;
+}
+
+.skill-pill:hover .skill-pill-icon{
+    color: var(--primary);
 }
 
 .skill-pill-dot{
