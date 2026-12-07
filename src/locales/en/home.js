@@ -147,7 +147,6 @@ export const home = {
           "After a lot of dedication, I got into <span class=\"milestone-highlight\">ETEC de Guaianazes</span>, a public technical school in São Paulo, where I studied a technical program in Systems Development. Surrounded by intelligent, talented people, I fell in love with <span class=\"milestone-highlight\">Software Engineering</span> and I knew I had found my career.",
         images: {
           badge: "Rocking my ETEC student badge on one my my first days of school.",
-          "exam-result": "Thanking my professor after placing 8th in ETEC's entrance exam.",
           "final-project": "Screens from my technical course final project: a personal finance app.",
           classmates: "My classmates at ETEC de Guaianazes, always inspiring me.",
         },
@@ -161,7 +160,7 @@ export const home = {
           award: "Celebrating on stage after getting second place on one of FIAP's competitions.",
           graduation: "Graduation day — degree in Analysis and Systems Development.",
           hackathon: "Heads down coding during a FIAP hackathon.",
-          "b3-presentation": "Presenting our tech project ABOUT IPO directly to B3, the Brazilian Stock Exchange.",
+          "b3-presentation": "Presenting our tech project about IPOs directly to B3, the Brazilian Stock Exchange.",
         },
       },
       "milestone-4": {
@@ -173,7 +172,6 @@ export const home = {
           greece: "Taking in the birth of democracy: the Acropolis of Athens in Greece.",
           colosseum: "Exploring Rome's Colosseum on my solo trip through Italy.",
           "malta-certificate": "Certificate in hand after completing my Business English course in Malta.",
-          kudos: "Getting kudos from my global team for wrapping up a sprint.",
         },
       },
     },

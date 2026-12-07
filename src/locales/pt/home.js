@@ -147,7 +147,6 @@ export const home = {
           "Depois de muita dedicação, entrei na <span class=\"milestone-highlight\">ETEC de Guaianazes</span>, uma escola técnica pública de São Paulo, onde cursei o técnico em Desenvolvimento de Sistemas. Cercada de gente inteligente e talentosa, me apaixonei pela <span class=\"milestone-highlight\">Engenharia de Software</span> e soube que havia encontrado minha carreira.",
         images: {
           badge: "Exibindo o crachá de aluna da ETEC em um dos meus primeiros dias de aula.",
-          "exam-result": "Agradecendo ao meu professor após ficar em 8º lugar no vestibulinho da ETEC.",
           "final-project": "Telas do meu TCC do técnico: um app de finanças pessoais.",
           classmates: "A turma da ETEC de Guaianazes que sempre me inspirou.",
         },
@@ -173,7 +172,6 @@ export const home = {
           greece: "Contemplando a berço da democracia: a Acrópole de Atenas, na Grécia.",
           colosseum: "Conhecendo o Coliseu de Roma na minha viagem solo pela Itália.",
           "malta-certificate": "Certificado em mãos após concluir meu curso de Business English em Malta.",
-          kudos: "Recebendo kudos do meu time global por fechar mais uma sprint.",
         },
       },
     },

@@ -11,7 +11,6 @@ import childhood3 from "../../../assets/about/kid-me.JPG";
 
 // ETEC images
 import etec1 from "../../../assets/about/selfie-etec.png";
-import etec2 from "../../../assets/about/print-etec.png";
 import etec4 from "../../../assets/about/tcc-etec.png";
 import etec3 from "../../../assets/about/etec-team.jpg";
 
@@ -24,10 +23,11 @@ import coding from "../../../assets/main-picture.jpg";
 // Global experience images
 import greece from "../../../assets/about/greece.jpeg";
 import colosseum from "../../../assets/about/colosseum.jpeg";
-import kudos from "../../../assets/about/kudos.svg";
 import graduation from "../../../assets/about/graduation.jpeg";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+
+const HOVER_ACTIVATE_DELAY = 350;
 
 const MILESTONES = [
   {
@@ -44,8 +44,7 @@ const MILESTONES = [
     year: "2019",
     images: [
       { id: "badge", src: etec1 },
-      { id: "exam-result", src: etec2 },
-      { id: "final-project", src: etec4 },
+      { id: "final-project", src: etec4, fit: "contain" },
       { id: "classmates", src: etec3 },
     ],
   },
@@ -56,7 +55,7 @@ const MILESTONES = [
       { id: "award", src: fiapAward },
       { id: "graduation", src: fiapGraduation },
       { id: "hackathon", src: coding },
-      { id: "b3-presentation", src: fiapB3Presentation },
+      { id: "b3-presentation", src: fiapB3Presentation, fit: "contain" },
     ],
   },
   {
@@ -66,7 +65,6 @@ const MILESTONES = [
       { id: "malta-certificate", src: graduation },
       { id: "greece", src: greece },
       { id: "colosseum", src: colosseum },
-      { id: "kudos", src: kudos },
     ],
   },
 ];
@@ -76,29 +74,74 @@ export default function EngineerView() {
 
   const [activeMilestone, setActiveMilestone] = useState(MILESTONES[0]);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
+  const hoverTimeoutRef = useRef(null);
+
+  useEffect(() => () => clearTimeout(hoverTimeoutRef.current), []);
 
   const activeMilestoneKeys = keys.milestone(activeMilestone.id);
   const images = activeMilestone.images;
   const activeImage = images[activeImageIndex] ?? images[0];
 
   function openMilestone(milestone) {
+    clearTimeout(hoverTimeoutRef.current);
     if (milestone.id === activeMilestone.id) return;
     setActiveMilestone(milestone);
     setActiveImageIndex(0);
+  }
+
+  function scheduleMilestone(milestone) {
+    clearTimeout(hoverTimeoutRef.current);
+    hoverTimeoutRef.current = setTimeout(() => openMilestone(milestone), HOVER_ACTIVATE_DELAY);
+  }
+
+  function cancelScheduledMilestone() {
+    clearTimeout(hoverTimeoutRef.current);
   }
 
   function goTo(offset) {
     setActiveImageIndex((index) => (index + offset + images.length) % images.length);
   }
 
+  const renderGallery = (variant) => (
+    <figure className={`ae-ph ae-ph-${variant}`} key={`${variant}-${activeMilestone.id}`}>
+      <button type="button" className="ae-img" onClick={() => goTo(1)}>
+        <img
+          key={activeImage.id}
+          src={activeImage.src}
+          alt={t(activeMilestoneKeys.image(activeImage.id))}
+          loading="lazy"
+          style={{ objectFit: activeImage.fit ?? "cover" }}
+        />
+      </button>
+
+      <div className="ae-ctl">
+        <button
+          type="button"
+          className="ae-nav"
+          onClick={() => goTo(-1)}
+          aria-label={t("common.previous")}
+        >
+          <LuChevronLeft />
+        </button>
+        <span className="ae-cnt">
+          {String(activeImageIndex + 1).padStart(2, "0")} / {String(images.length).padStart(2, "0")}
+        </span>
+        <button
+          type="button"
+          className="ae-nav"
+          onClick={() => goTo(1)}
+          aria-label={t("common.next")}
+        >
+          <LuChevronRight />
+        </button>
+      </div>
+
+      <figcaption>{t(activeMilestoneKeys.image(activeImage.id))}</figcaption>
+    </figure>
+  );
+
   return (
     <div className="about engineer-view">
-      <p className="ae-intro">{t("home.about.engineer-intro")}</p>
-
-      <p className="milestones-hint">
-        <span>// {t("home.about.milestones-hint")}</span>
-        <span className="milestones-hint-arrow" aria-hidden="true">↓</span>
-      </p>
 
       <div className="ae">
         <ol className="ae-tl">
@@ -113,50 +156,29 @@ export default function EngineerView() {
                 tabIndex={0}
                 onClick={() => openMilestone(milestone)}
                 onFocus={() => openMilestone(milestone)}
-                onMouseEnter={() => openMilestone(milestone)}
+                onMouseEnter={() => scheduleMilestone(milestone)}
+                onMouseLeave={cancelScheduledMilestone}
               >
                 <span className="ae-y">{milestone.year}</span>
                 <span className="ae-tag">// {t(milestoneKeys.tag)}</span>
-                <h3 className="ae-t">{t(milestoneKeys.title)}</h3>
+                <span className="ae-t-row">
+                  <h3 className="ae-t">{t(milestoneKeys.title)}</h3>
+                  {!isActive && (
+                    <span className="ae-thumbs" aria-hidden="true">
+                      {milestone.images.slice(0, 3).map((image) => (
+                        <img key={image.id} className="ae-thumb" src={image.src} alt="" loading="lazy" />
+                      ))}
+                    </span>
+                  )}
+                </span>
                 {isActive && <p className="ae-d">{t(milestoneKeys.description)}</p>}
+                {isActive && renderGallery("inline")}
               </li>
             );
           })}
         </ol>
 
-        <figure className="ae-ph ae-ph-side">
-          <button type="button" className="ae-img" onClick={() => goTo(1)}>
-            <img
-              src={activeImage.src}
-              alt={t(activeMilestoneKeys.image(activeImage.id))}
-              loading="lazy"
-            />
-          </button>
-
-          <div className="ae-ctl">
-            <button
-              type="button"
-              className="ae-nav"
-              onClick={() => goTo(-1)}
-              aria-label={t("common.previous")}
-            >
-              <LuChevronLeft />
-            </button>
-            <span className="ae-cnt">
-              {String(activeImageIndex + 1).padStart(2, "0")} / {String(images.length).padStart(2, "0")}
-            </span>
-            <button
-              type="button"
-              className="ae-nav"
-              onClick={() => goTo(1)}
-              aria-label={t("common.next")}
-            >
-              <LuChevronRight />
-            </button>
-          </div>
-
-          <figcaption>{t(activeMilestoneKeys.image(activeImage.id))}</figcaption>
-        </figure>
+        {renderGallery("side")}
       </div>
     </div>
   );
