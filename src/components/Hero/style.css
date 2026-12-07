@@ -785,7 +785,12 @@
     .hero-inner{
         flex-direction: column-reverse;
         justify-content: center;
-        padding: 150px 0 50px 0;
+        padding: 100px 0 50px 0;
+        gap: 1rem;
+    }
+
+    .hero-signature-wrap {
+        margin-top: 1.5rem;
     }
 
     #hero h1{
@@ -800,7 +805,7 @@
         flex: 0 1 auto;
         width: 70%;
         margin: auto;
-        max-width: 80%;
+        max-width: 70%;
     }
 
     .hero-photo-stat-value {
@@ -808,7 +813,7 @@
     }
 
     .hero-actions {
-        margin-top: 40px;
+        margin-top: 1.5rem;
         align-items: center;
         justify-content: center;
         gap: 8px

@@ -192,7 +192,8 @@
     display: flex;
     justify-content: flex-start;
     justify-self: flex-start;
-    gap: 1rem;
+    gap: .5rem;
+    flex-direction: column;
   }
 
   .experience-headline {

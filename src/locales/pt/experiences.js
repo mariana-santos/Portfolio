@@ -1,6 +1,6 @@
 export const experiences = {
   title: "Experiência",
-  heading: "Onde eu já trabalhei",
+  heading: "Por onde eu já passei",
   technologies: "Tecnologias",
   "stack-label": "stack",
   "filter-hint": "// Escolha a sua origem",
