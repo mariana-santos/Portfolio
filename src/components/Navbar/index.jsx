@@ -10,9 +10,12 @@ import { HashLink } from "react-router-hash-link";
 import { useLocation } from "react-router-dom";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
 
-import logo from "../../assets/logo.svg";
+import resumePt from "../../assets/curriculo-mariana-2026.pdf";
+import resumeEn from "../../assets/resume-mariana-2026.pdf";
 
 import { scrollToHash } from "../../utils/scrollToHash";
+
+const RESUME_BY_LANGUAGE = { en: resumeEn, pt: resumePt };
 
 const PILL_LINKS = [
   { key: "home", to: "/#hero", sectionId: "hero" },
@@ -30,6 +33,7 @@ export default function Navbar() {
 
   const { language, setLanguage, theme, setTheme, t } = useConfig();
   const location = useLocation();
+  const resumeHref = RESUME_BY_LANGUAGE[language] ?? resumeEn;
 
   useEffect(() => {
     localStorage.setItem("theme", theme);
@@ -114,6 +118,7 @@ export default function Navbar() {
   const activeLinkKey = PILL_LINKS.find(isPillActive)?.key;
   const { indicatorRef, registerItem } = usePillIndicator(activeLinkKey, [
     location.pathname,
+    language,
   ]);
 
   const { indicatorRef: langIndicatorRef, registerItem: registerLangItem } =
@@ -127,11 +132,26 @@ export default function Navbar() {
         }`}
       >
         <div className="navbar-inner">
-          <HashLink to="/#about" className="logo" scroll={scrollToHash}>
-            <img
-              src={logo}
-              alt={t("navbar.logo-alt")}
-            />
+          <HashLink
+            to="/#hero"
+            className="logo"
+            scroll={scrollToHash}
+            aria-label={t("navbar.logo-alt")}
+          >
+            <span className="nv-logo" aria-hidden="true">
+              mari
+              <span className="nv-cur">
+                <svg viewBox="0 0 24 24" width="100%" height="100%" aria-hidden="true">
+                  <path
+                    d="M4 2l16 9-7 1.6L9.8 20z"
+                    fill="rgb(149,49,244)"
+                    stroke="#fff"
+                    strokeWidth="1.6"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
+            </span>
           </HashLink>
 
           <div className="pill-track pill-nav" aria-label="Main">
@@ -200,9 +220,9 @@ export default function Navbar() {
               </div>
             </div>
             
-            <HashLink to="/resume" className="resume-pill">
+            <a href={resumeHref} download className="resume-pill">
               {t("navbar.cv")} ↓
-            </HashLink>
+            </a>
 
             <div
               className="hamburguer-toggle"
@@ -237,9 +257,9 @@ export default function Navbar() {
               ))}
 
               <li>
-                <HashLink to="/resume" className="resume-pill">
+                <a href={resumeHref} download className="resume-pill">
                   {t("navbar.cv")} ↓
-                </HashLink>
+                </a>
               </li>
             </ul>
           </div>
