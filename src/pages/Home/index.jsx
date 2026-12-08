@@ -4,7 +4,6 @@ import Experiences from "../../components/Experiences";
 import Expertise from "../../components/Expertise";
 import Modal from "../../components/Modal";
 import Projects from "../../components/Projects";
-import Footer from "../../components/Footer";
 
 import { Fragment } from "react";
 
@@ -33,8 +32,6 @@ function App() {
       <Experiences setIsOpen={setIsOpen} setSelected={setSelected} />
       <Expertise />
       <Projects setIsOpen={setIsOpen} setSelected={setSelected} />
-
-      <Footer />
     </Fragment>
   );
 }
