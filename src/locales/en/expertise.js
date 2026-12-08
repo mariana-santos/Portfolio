@@ -31,11 +31,11 @@ export const expertise = {
       title: "AI-Powered Engineering",
       description: [
         "AI is part of how I work every day. I pair with coding agents to ship faster, prototype interfaces in Claude Design and review every output with an engineer's eye.",
-        "I also build AI workflows for my team: initial automated QA decreasing the amount of bugs, drafting technical documents like tech specs and handoffs, and reusable skills that turn repetitive work into a single command.",
+        "I also build AI workflows for my team: automated initial QA decreasing the amount of bugs by around 50%, drafting technical documents like tech specs and handoffs, and reusable skills that turn repetitive work into a single command.",
       ],
       impact: [
         "Faster delivery with AI pair programming",
-        "Automated inital QA decreasing the bugs in around 50%",
+        "Automated initial QA decreasing bugs by around 50%",
         "Reusable AI workflows shared with the team",
       ],
     },

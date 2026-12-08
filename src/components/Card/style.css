@@ -12,6 +12,10 @@
     cursor: default;
 }
 
+.card--placeholder .card-media{
+    border-radius: 22px;
+}
+
 .card--hidden{
     display: none;
     opacity: 0;

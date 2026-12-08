@@ -152,7 +152,7 @@ export const home = {
         },
       },
       "milestone-3": {
-        tag: "bolsa de 100%",
+        tag: "bolsa de estudos 100%",
         title: "Ensino superior",
         description:
           "Com o caminho da carreira já definido, me dediquei e conquistei uma <span class=\"milestone-highlight\">bolsa de estudos 100%</span> para cursar Análise e Desenvolvimento de Sistemas na FIAP. Meu empenho e minha perseverança valeram a pena quando meu grupo foi selecionado para apresentar nosso projeto diretamente para a <span class=\"milestone-highlight\">B3</span>, a Bolsa de Valores brasileira.",

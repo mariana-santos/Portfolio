@@ -7,8 +7,6 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin: auto;
-  max-width: 1200px;
   gap: 3rem;
 }
 
