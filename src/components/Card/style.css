@@ -12,6 +12,10 @@
     cursor: default;
 }
 
+.card--placeholder .card-media{
+    border-radius: 22px;
+}
+
 .card--hidden{
     display: none;
     opacity: 0;
@@ -144,6 +148,39 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
+}
+
+.card-phone--bezel{
+    background: #fcfcfd;
+    border-radius: 16px;
+    padding: 5px;
+    box-sizing: border-box;
+    box-shadow: 0 0 0 1px rgba(54, 53, 53, .06), 0 24px 48px -24px rgba(54, 53, 53, .45);
+    filter: none;
+}
+
+.card-phone--bezel.card-phone--front{
+    box-shadow: 0 0 0 1px rgba(54, 53, 53, .06), 0 30px 56px -22px rgba(54, 53, 53, .55);
+}
+
+.card-phone--bezel::before{
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 9px;
+    width: 26%;
+    height: 7px;
+    border-radius: 999px;
+    background: rgb(29, 26, 34);
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.card-phone--bezel .card-phone-screen{
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+    background: rgb(235, 237, 240);
 }
 
 .card:hover .card-phone--front{

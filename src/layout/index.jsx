@@ -25,8 +25,9 @@ export default function AppLayout() {
             <Route element={<Contact />} path="/contact" />
             <Route element={<CV />} path="/resume" />
           </Routes>
+
+          <Footer />
         </div>
-        <Footer />
       </BrowserRouter>
     </div>
   );

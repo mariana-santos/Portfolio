@@ -1,12 +1,13 @@
 export const expertise = {
   title: "Skills",
+  heading: "What I bring to a team",
 
   list: {
     "web": {
       title: "Frontend Development",
       description: [
-        "I build modern, high-performance web applications using tools from the Javascript ecosystem, such as React and Next.js.",
-        "I manage complete CMS platforms with a focus on scalability, performance, responsiveness, and accessibility.",
+        "I build modern, high-performance web applications with the JavaScript ecosystem, mainly React and Next.js.",
+        "I also run complete CMS platforms with a focus on scalability, performance, responsiveness and accessibility.",
       ],
       impact: [
         "-40% load time through performance optimizations",
@@ -18,7 +19,7 @@ export const expertise = {
     "arch": {
       title: "Architecture",
       description: [
-        "I design scalable frontend architectures, design tokens, UI kits, and standardization for large-scale projects.",
+        "I design scalable frontend architectures, design tokens, UI kits and standards for large-scale projects.",
       ],
       impact: [
         "Reduced development time",
@@ -26,18 +27,23 @@ export const expertise = {
         "Reduced technical debt",
       ],
     },
-    "mobile": {
-      title: "Mobile",
+    "ai": {
+      title: "AI-Powered Engineering",
       description: [
-        "I develop cross-platform mobile applications with a strong focus on user experience.",
+        "AI is part of how I work every day. I pair with coding agents to ship faster, prototype interfaces in Claude Design and review every output with an engineer's eye.",
+        "I also build AI workflows for my team: automated initial QA decreasing the amount of bugs by around 50%, drafting technical documents like tech specs and handoffs, and reusable skills that turn repetitive work into a single command.",
       ],
-      impact: ["High-performance apps", "Responsive and accessible projects"],
+      impact: [
+        "Faster delivery with AI pair programming",
+        "Automated initial QA decreasing bugs by around 50%",
+        "Reusable AI workflows shared with the team",
+      ],
     },
     "ux": {
       title: "UI/UX Design",
       description: [
-        "I build interfaces and prototypes, from low-fidelity wireframes to fully navigable interfaces.",
-        "I contribute to UX decisions and interface structure, ensuring effective communication between design and development.",
+        "I build interfaces and prototypes, from low-fidelity wireframes to fully navigable flows.",
+        "I contribute to UX decisions and interface structure, keeping design and development in sync.",
       ],
       impact: [
         "Improved usability and user satisfaction",
@@ -47,8 +53,7 @@ export const expertise = {
     "test": {
       title: "Testing and Quality",
       description: [
-        "I value reliable, testable, clean, and maintainable code.",
-        "I'm confident debugging and analyzing problems. I write automated tests to ensure the quality of the final product.",
+        "I value reliable, testable, clean and maintainable code, and I'm confident debugging and analyzing problems.",
       ],
       impact: ["Fewer bugs", "Pixel perfect UI"],
     },

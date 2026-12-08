@@ -1,12 +1,13 @@
 export const expertise = {
   title: "Habilidades",
+  heading: "O que eu ofereço para os projetos",
 
   list: {
     "web": {
       title: "Desenvolvimento Frontend",
       description: [
-        "Crio aplicações web modernas e de alta performance com ferramentas baseadas no ecossistema Javascript, como o React e o Next.js.",
-        "Gerencio plataformas CMS completas com foco em escalabilidade, performance, responsividade e acessibilidade.",
+        "Crio aplicações web modernas e de alta performance com o ecossistema JavaScript, principalmente React e Next.js.",
+        "Também gerencio plataformas CMS completas com foco em escalabilidade, performance, responsividade e acessibilidade.",
       ],
       impact: [
         "-40% no tempo de carregamento com otimizações de performance",
@@ -26,21 +27,23 @@ export const expertise = {
         "Redução de technical debt",
       ],
     },
-    "mobile": {
-      title: "Mobile",
+    "ai": {
+      title: "Engenharia com IA",
       description: [
-        "Desenvolvo aplicações móveis cross-platform com ênfase na experiência do usuário.",
+        "IA faz parte do meu dia a dia de trabalho. Trabalho junto com agentes de código para entregar mais rápido, prototipo interfaces no Claude Design e reviso cada saída com olhar de engenheira.",
+        "Também construo fluxos de IA para o meu time: QA inicial automatizado diminuindo a quantidade de bugs em cerca de 50%, specs técnicas e handoffs redigidos, e skills reutilizáveis que transformam trabalho repetitivo em um único comando.",
       ],
       impact: [
-        "Apps com alta performance",
-        "Projetos responsivos e acessíveis",
+        "Entregas mais rápidas com pair programming via IA",
+        "QA inicial automatizado diminuindo a quantidade de bugs em cerca de 50%",
+        "Fluxos de IA reutilizáveis compartilhados com o time",
       ],
     },
     "ux": {
       title: "Design UI/UX",
       description: [
-        "Implemento interfaces e protótipos, desde wireframes de baixa fidelidade até interfaces completas e navegáveis.",
-        "Contribuo com decisões de UX e estrutura de interface, garantindo comunicação eficaz entre design e desenvolvimento.",
+        "Implemento interfaces e protótipos, desde wireframes de baixa fidelidade até fluxos completos e navegáveis.",
+        "Contribuo com decisões de UX e estrutura de interface, mantendo design e desenvolvimento alinhados.",
       ],
       impact: [
         "Melhora na usabilidade e satisfação do usuário",
@@ -50,8 +53,7 @@ export const expertise = {
     "test": {
       title: "Testes e Qualidade",
       description: [
-        "Prezo por código confiável, testável, limpo e fácil de manter.",
-        "Sou confiante debugando e analisando problemas. Desenvolvo testes automatizados para garantir a qualidade do produto final.",
+        "Prezo por código confiável, testável, limpo e fácil de manter, e sou confiante debugando e analisando problemas.",
       ],
       impact: ["Redução de bugs", "Pixel perfect UI"],
     },

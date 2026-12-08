@@ -152,5 +152,35 @@ export const skills = {
       summary:
         "Fluente em inglês e português, o que facilita a comunicação com times locais e internacionais.",
     },
+    claude: {
+      name: "Claude",
+      summary:
+        "Claude é o assistente de IA da Anthropic, usado para programar em par, revisar código e agilizar o trabalho do dia a dia.",
+    },
+    "claude-code": {
+      name: "Claude Code",
+      summary:
+        "Claude Code é a ferramenta agentic de código da Anthropic, usada para entregar funcionalidades mais rápido e automatizar tarefas repetitivas.",
+    },
+    "claude-design": {
+      name: "Claude Design",
+      summary:
+        "Claude Design ajuda a prototipar interfaces rapidamente, transformando ideias em protótipos navegáveis em minutos.",
+    },
+    cursor: {
+      name: "Cursor",
+      summary:
+        "Cursor é um editor de código nativo de IA, usado para escrever e refatorar código mais rápido com assistência inline.",
+    },
+    "mcp-agents": {
+      name: "MCP e agentes",
+      summary:
+        "MCP conecta agentes de IA a ferramentas e dados, permitindo construir fluxos de IA reutilizáveis que se integram a sistemas reais.",
+    },
+    "prompt-engineering": {
+      name: "Prompt engineering",
+      summary:
+        "Prompt engineering molda o quão confiável as ferramentas de IA performam, garantindo resultados consistentes e de alta qualidade.",
+    },
   },
 };

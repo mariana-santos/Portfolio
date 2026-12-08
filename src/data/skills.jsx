@@ -33,6 +33,8 @@ import pythonLogo from "../assets/skills-logos/python.webp";
 import scrumLogo from "../assets/skills-logos/scrum.webp";
 import chackraUILogo from "../assets/skills-logos/chackra-ui.webp";
 import webflowLogo from "../assets/skills-logos/webflow.png";
+import claudeLogo from "../assets/skills-logos/claude.webp";
+import cursorLogo from "../assets/skills-logos/cursor.svg";
 
 export const skills = [
   {
@@ -178,13 +180,13 @@ export const skills = [
   {
     id: "wireframes",
     type: "other",
-    icon: { lib: "hi", name: "HiOutlineTemplate", color: "#6B7280" },
+    icon: { lib: "hi", name: "HiOutlineTemplate" },
     hide: true,
   },
   {
     id: "prototyping",
     type: "other",
-    icon: { lib: "pi", name: "PiPaintBrushDuotone", color: "#6B7280" },
+    icon: { lib: "pi", name: "PiPaintBrushDuotone" },
     hide: true,
   },
   {
@@ -196,19 +198,55 @@ export const skills = [
   {
     id: "debugging",
     type: "other",
-    icon: { lib: "vsc", name: "VscDebugConsole", color: "#6B7280" },
+    icon: { lib: "vsc", name: "VscDebugConsole" },
     hide: true,
   },
   {
     id: "documentation",
     type: "other",
-    icon: { lib: "io", name: "IoDocumentTextOutline", color: "#6B7280" },
+    icon: { lib: "io", name: "IoDocumentTextOutline" },
     hide: true,
   },
   {
     id: "english-portuguese",
     type: "other",
-    icon: { lib: "io", name: "IoLanguageSharp", color: "#6B7280" },
+    icon: { lib: "io", name: "IoLanguageSharp" },
+    hide: true,
+  },
+  {
+    id: "claude",
+    type: "tool",
+    icon: { lib: "img", src: claudeLogo, alt: "Claude" },
+    hide: true,
+  },
+  {
+    id: "claude-code",
+    type: "tool",
+    icon: { lib: "lu", name: "LuTerminal" },
+    hide: true,
+  },
+  {
+    id: "claude-design",
+    type: "tool",
+    icon: { lib: "lu", name: "LuPenTool" },
+    hide: true,
+  },
+  {
+    id: "cursor",
+    type: "tool",
+    icon: { lib: "img", src: cursorLogo, alt: "Cursor" },
+    hide: true,
+  },
+  {
+    id: "mcp-agents",
+    type: "other",
+    icon: { lib: "lu", name: "LuNetwork" },
+    hide: true,
+  },
+  {
+    id: "prompt-engineering",
+    type: "other",
+    icon: { lib: "lu", name: "LuTerminalSquare" },
     hide: true,
   },
 ];

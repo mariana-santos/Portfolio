@@ -34,6 +34,7 @@ export const home = {
 
   about: {
     title: "About me",
+    heading: "Nice to meet you",
     "image-alt": "Photo of Mariana Santos",
     body:
       "Technology has been in my life in several ways since I was a kid. It all began when I took a basic computer course at the age of 10. There I learned the fundamentals of <strong>Software, Hardware, and the programs in the Office Suite</strong>.<br/><br/>" +
@@ -41,7 +42,9 @@ export const home = {
       "Then I decided to study at <strong>FIAP</strong>, considered the top technology college in Brazil. With a lot of effort I got a full scholarship to pursue a degree in <strong>Analysis and Systems Development</strong>.<br/><br/>" +
       "In addition, I have been working professionally as a <strong>Frontend Developer</strong> since I was 18. (Literally. I signed the contract the exact day I turned 18.) Ever since then I have been enhancing my skills in prestigious companies, such as Agência Choveu (Marketing) and FTD Educação.",
     "milestones-empty-gallery": "More photos coming soon.",
-    "milestones-hint": "hover a year learn more",
+    "engineer-intro":
+      "I have a lot of experience turning <span class=\"intro-highlight\">curiosity into code</span>. Today building for global clients as a Frontend Engineer. Here's my journey so far.",
+    "milestones-hint": "hover a year to open its photos",
     switch: {
       intro: {
         note: "// I have two sides, pick one",
@@ -127,8 +130,8 @@ export const home = {
     },
     milestones: {
       "milestone-1": {
-        tag: "Microcamp",
-        title: "The beginning",
+        tag: "the beginning",
+        title: "Where it all started",
         description:
           "I was a curious kid, especially when it came to <span class=\"milestone-highlight\">technology</span>. I always wondered why things were the way they were and applied to things 100%, from pre-school to university. That curiosity eventually led me to a computer course I took on Saturdays at the age of 10. That's when I realized technology would be my <span class=\"milestone-highlight\">future</span>.",
         images: {
@@ -138,19 +141,18 @@ export const home = {
         },
       },
       "milestone-2": {
-        tag: "ETEC de Guaianazes",
+        tag: "first line of code",
         title: "Found my calling",
         description:
           "After a lot of dedication, I got into <span class=\"milestone-highlight\">ETEC de Guaianazes</span>, a public technical school in São Paulo, where I studied a technical program in Systems Development. Surrounded by intelligent, talented people, I fell in love with <span class=\"milestone-highlight\">Software Engineering</span> and I knew I had found my career.",
         images: {
           badge: "Rocking my ETEC student badge on one my my first days of school.",
-          "exam-result": "Thanking my professor after placing 8th in ETEC's entrance exam.",
           "final-project": "Screens from my technical course final project: a personal finance app.",
           classmates: "My classmates at ETEC de Guaianazes, always inspiring me.",
         },
       },
       "milestone-3": {
-        tag: "FIAP",
+        tag: "100% scholarship",
         title: "Higher education",
         description:
           "With my career path chosen, I dedicated myself and earned a <span class=\"milestone-highlight\">100% scholarship</span> to study Analysis and Systems Development at FIAP. My commitment and perseverance paid off when my group was selected to present our project directly to <span class=\"milestone-highlight\">B3</span>, the Brazilian Stock Exchange.",
@@ -158,11 +160,11 @@ export const home = {
           award: "Celebrating on stage after getting second place on one of FIAP's competitions.",
           graduation: "Graduation day — degree in Analysis and Systems Development.",
           hackathon: "Heads down coding during a FIAP hackathon.",
-          "b3-presentation": "Presenting our tech project ABOUT IPO directly to B3, the Brazilian Stock Exchange.",
+          "b3-presentation": "Presenting our tech project about IPOs directly to B3, the Brazilian Stock Exchange.",
         },
       },
       "milestone-4": {
-        tag: "Global experience",
+        tag: "going global",
         title: "Becoming international",
         description:
           "In 2024 I reached a milestone I'm especially proud of: joining a <span class=\"milestone-highlight\">global team</span> serving an international client base. The following year I pushed myself even further and moved to Malta for two months to study <span class=\"milestone-highlight\">Business English</span>, using the time to also travel solo through Greece and Italy. A full-circle moment for the curious, hopeful little girl I once was.",
@@ -170,7 +172,6 @@ export const home = {
           greece: "Taking in the birth of democracy: the Acropolis of Athens in Greece.",
           colosseum: "Exploring Rome's Colosseum on my solo trip through Italy.",
           "malta-certificate": "Certificate in hand after completing my Business English course in Malta.",
-          kudos: "Getting kudos from my global team for wrapping up a sprint.",
         },
       },
     },

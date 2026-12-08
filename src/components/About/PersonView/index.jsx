@@ -10,6 +10,7 @@ import { useConfig } from "../../../contexts/config";
 import casuarinaCover from "../../../assets/about/casuarina.png";
 import queenCover from "../../../assets/about/queen.png";
 import abbaCover from "../../../assets/about/abba.png";
+import carelessWhisperCover from "../../../assets/about/careless-whisper.jpg";
 
 // Book covers
 import bookNeverKnownMen from "../../../assets/about/EU_QUE_NUNCA_CONHECI_OS_HOMENS.webp";
@@ -83,7 +84,11 @@ export default function PersonView() {
             <div className="now-playing-section">
               <div className="bento-section-label">{t("home.about.person.music.now-playing-label")}</div>
               <div className="now-playing">
-                <div className="now-playing-art placeholder-block" aria-hidden="true">album art</div>
+                <div
+                  className="now-playing-art"
+                  aria-hidden="true"
+                  style={{ backgroundImage: `url(${carelessWhisperCover})`, backgroundSize: "cover", backgroundPosition: "center" }}
+                />
                 <div className="now-playing-info">
                   <h3 className="now-playing-title">{nowPlaying.title}</h3>
                   <div className="now-playing-artist">{nowPlaying.artist}</div>

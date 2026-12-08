@@ -87,7 +87,17 @@ export default function Hero() {
     if (!activeWord) return;
 
     pill.style.width = `${activeWord.getBoundingClientRect().width}px`;
-  }, [wordIndex]);
+  }, [wordIndex, words]);
+
+  useEffect(() => {
+    if (!document.fonts?.ready) return;
+
+    document.fonts.ready.then(() => {
+      const pill = pillRef.current;
+      const activeWord = pill?.querySelector(".w-in") ?? pill?.querySelector(".w");
+      if (activeWord) pill.style.width = `${activeWord.getBoundingClientRect().width}px`;
+    });
+  }, []);
 
   useEffect(() => {
     const id = setInterval(() => setSpTime(getSaoPauloTime()), CLOCK_REFRESH_INTERVAL);

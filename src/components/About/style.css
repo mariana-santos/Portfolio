@@ -3,22 +3,6 @@
   justify-content: center;
 }
 
-#about .wrapper-pic {
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-}
-
-#about .pic{
-  aspect-ratio: unset;
-  width: 80%;
-}
-
-#about img {
-  width: 100%;
-  border-radius: 5px;
-}
-
 .about-intro {
   width: 100%;
   max-width: 1200px;
@@ -34,10 +18,6 @@
   margin: 0;
   font: 400 .82rem "Source Code Pro", monospace;
   color: var(--text-secondary);
-}
-
-.intro-highlight {
-  color: var(--primary-stronger);
 }
 
 @media screen and (max-width: 768px) {

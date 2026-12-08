@@ -6,6 +6,5 @@ export const navbar = {
   projects: "Projetos",
   contact: "Contato",
   cv: "Currículo",
-  "logo-alt":
-    "Logo do site: texto 'mari' envolvido por símbolos simulando uma tag HTML",
+  "logo-alt": "mari, início",
 };

@@ -6,6 +6,7 @@ import { useConfig } from "../../contexts/config";
 import EngineerView from "./EngineerView";
 import PersonView from "./PersonView";
 import Switcher from "../Switcher";
+import Heading from "../Heading";
 
 const ENGINEER_ICON = (
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
@@ -33,7 +34,7 @@ export default function About() {
 
   return (
     <section className="container" id="about" data-aos="fade-up">
-      <h2 className="code">{t("home.about.title")}</h2>
+      <Heading eyebrow={t("home.about.title")} title={t("home.about.heading")} />
 
       <div className="about-intro">
         <p className="about-intro-note">{t("home.about.switch.intro.note")}</p>
@@ -46,21 +47,17 @@ export default function About() {
               value: "engineer",
               icon: ENGINEER_ICON,
               title: t("home.about.switch.engineer.title"),
-              label: t("home.about.switch.engineer.label"),
             },
             {
               value: "person",
               icon: PERSON_ICON,
               title: t("home.about.switch.person.title"),
-              label: t("home.about.switch.person.label"),
             },
           ]}
         />
       </div>
 
       {VIEWS[view]}
-
-      <span className="code close">{t("home.about.title")}</span>
     </section>
   );
 }

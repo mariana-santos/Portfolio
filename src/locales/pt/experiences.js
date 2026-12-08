@@ -1,10 +1,12 @@
 export const experiences = {
   title: "Experiência",
+  heading: "Por onde eu já passei",
   technologies: "Tecnologias",
   "stack-label": "stack",
-  "filter-work": "Profissional",
+  "filter-hint": "// Escolha o seu lado",
+  "filter-work": "Trabalho",
   "filter-work-label": "Histórico profissional",
-  "filter-academic": "Acadêmica",
+  "filter-academic": "Estudos",
   "filter-academic-label": "Formação acadêmica",
 
   list: {
@@ -15,7 +17,7 @@ export const experiences = {
       location: "California, US",
       "work-location-type": "remoto",
       period: "12/2024 — presente",
-      duration: "1 ano",
+      duration: "2 anos",
       summary:
         "Desenvolvo aplicações robustas e escaláveis usando ferramentas como Webflow, React e Typescript para diversos clientes globais da empresa.",
       details: [

@@ -60,13 +60,13 @@ export default function Card({ project, comingSoon, hidden }) {
           />
         ) : phoneScreens ? (
           <div className="card-phones">
-            <div className="card-phone card-phone--l">
+            <div className={`card-phone card-phone--l ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
               <img className="card-phone-screen" src={phoneScreens[0]} alt="" />
             </div>
-            <div className="card-phone card-phone--r">
+            <div className={`card-phone card-phone--r ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
               <img className="card-phone-screen" src={phoneScreens[2]} alt="" />
             </div>
-            <div className="card-phone card-phone--front">
+            <div className={`card-phone card-phone--front ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
               <img
                 className="card-phone-screen"
                 src={phoneScreens[1]}

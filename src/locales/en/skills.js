@@ -160,5 +160,35 @@ export const skills = {
       summary:
         "I'm fluent in both English and Portuguese, which I use to <strong>communicate clearly with international and local teams</strong>.",
     },
+    claude: {
+      name: "Claude",
+      summary:
+        "Claude is Anthropic's AI assistant. I use it to <strong>pair-program, review code and speed up everyday engineering work</strong>.",
+    },
+    "claude-code": {
+      name: "Claude Code",
+      summary:
+        "Claude Code is Anthropic's agentic coding tool. I use it to <strong>ship features faster and automate repetitive engineering tasks</strong>.",
+    },
+    "claude-design": {
+      name: "Claude Design",
+      summary:
+        "Claude Design helps prototype interfaces quickly. I use it to <strong>turn ideas into navigable UI prototypes in minutes</strong>.",
+    },
+    cursor: {
+      name: "Cursor",
+      summary:
+        "Cursor is an AI-native code editor. I use it to <strong>write and refactor code faster with inline AI assistance</strong>.",
+    },
+    "mcp-agents": {
+      name: "MCP & agents",
+      summary:
+        "MCP connects AI agents to tools and data. I use it to <strong>build reusable AI workflows that plug into real systems</strong>.",
+    },
+    "prompt-engineering": {
+      name: "Prompt engineering",
+      summary:
+        "Prompt engineering shapes how reliably AI tools perform. I use it to <strong>get consistent, high-quality results from AI workflows</strong>.",
+    },
   },
 };

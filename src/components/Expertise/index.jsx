@@ -1,27 +1,28 @@
-import { 
-  HiOutlineChatBubbleLeftRight, 
-  HiOutlineDevicePhoneMobile, 
-  HiOutlineSquares2X2, 
-  HiOutlinePaintBrush, 
+import {
+  HiOutlineChatBubbleLeftRight,
+  HiOutlineSquares2X2,
+  HiOutlinePaintBrush,
   HiOutlineShieldCheck,
-  HiOutlineCodeBracket  
+  HiOutlineCodeBracket
 } from "react-icons/hi2";
+import { BsRobot } from "react-icons/bs";
 
 import "./style.css";
 
 import { useConfig } from "../../contexts/config";
 import { keys } from "../../locales/keys";
 import ExpertiseCard from "../ExpertiseCard";
+import Heading from "../Heading";
 
 import { getSkillById } from "../../utils/getSkillById";
 
 // Skills por card: cada card mostra só as tecnologias relevantes para
-// aquela frente, em vez da lista completa repetida em todos.
+// aquela frente
 const SKILLS_BY_CARD = {
   "web": ["react", "next", "typescript", "javascript", "scss", "webflow"],
   "arch": ["typescript", "styled-components", "tailwind"],
-  "mobile": ["react-native", "typescript", "kotlin", "java"],
-  "ux": ["figma", "wireframes", "prototyping"],
+  "ai": ["claude", "claude-code", "claude-design", "cursor", "mcp-agents", "prompt-engineering"],
+  "ux": ["figma", "claude-design", "wireframes", "prototyping"],
   "test": ["automated-tests", "debugging", "cypress", "vitest", "react-testing-library"],
   "comm": ["english-portuguese", "scrum", "documentation"],
 };
@@ -32,9 +33,9 @@ export default function Expertise() {
   const cards = [
     { key: "web", Icon: HiOutlineCodeBracket, highlighted: true },
     { key: "arch", Icon: HiOutlineSquares2X2 },
-    { key: "mobile", Icon: HiOutlineDevicePhoneMobile },
-    { key: "ux", Icon: HiOutlinePaintBrush },
     { key: "test", Icon: HiOutlineShieldCheck },
+    { key: "ai", Icon: BsRobot, highlighted: true },
+    { key: "ux", Icon: HiOutlinePaintBrush },
     { key: "comm", Icon: HiOutlineChatBubbleLeftRight },
   ].map((card) => {
     const expertiseKeys = keys.expertise(card.key);
@@ -50,15 +51,13 @@ export default function Expertise() {
 
   return (
     <section className="container" id="expertise" data-aos="fade-up">
-      <h2 className="code">{t("expertise.title")}</h2>
+      <Heading eyebrow={t("expertise.title")} title={t("expertise.heading")} />
 
       <div className="expertise-cards">
         {cards.map((card) => (
           <ExpertiseCard key={card.key} card={card} skills={card.skills} />
         ))}
       </div>
-
-      <h2 className="code close">{t("expertise.title")}</h2>
     </section>
   );
 }

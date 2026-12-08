@@ -25,6 +25,12 @@ import { IoLanguageSharp, IoDocumentTextOutline } from "react-icons/io5";
 import { VscDebugConsole } from "react-icons/vsc";
 import { HiOutlineTemplate } from "react-icons/hi";
 import { PiPaintBrushDuotone } from "react-icons/pi";
+import {
+  LuTerminal,
+  LuPenTool,
+  LuNetwork,
+  LuTerminalSquare,
+} from "react-icons/lu";
 
 import './style.css'
 
@@ -67,6 +73,12 @@ const iconLibraries = {
   },
   pi: {
     PiPaintBrushDuotone,
+  },
+  lu: {
+    LuTerminal,
+    LuPenTool,
+    LuNetwork,
+    LuTerminalSquare,
   },
 };
 
