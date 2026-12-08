@@ -31,18 +31,6 @@ export const projects = {
   "story-credits-label": "// feito com",
 
   list: {
-    dzero: {
-      subtitle: "Biblioteca de componentes internos",
-      context: "FTD Educação",
-      "context-long": "Feito na FTD Educação",
-      story: {
-        context:
-          "Os times da empresa viviam recriando os mesmos padrões de interface em cada projeto, sem um padrão compartilhado de código ou design.",
-        build:
-          "Uma biblioteca de componentes interna baseada em Atomic Design, além de um template para projetos futuros que define padrões de dados e opções de interface robustas e customizáveis.",
-        credits: "Time digital da FTD",
-      },
-    },
     buyit: {
       subtitle:
         "Automação de compras para pequenos negócios, com preços e fornecedores sugeridos por IA",

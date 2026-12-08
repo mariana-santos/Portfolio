@@ -1,10 +1,10 @@
 import { getSkillById } from "../utils/getSkillById";
 
 import refinances from "../assets/projects/refinances.webp";
+import cyklop from "../assets/projects/cyklop.png";
 import refinancesPhone1 from "../assets/projects/refinances-phone-1.png";
 import refinancesPhone2 from "../assets/projects/refinances-phone-2.png";
 import refinancesPhone3 from "../assets/projects/refinances-phone-3.png";
-import dzero from "../assets/projects/DZERO.webp";
 import buyitPhone1 from "../assets/projects/buyit-phone-1.png";
 import buyitPhone2 from "../assets/projects/buyit-phone-2.png";
 import buyitPhone3 from "../assets/projects/buyit-phone-3.png";
@@ -25,25 +25,6 @@ import investmentSimulatorIllustration from "../assets/projects/investment-simul
 
 export const projects = [
   {
-    id: "dzero",
-    title: "DZERO",
-    image: dzero,
-    video_id: "oI7Foi4lwig",
-    deploy:
-      "https://app.souionicahml.com/public-viewer/bb848de0-57bc-11f0-898f-91106d9a2d68",
-    relevant: true,
-    category: "professional",
-    year: 2025,
-    skills: [
-      getSkillById("react"),
-      getSkillById("typescript"),
-      getSkillById("styled-components"),
-      getSkillById("figma"),
-      getSkillById("radix-ui"),
-    ],
-    team: [{ id: 1, name: "FTD's digital team" }],
-  },
-  {
     id: "buyit",
     title: "Buy.it",
     image: buyitPhone2,
@@ -54,6 +35,7 @@ export const projects = [
     video_id: "RsYTbf9p8YU",
     relevant: true,
     category: "academic",
+    year: 2024,
     role: "frontend-design",
     skills: [
       getSkillById("react-native"),
@@ -124,6 +106,7 @@ export const projects = [
     id: "investium",
     title: "Investium",
     image: investium,
+    relevant: true,
     deploy: "https://investium-fiap.vercel.app/",
     github: "https://github.com/mariana-santos/repo_challenge",
     figma:
@@ -179,6 +162,7 @@ export const projects = [
     github: "https://github.com/mariana-santos/HealthHear",
     video_id: "-MF4UsdPNVo",
     category: "academic",
+    year: 2024,
     role: "frontend-design",
     skills: [
       getSkillById("react-native"),

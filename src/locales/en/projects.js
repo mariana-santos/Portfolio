@@ -31,18 +31,6 @@ export const projects = {
   "story-credits-label": "// built with",
 
   list: {
-    dzero: {
-      subtitle: "Internal component library",
-      context: "FTD Educação",
-      "context-long": "Made at FTD Educação",
-      story: {
-        context:
-          "Teams across the company kept rebuilding the same interface patterns in every project, with no shared standard for code or design.",
-        build:
-          "An internal component library based on Atomic Design, plus a template for future projects that sets data patterns and robust, customizable interface options.",
-        credits: "FTD's digital team",
-      },
-    },
     buyit: {
       subtitle: "Purchase automation for small businesses, with AI-suggested prices and suppliers",
       context: "FIAP × Level Group",
