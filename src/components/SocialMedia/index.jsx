@@ -15,6 +15,7 @@ export default function SocialMedia(){
         <div className="fixed">
             <a 
                 href="https://github.com/mariana-santos" 
+                aria-label="GitHub"
                 target="_blank" 
                 rel="noreferrer"
             >
@@ -23,6 +24,7 @@ export default function SocialMedia(){
 
             <a 
                 href="https://dev.to/marianasantos" 
+                aria-label="DEV Community"
                 target="_blank" 
                 rel="noreferrer"
             >
@@ -31,6 +33,7 @@ export default function SocialMedia(){
 
             <a 
                 href="https://www.linkedin.com/in/mariana-santosf/" 
+                aria-label="LinkedIn"
                 target="_blank" 
                 rel="noreferrer"
             >
@@ -39,6 +42,7 @@ export default function SocialMedia(){
 
             <a 
                 href="https://www.instagram.com/maris.fs/" 
+                aria-label="Instagram"
                 target="_blank" 
                 rel="noreferrer"
             >

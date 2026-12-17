@@ -21,19 +21,21 @@ export default function AppLayout() {
       <SocialMedia />
       <Email />
       <div id="smooth-content">
-        <Routes>
-          <Route element={<Home />} path="/" />
-          <Route element={<Home />} path="/projects/:projectId" />
-          <Route
-            path="/contact"
-            element={
-              // Holds the space so the footer does not jump while the page loads.
-              <Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
-                <Contact />
-              </Suspense>
-            }
-          />
-        </Routes>
+        <main>
+          <Routes>
+            <Route element={<Home />} path="/" />
+            <Route element={<Home />} path="/projects/:projectId" />
+            <Route
+              path="/contact"
+              element={
+                // Holds the space so the footer does not jump while the page loads.
+                <Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
+                  <Contact />
+                </Suspense>
+              }
+            />
+          </Routes>
+        </main>
 
         <Footer />
       </div>

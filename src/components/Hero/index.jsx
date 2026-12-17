@@ -276,7 +276,8 @@ export default function Hero() {
                         animationDelay: `${item.delay}s`,
                       }}
                     >
-                      <item.Icon size="55%" color={item.color} />
+                      {/* decorative: the tooltip next to it carries the name */}
+                      <item.Icon size="55%" color={item.color} aria-hidden="true" />
                     </span>
                     <span className="hero-orbit-tip">{item.name}</span>
                   </span>

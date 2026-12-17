@@ -389,8 +389,7 @@
     filter: grayscale(.4);
 }
 
-.card--placeholder .card-row h3,
-.card--placeholder .card-sub{
+.card--placeholder .card-row h3{
     opacity: .6;
 }
 

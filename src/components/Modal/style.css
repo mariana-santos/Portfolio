@@ -147,6 +147,7 @@
 .pb-figma-icon{
     width: 1em;
     height: 1em;
+    object-fit: contain;
 }
 
 @media screen and (max-width: 768px){

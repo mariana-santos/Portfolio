@@ -43,7 +43,7 @@ input, textarea{
 }
 
 label:focus-within, label:hover{
-    color: var(--primary);
+    color: var(--primary-stronger);
 }
 
 textarea{
