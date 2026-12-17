@@ -1,7 +1,7 @@
 import "./style.css";
 
 import pic from "../../assets/main-picture.webp";
-import picSrcSet from "../../assets/main-picture.webp?w=480;720;1000&format=webp&quality=80&as=srcset";
+import picSrcSet from "../../assets/main-picture.webp?w=260;360;480;720;1000&format=webp&quality=80&as=srcset";
 
 import { React, useEffect, useLayoutEffect, useRef, useState } from "react";
 
@@ -194,7 +194,7 @@ export default function Hero() {
               className="hero-photo"
               src={pic}
               srcSet={picSrcSet}
-              sizes="(max-width: 768px) 60vw, 430px"
+              sizes="(max-width: 768px) min(60vw, 420px), min(calc(40vw - 96px), 420px)"
               alt={t("home.hero.image-alt")}
               fetchpriority="high"
             />
