@@ -7,9 +7,9 @@ import { IoLibraryOutline } from "react-icons/io5";
 import { useConfig } from "../../../contexts/config";
 
 // Music covers
-import casuarinaCover from "../../../assets/about/casuarina.png";
-import queenCover from "../../../assets/about/queen.png";
-import abbaCover from "../../../assets/about/abba.png";
+import casuarinaCover from "../../../assets/about/casuarina.webp";
+import queenCover from "../../../assets/about/queen.webp";
+import abbaCover from "../../../assets/about/abba.webp";
 import carelessWhisperCover from "../../../assets/about/careless-whisper.jpg";
 
 // Book covers
@@ -17,24 +17,24 @@ import bookNeverKnownMen from "../../../assets/about/EU_QUE_NUNCA_CONHECI_OS_HOM
 import bookSolitude from "../../../assets/about/CEM_ANOS_DE_SOLIDAO.webp";
 
 // Travel photos
-import santorini from "../../../assets/about/santorini.jpeg";
-import viena from "../../../assets/about/viena.jpeg";
-import ilhabela from "../../../assets/about/ilhabela.jpeg";
+import santorini from "../../../assets/about/santorini.webp";
+import viena from "../../../assets/about/viena.webp";
+import ilhabela from "../../../assets/about/ilhabela.webp";
 import flagBr from "../../../assets/about/br.png";
 import flagPe from "../../../assets/about/peru.png";
 import flagNl from "../../../assets/about/nl.png";
-import venice from "../../../assets/about/venice.jpeg";
+import venice from "../../../assets/about/venice.webp";
 
 // Fun fact photos
-import tattooPhoto from "../../../assets/about/office tattoo.jpeg";
-import funkoPhoto from "../../../assets/about/dwight.jpeg";
+import tattooPhoto from "../../../assets/about/office tattoo.webp";
+import funkoPhoto from "../../../assets/about/dwight.webp";
 
 // Off-screen photos
-import embroideringPhoto from "../../../assets/about/embroidering.jpeg";
-import paintingPhoto from "../../../assets/about/painting.jpeg";
-import bakingPhoto from "../../../assets/about/cookies.jpeg";
-import bikePhoto from "../../../assets/about/bike.jpeg";
-import pilatesPhoto from "../../../assets/about/pilates.jpeg";
+import embroideringPhoto from "../../../assets/about/embroidering.webp";
+import paintingPhoto from "../../../assets/about/painting.webp";
+import bakingPhoto from "../../../assets/about/cookies.webp";
+import bikePhoto from "../../../assets/about/bike.webp";
+import pilatesPhoto from "../../../assets/about/pilates.webp";
 
 const TOP_THREE_COVERS = [casuarinaCover, queenCover, abbaCover];
 const BOOK_COVERS = [bookNeverKnownMen, bookSolitude];

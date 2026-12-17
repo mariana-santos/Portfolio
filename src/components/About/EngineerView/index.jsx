@@ -7,23 +7,23 @@ import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
 // Childhood images
 import childhood1 from "../../../assets/about/soletrados.jpg";
 import childhood2 from "../../../assets/about/graduating.jpg";
-import childhood3 from "../../../assets/about/kid-me.JPG";
+import childhood3 from "../../../assets/about/kid-me.webp";
 
 // ETEC images
-import etec1 from "../../../assets/about/selfie-etec.png";
-import etec4 from "../../../assets/about/tcc-etec.png";
-import etec3 from "../../../assets/about/etec-team.jpg";
+import etec1 from "../../../assets/about/selfie-etec.webp";
+import etec4 from "../../../assets/about/tcc-etec.webp";
+import etec3 from "../../../assets/about/etec-team.webp";
 
 // FIAP images
-import fiapAward from "../../../assets/about/award.jpeg";
-import fiapGraduation from "../../../assets/about/fiap-graduation.jpeg";
-import fiapB3Presentation from "../../../assets/about/b3-presentation.png";
+import fiapAward from "../../../assets/about/award.webp";
+import fiapGraduation from "../../../assets/about/fiap-graduation.webp";
+import fiapB3Presentation from "../../../assets/about/b3-presentation.webp";
 import coding from "../../../assets/main-picture.jpg";
 
 // Global experience images
-import greece from "../../../assets/about/greece.jpeg";
-import colosseum from "../../../assets/about/colosseum.jpeg";
-import graduation from "../../../assets/about/graduation.jpeg";
+import greece from "../../../assets/about/greece.webp";
+import colosseum from "../../../assets/about/colosseum.webp";
+import graduation from "../../../assets/about/graduation.webp";
 
 import { useEffect, useRef, useState } from "react";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
