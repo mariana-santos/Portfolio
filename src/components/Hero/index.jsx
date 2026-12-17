@@ -193,6 +193,7 @@ export default function Hero() {
               className="hero-photo"
               src={pic}
               alt={t("home.hero.image-alt")}
+              fetchpriority="high"
             />
 
             <div className="hero-photo-stats">
