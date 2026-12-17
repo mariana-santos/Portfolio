@@ -1,22 +1,32 @@
-import React, {
-  createContext,
-  useContext,
-  useState,
-} from 'react';
+import React, { createContext, useContext } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
+import { projects } from '../data/projects';
 
+const PROJECT_PATH_PREFIX = '/projects/';
 
 const ModalContext = createContext({});
 
 const ModalProvider = ({ children }) => {
+  const location = useLocation();
+  const navigate = useNavigate();
 
-  const [activeProjectId, setActiveProjectId] = useState(null);
+  const requestedProjectId = location.pathname.startsWith(PROJECT_PATH_PREFIX)
+    ? decodeURIComponent(location.pathname.slice(PROJECT_PATH_PREFIX.length))
+    : null;
 
-  const openProject = (id) => {
-    setActiveProjectId(id);
+  // Only treat the URL as an open project when it matches a real one, so a
+  // stale/invalid slug falls back to the default (home) Seo instead of
+  // rendering no meta tags at all.
+  const activeProjectId = projects.some((p) => p.id === requestedProjectId)
+    ? requestedProjectId
+    : null;
+
+  const openProject = (id, { replace = false } = {}) => {
+    navigate(`${PROJECT_PATH_PREFIX}${id}`, { replace });
   };
 
   const closeModal = () => {
-    setActiveProjectId(null);
+    navigate('/');
   };
 
   return (

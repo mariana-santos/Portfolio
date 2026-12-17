@@ -1,6 +1,11 @@
 export const home = {
+  seo: {
+    title: "Mariana Santos — Frontend Software Engineer",
+    description:
+      "Portfolio of Mariana Santos, a Frontend Software Engineer with 5+ years of experience building accessible, responsive web and mobile applications.",
+  },
   name: "Mariana Santos",
-  "role-title": "Frontend Developer",
+  "role-title": "Frontend Software Engineer",
   subtitle:
     "Passionate about creation and technology.<br/>Wide experience developing <strong>accessible and responsive web and mobile applications.</strong>",
 
@@ -10,7 +15,7 @@ export const home = {
       lead: "Turning curiosity into",
       words: ["code", "interfaces", "products", "experiences"],
       "aria-label": "Turning curiosity into code, interfaces, products and experiences.",
-      role: "Frontend Engineer",
+      role: "Frontend Software Engineer",
     },
     actions: {
       primary: "View my work",
@@ -33,21 +38,23 @@ export const home = {
   },
 
   about: {
-    title: "About me",
+    title: "About",
     heading: "Nice to meet you",
     "image-alt": "Photo of Mariana Santos",
     body:
       "Technology has been in my life in several ways since I was a kid. It all began when I took a basic computer course at the age of 10. There I learned the fundamentals of <strong>Software, Hardware, and the programs in the Office Suite</strong>.<br/><br/>" +
       "However, the magic occurred when I pursued the technical course in <strong>Systems Development at ETEC de Guaianazes</strong>. There, surrounded by talented teachers and students, I fell in love with Frontend Development and realized that I had found my profession.<br/><br/>" +
       "Then I decided to study at <strong>FIAP</strong>, considered the top technology college in Brazil. With a lot of effort I got a full scholarship to pursue a degree in <strong>Analysis and Systems Development</strong>.<br/><br/>" +
-      "In addition, I have been working professionally as a <strong>Frontend Developer</strong> since I was 18. (Literally. I signed the contract the exact day I turned 18.) Ever since then I have been enhancing my skills in prestigious companies, such as Agência Choveu (Marketing) and FTD Educação.",
+      "In addition, I have been working professionally as a <strong>Frontend Software Engineer</strong> since I was 18. (Literally. I signed the contract the exact day I turned 18.) Ever since then I have been enhancing my skills in prestigious companies, such as Agência Choveu (Marketing) and FTD Educação.",
     "milestones-empty-gallery": "More photos coming soon.",
     "engineer-intro":
-      "I have a lot of experience turning <span class=\"intro-highlight\">curiosity into code</span>. Today building for global clients as a Frontend Engineer. Here's my journey so far.",
-    "milestones-hint": "hover a year to open its photos",
+      "I have a lot of experience turning <span class=\"intro-highlight\">curiosity into code</span>. Today building for global clients as a Frontend Software Engineer. Here's my journey so far.",
+    "person-intro":
+      "I have a lot of interests <span class=\"highlight\">outside work</span>. Here are my choices for music, books, trips and a few hobbies I'm not very good at, and love anyway.",
+    "milestones-hint": "Click a year to open its story",
     switch: {
       intro: {
-        note: "// I have two sides, pick one",
+        note: "I have two sides. Pick one.",
       },
       engineer: {
         title: "The engineer",
@@ -61,8 +68,7 @@ export const home = {
     person: {
       music: {
         title: "Music",
-        description: "What's on my playlist?",
-        text: "I always have something playing on my headphones. The ones who gets me going are <span class=\"highlight\">rock, samba and MPB</span>. Here are my top three picks, and what I'm currently listening to.",
+        text: "Loving music is the most cliché sentence ever, but here we are. <span class=\"highlight\">Rock, samba and MPB</span> get me going. My top three:",
         "now-playing-label": "Currently listening to",
         "now-playing": {
           title: "Careless Whisper",
@@ -78,8 +84,7 @@ export const home = {
       },
       reading: {
         title: "Reading",
-        description: "I always have a book in my hands.",
-        text: "<span class=\"highlight\">Reading</span> has always been a passion of mine. Whether it's a classic or a modern novel, I often find myself <span class=\"highlight\">lost in the pages</span>. Here are some of the books I love.",
+        text: "Reading has always been a <span class=\"highlight\">passion</span> of mine. A few books I love:",
         books: [
           { title: "I who have never known men", author: "Jacqueline Harpman" },
           { title: "100 Years of Solitude", author: "Gabriel García Márquez" },
@@ -91,34 +96,30 @@ export const home = {
       },
       travel: {
         title: "Travel",
-        description: "Where I've been and where I want to go next.",
-        text: "Travelling is the moment I get to reconnect with myself and expand my horizons. My ideal destination usually has <span class=\"highlight\">history</span> to walk through and <span class=\"highlight\">nature</span> nearby — a beach, preferably. Here are the highlights.",
-        "favourites-label": "Favourite trips so far",
+        text: "Travel is how I reconnect with myself. My ideal trip has <span class=\"highlight\">history</span> to walk through and <span class=\"highlight\">nature</span> nearby — a beach, preferably.",
         favourites: [
           { place: "Santorini, GR" },
+          { place: "Venice, IT" },
           { place: "Vienna, AT" },
           { place: "Ilhabela, BR" },
-          { place: "Venice, IT" },
         ],
-        "next-label": "Where I'm dying to go next",
+        "next-label": "Next up",
         next: [
-          { place: "Minas Gerais" },
-          { place: "Cusco" },
-          { place: "Amsterdam" },
+          { place: "Minas Gerais, BR" },
+          { place: "Cusco, PE" },
+          { place: "Amsterdam, NL" },
         ],
       },
       "fun-fact": {
         title: "Fun fact",
-        description: "The one thing everyone finds out eventually.",
         body:
-          "I'm a bit obsessed with <span class=\"highlight\">The Office</span>. I've watched it more times than I can count and my very first <span class=\"highlight\">tattoo</span> won't let me lie. I'm a big fan of sitcoms in general, but The Office will always have a big space in my heart.",
+          "I've watched <span class=\"highlight\">The Office</span> more times than I can count — and my very first tattoo won't let me lie.",
         "tattoo-caption": "The tattoo in question.",
         "funko-caption": "Dwight, guarding my books.",
       },
       "off-screen": {
         title: "Off-screen",
-        description: "Hobbies and ways to keep moving.",
-        text: "Working from home is great, but making sure you get <span class=\"highlight\">quality off-screen time</span> and <span class=\"highlight\">physical activity</span> is essential. I have been trying to do that in a few ways, and here are some of my favorites.",
+        text: "Hobbies and ways to <span class=\"highlight\">move more</span> — I don't need to be good at something to enjoy it.",
         list: [
           "Embroidering",
           "Painting",

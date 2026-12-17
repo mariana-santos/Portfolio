@@ -1,21 +1,21 @@
 import "./style.css";
 import { BsStarFill } from "react-icons/bs";
+import { Link } from "react-router-dom";
 
 import { useConfig } from "../../contexts/config";
-import { useModal } from "../../contexts/modal";
 import { keys } from "../../locales/keys";
 import SkillIcon from "../Icon";
 
 const MAX_VISIBLE_SKILLS = 4;
+// Rendered widths, so the browser picks the smallest file that stays sharp.
+const SCREENSHOT_SIZES = "(max-width: 768px) 90vw, 430px";
+const PHONE_SIZES = "(max-width: 768px) 28vw, 125px";
 
 export default function Card({ project, comingSoon, hidden }) {
-  const { openProject } = useModal();
   const { t } = useConfig();
 
-  function handleClickCard() {
-    if (comingSoon || hidden) return;
-
-    openProject(project.id);
+  function handleClickCard(e) {
+    if (comingSoon || hidden) e.preventDefault();
   }
 
   const projectKeys = keys.project(project.id);
@@ -43,8 +43,11 @@ export default function Card({ project, comingSoon, hidden }) {
   const visibleSkills = project.skills.slice(0, MAX_VISIBLE_SKILLS);
   const hiddenSkillsCount = project.skills.length - visibleSkills.length;
 
+  const CardTag = comingSoon ? "article" : Link;
+
   return (
-    <article
+    <CardTag
+      to={comingSoon ? undefined : `/projects/${project.id}`}
       className={`card ${comingSoon ? "card--placeholder" : ""} ${
         hidden ? "card--hidden" : ""
       }`}
@@ -61,15 +64,18 @@ export default function Card({ project, comingSoon, hidden }) {
         ) : phoneScreens ? (
           <div className="card-phones">
             <div className={`card-phone card-phone--l ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
-              <img className="card-phone-screen" src={phoneScreens[0]} alt="" />
+              <img className="card-phone-screen" src={phoneScreens[0]} srcSet={project.phoneSrcSets[0]} sizes={PHONE_SIZES} loading="lazy" alt="" />
             </div>
             <div className={`card-phone card-phone--r ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
-              <img className="card-phone-screen" src={phoneScreens[2]} alt="" />
+              <img className="card-phone-screen" src={phoneScreens[2]} srcSet={project.phoneSrcSets[2]} sizes={PHONE_SIZES} loading="lazy" alt="" />
             </div>
             <div className={`card-phone card-phone--front ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
               <img
                 className="card-phone-screen"
                 src={phoneScreens[1]}
+                srcSet={project.phoneSrcSets[1]}
+                sizes={PHONE_SIZES}
+                loading="lazy"
                 alt={`${t("projects.video-thumbnail-alt")} ${title}`}
               />
             </div>
@@ -84,6 +90,9 @@ export default function Card({ project, comingSoon, hidden }) {
             <div className="card-window-view">
               <img
                 src={project.image}
+                srcSet={project.imageSrcSet}
+                sizes={SCREENSHOT_SIZES}
+                loading="lazy"
                 alt={`${t("projects.video-thumbnail-alt")} ${title}`}
               />
             </div>
@@ -129,6 +138,6 @@ export default function Card({ project, comingSoon, hidden }) {
 
         <p className="card-sub">{subtitle}</p>
       </div>
-    </article>
+    </CardTag>
   );
 }

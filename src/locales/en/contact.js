@@ -1,4 +1,9 @@
 export const contact = {
+  seo: {
+    title: "Contact — Mariana Santos",
+    description:
+      "Get in touch with Mariana Santos, Frontend Software Engineer, about your next project or opportunity.",
+  },
   title: "Contact me",
   subtitle:
     "If you have any questions or something to say, feel free to reach out! I promise to get back to you as soon as possible 💜",

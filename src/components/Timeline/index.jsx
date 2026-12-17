@@ -57,8 +57,8 @@ export default function Timeline({
     <ul className={`timeline ${className}`.trim()} ref={timelineRef}>
       {showLine && (
         <>
-          <span className="default-line"></span>
-          <span className="draw-line" ref={drawLineRef}></span>
+          <li className="default-line" aria-hidden="true"></li>
+          <li className="draw-line" aria-hidden="true" ref={drawLineRef}></li>
         </>
       )}
 

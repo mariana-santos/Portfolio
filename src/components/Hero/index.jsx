@@ -1,6 +1,7 @@
 import "./style.css";
 
-import pic from "../../assets/main-picture.jpg";
+import pic from "../../assets/main-picture.webp";
+import picSrcSet from "../../assets/main-picture.webp?w=480;720;1000&format=webp&quality=80&as=srcset";
 
 import { React, useEffect, useLayoutEffect, useRef, useState } from "react";
 
@@ -171,8 +172,7 @@ export default function Hero() {
         <div className="hero-signature-wrap" data-aos="fade-up">
           <Signature className="hero-signature" />
           <span className="hero-role">
-            <span className="hero-role-divider" aria-hidden="true" />
-            {t("home.hero.heading.role")}
+            // {t("home.hero.heading.role")}
           </span>
         </div>
 
@@ -193,7 +193,10 @@ export default function Hero() {
             <img
               className="hero-photo"
               src={pic}
+              srcSet={picSrcSet}
+              sizes="(max-width: 768px) 60vw, 430px"
               alt={t("home.hero.image-alt")}
+              fetchpriority="high"
             />
 
             <div className="hero-photo-stats">
@@ -273,7 +276,8 @@ export default function Hero() {
                         animationDelay: `${item.delay}s`,
                       }}
                     >
-                      <item.Icon size="55%" color={item.color} />
+                      {/* decorative: the tooltip next to it carries the name */}
+                      <item.Icon size="55%" color={item.color} aria-hidden="true" />
                     </span>
                     <span className="hero-orbit-tip">{item.name}</span>
                   </span>

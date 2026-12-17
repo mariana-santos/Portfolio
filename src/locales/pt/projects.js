@@ -22,7 +22,7 @@ export const projects = {
   "year-tbd": "a confirmar",
   "role-solo": "Projeto solo",
   "role-developer": "Desenvolvedora",
-  "role-frontend": "Desenvolvedora Frontend",
+  "role-frontend": "Engenheira de Software Frontend",
   "role-frontend-design": "Front End e Web Design",
 
   "story-context-label": "// contexto",

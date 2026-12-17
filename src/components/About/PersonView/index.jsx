@@ -7,9 +7,9 @@ import { IoLibraryOutline } from "react-icons/io5";
 import { useConfig } from "../../../contexts/config";
 
 // Music covers
-import casuarinaCover from "../../../assets/about/casuarina.png";
-import queenCover from "../../../assets/about/queen.png";
-import abbaCover from "../../../assets/about/abba.png";
+import casuarinaCover from "../../../assets/about/casuarina.webp";
+import queenCover from "../../../assets/about/queen.webp";
+import abbaCover from "../../../assets/about/abba.webp";
 import carelessWhisperCover from "../../../assets/about/careless-whisper.jpg";
 
 // Book covers
@@ -17,28 +17,28 @@ import bookNeverKnownMen from "../../../assets/about/EU_QUE_NUNCA_CONHECI_OS_HOM
 import bookSolitude from "../../../assets/about/CEM_ANOS_DE_SOLIDAO.webp";
 
 // Travel photos
-import santorini from "../../../assets/about/santorini.jpeg";
-import viena from "../../../assets/about/viena.jpeg";
-import ilhabela from "../../../assets/about/ilhabela.jpeg";
-import flagBr from "../../../assets/about/br.png";
-import flagPe from "../../../assets/about/peru.png";
-import flagNl from "../../../assets/about/nl.png";
-import venice from "../../../assets/about/venice.jpeg";
+import santorini from "../../../assets/about/santorini.webp";
+import viena from "../../../assets/about/viena.webp";
+import ilhabela from "../../../assets/about/ilhabela.webp";
+import flagBr from "../../../assets/about/br.webp";
+import flagPe from "../../../assets/about/peru.webp";
+import flagNl from "../../../assets/about/nl.webp";
+import venice from "../../../assets/about/venice.webp";
 
 // Fun fact photos
-import tattooPhoto from "../../../assets/about/office tattoo.jpeg";
-import funkoPhoto from "../../../assets/about/dwight.jpeg";
+import tattooPhoto from "../../../assets/about/office tattoo.webp";
+import funkoPhoto from "../../../assets/about/dwight.webp";
 
 // Off-screen photos
-import embroideringPhoto from "../../../assets/about/embroidering.jpeg";
-import paintingPhoto from "../../../assets/about/painting.jpeg";
-import bakingPhoto from "../../../assets/about/cookies.jpeg";
-import bikePhoto from "../../../assets/about/bike.jpeg";
-import pilatesPhoto from "../../../assets/about/pilates.jpeg";
+import embroideringPhoto from "../../../assets/about/embroidering.webp";
+import paintingPhoto from "../../../assets/about/painting.webp";
+import bakingPhoto from "../../../assets/about/cookies.webp";
+import bikePhoto from "../../../assets/about/bike.webp";
+import pilatesPhoto from "../../../assets/about/pilates.webp";
 
 const TOP_THREE_COVERS = [casuarinaCover, queenCover, abbaCover];
 const BOOK_COVERS = [bookNeverKnownMen, bookSolitude];
-const FAVOURITE_TRIP_PHOTOS = [santorini, viena, ilhabela, venice];
+const FAVOURITE_TRIP_PHOTOS = [santorini, venice, viena, ilhabela];
 const NEXT_TRIP_FLAGS = [flagBr, flagPe, flagNl];
 const OFFSCREEN_PHOTOS = [embroideringPhoto, paintingPhoto, bakingPhoto, bikePhoto, pilatesPhoto];
 const OFFSCREEN_AREAS = ["a", "b", "c", "d", "e"];
@@ -55,6 +55,8 @@ export default function PersonView() {
 
   return (
     <div className="about person-view">
+      <p className="person-intro">{t("home.about.person-intro")}</p>
+
       <div className="bento-grid">
 
         <div className="bento-card bento-music">
@@ -62,7 +64,6 @@ export default function PersonView() {
             <FiMusic />
             <span className="bento-card-title">{t("home.about.person.music.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.music.description")}</p>
           <p className="bento-card-text">{t("home.about.person.music.text")}</p>
 
           <div className="music-now-section">
@@ -108,7 +109,6 @@ export default function PersonView() {
             <IoLibraryOutline />
             <span className="bento-card-title">{t("home.about.person.reading.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.reading.description")}</p>
           <p className="bento-card-text">{t("home.about.person.reading.text")}</p>
 
           <div className="book-list">
@@ -141,11 +141,9 @@ export default function PersonView() {
             <PiAirplaneTilt />
             <span className="bento-card-title">{t("home.about.person.travel.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.travel.description")}</p>
           <p className="bento-card-text">{t("home.about.person.travel.text")}</p>
 
           <div className="bento-section">
-            <div className="bento-section-label">{t("home.about.person.travel.favourites-label")}</div>
             <div className="trip-grid">
               {favouriteTrips.map((trip, index) => (
                 <div
@@ -177,7 +175,6 @@ export default function PersonView() {
             <FaRegLightbulb />
             <span className="bento-card-title">{t("home.about.person.fun-fact.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.fun-fact.description")}</p>
 
           <p className="bento-card-text">{t("home.about.person.fun-fact.body")}</p>
 
@@ -198,7 +195,6 @@ export default function PersonView() {
             <FiActivity />
             <span className="bento-card-title">{t("home.about.person.off-screen.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.off-screen.description")}</p>
           <p className="bento-card-text">{t("home.about.person.off-screen.text")}</p>
 
           <div className="offscreen-grid">
@@ -206,8 +202,8 @@ export default function PersonView() {
               <figure className="offscreen-item" style={{ gridArea: OFFSCREEN_AREAS[index] }} key={item}>
                 <div className="offscreen-photo-wrap">
                   <img className="offscreen-photo" src={OFFSCREEN_PHOTOS[index]} alt={item} loading="lazy" />
+                  <figcaption className="offscreen-label">{item}</figcaption>
                 </div>
-                <figcaption className="offscreen-label">{item}</figcaption>
               </figure>
             ))}
           </div>

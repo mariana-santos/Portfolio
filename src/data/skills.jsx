@@ -32,7 +32,7 @@ import javaLogo from "../assets/skills-logos/java.webp";
 import pythonLogo from "../assets/skills-logos/python.webp";
 import scrumLogo from "../assets/skills-logos/scrum.webp";
 import chackraUILogo from "../assets/skills-logos/chackra-ui.webp";
-import webflowLogo from "../assets/skills-logos/webflow.png";
+import webflowLogo from "../assets/skills-logos/webflow.webp";
 import claudeLogo from "../assets/skills-logos/claude.webp";
 import cursorLogo from "../assets/skills-logos/cursor.svg";
 

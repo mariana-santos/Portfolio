@@ -29,7 +29,7 @@ export const experiences = {
       "logo-alt": "Outliant's logo",
     },
     ftd: {
-      title: "Frontend Developer",
+      title: "Frontend Software Engineer",
       level: "Mid-level",
       company: "FTD Education",
       location: "São Paulo, BR",
@@ -48,7 +48,7 @@ export const experiences = {
       "logo-alt": "FTD's logo",
     },
     choveu: {
-      title: "Frontend Developer",
+      title: "Frontend Software Engineer",
       level: "Junior",
       company: "Choveu Agency",
       location: "São Paulo, BR",

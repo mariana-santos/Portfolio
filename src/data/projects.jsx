@@ -1,23 +1,43 @@
 import { getSkillById } from "../utils/getSkillById";
 
 import refinances from "../assets/projects/refinances.webp";
-import cyklop from "../assets/projects/cyklop.png";
-import refinancesPhone1 from "../assets/projects/refinances-phone-1.png";
-import refinancesPhone2 from "../assets/projects/refinances-phone-2.png";
-import refinancesPhone3 from "../assets/projects/refinances-phone-3.png";
-import buyitPhone1 from "../assets/projects/buyit-phone-1.png";
-import buyitPhone2 from "../assets/projects/buyit-phone-2.png";
-import buyitPhone3 from "../assets/projects/buyit-phone-3.png";
+import cyklop from "../assets/projects/cyklop.webp";
+import refinancesPhone1 from "../assets/projects/refinances-phone-1.webp";
+import refinancesPhone2 from "../assets/projects/refinances-phone-2.webp";
+import refinancesPhone3 from "../assets/projects/refinances-phone-3.webp";
+import buyitPhone1 from "../assets/projects/buyit-phone-1.webp";
+import buyitPhone2 from "../assets/projects/buyit-phone-2.webp";
+import buyitPhone3 from "../assets/projects/buyit-phone-3.webp";
 import investium from "../assets/projects/investium.webp";
-import raizes from "../assets/projects/raízes solidárias.webp";
+import raizes from "../assets/projects/raizes-solidarias.webp";
 import healthhearPhone1 from "../assets/projects/healthhear-phone-1.webp";
-import healthhearPhone2 from "../assets/projects/healthhear-phone-2.png";
+import healthhearPhone2 from "../assets/projects/healthhear-phone-2.webp";
 import healthhearPhone3 from "../assets/projects/healthhear-phone-3.webp";
-import valorant from "../assets/projects/valorant web.webp";
+import valorant from "../assets/projects/valorant-web.webp";
 import bagify from "../assets/projects/bagify.webp";
-import bagifyPhone1 from "../assets/projects/bagify-phone-1.png";
-import bagifyPhone2 from "../assets/projects/bagify-phone-2.png";
-import bagifyPhone3 from "../assets/projects/bagify-phone-3.png";
+import bagifyPhone1 from "../assets/projects/bagify-phone-1.webp";
+import bagifyPhone2 from "../assets/projects/bagify-phone-2.webp";
+import bagifyPhone3 from "../assets/projects/bagify-phone-3.webp";
+
+// Smaller versions of the screenshots above, generated at build time.
+import refinancesSet from "../assets/projects/refinances.webp?w=400;640;960;1440&format=webp&quality=78&withoutEnlargement&as=srcset";
+import cyklopSet from "../assets/projects/cyklop.webp?w=400;640;960;1440&format=webp&quality=78&withoutEnlargement&as=srcset";
+import refinancesPhone1Set from "../assets/projects/refinances-phone-1.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import refinancesPhone2Set from "../assets/projects/refinances-phone-2.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import refinancesPhone3Set from "../assets/projects/refinances-phone-3.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import buyitPhone1Set from "../assets/projects/buyit-phone-1.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import buyitPhone2Set from "../assets/projects/buyit-phone-2.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import buyitPhone3Set from "../assets/projects/buyit-phone-3.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import investiumSet from "../assets/projects/investium.webp?w=400;640;960;1440&format=webp&quality=78&withoutEnlargement&as=srcset";
+import raizesSet from "../assets/projects/raizes-solidarias.webp?w=400;640;960;1440&format=webp&quality=78&withoutEnlargement&as=srcset";
+import healthhearPhone1Set from "../assets/projects/healthhear-phone-1.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import healthhearPhone2Set from "../assets/projects/healthhear-phone-2.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import healthhearPhone3Set from "../assets/projects/healthhear-phone-3.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import valorantSet from "../assets/projects/valorant-web.webp?w=400;640;960;1440&format=webp&quality=78&withoutEnlargement&as=srcset";
+import bagifySet from "../assets/projects/bagify.webp?w=400;640;960;1440&format=webp&quality=78&withoutEnlargement&as=srcset";
+import bagifyPhone1Set from "../assets/projects/bagify-phone-1.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import bagifyPhone2Set from "../assets/projects/bagify-phone-2.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
+import bagifyPhone3Set from "../assets/projects/bagify-phone-3.webp?w=180;270;380&format=webp&quality=78&withoutEnlargement&as=srcset";
 import designSystemMonorepoIllustration from "../assets/projects/design-system-monorepo.svg";
 import hiringCostIllustration from "../assets/projects/hiring-cost.svg";
 import loanStuckIllustration from "../assets/projects/loan-stuck.svg";
@@ -28,7 +48,9 @@ export const projects = [
     id: "buyit",
     title: "Buy.it",
     image: buyitPhone2,
+    imageSrcSet: buyitPhone2Set,
     phoneScreens: [buyitPhone1, buyitPhone2, buyitPhone3],
+    phoneSrcSets: [buyitPhone1Set, buyitPhone2Set, buyitPhone3Set],
     phoneBezel: true,
     github: "https://github.com/mariana-santos/Buy.it",
     figma: "https://www.figma.com/file/ugcDozQL0YCSZWAIhKNiP9/Challenge-2",
@@ -56,7 +78,9 @@ export const projects = [
     id: "refinances",
     title: "Refinances",
     image: refinances,
+    imageSrcSet: refinancesSet,
     phoneScreens: [refinancesPhone1, refinancesPhone2, refinancesPhone3],
+    phoneSrcSets: [refinancesPhone1Set, refinancesPhone2Set, refinancesPhone3Set],
     github: "https://github.com/mariana-santos/refinances",
     figma:
       "https://www.figma.com/file/l6NjNdvmTZ3H7ttO5mG8Pz/Evoke-team-library?node-id=0%3A1",
@@ -106,6 +130,7 @@ export const projects = [
     id: "investium",
     title: "Investium",
     image: investium,
+    imageSrcSet: investiumSet,
     relevant: true,
     deploy: "https://investium-fiap.vercel.app/",
     github: "https://github.com/mariana-santos/repo_challenge",
@@ -128,6 +153,7 @@ export const projects = [
     id: "raizes-solidarias",
     title: "Raízes Solidárias",
     image: raizes,
+    imageSrcSet: raizesSet,
     github: "https://github.com/mariana-santos/GS2",
     video_id: "SJV4n5QrA_Y",
     category: "academic",
@@ -157,7 +183,9 @@ export const projects = [
     id: "healthhear",
     title: "HealthHear",
     image: healthhearPhone2,
+    imageSrcSet: healthhearPhone2Set,
     phoneScreens: [healthhearPhone1, healthhearPhone2, healthhearPhone3],
+    phoneSrcSets: [healthhearPhone1Set, healthhearPhone2Set, healthhearPhone3Set],
     phoneBezel: true,
     github: "https://github.com/mariana-santos/HealthHear",
     video_id: "-MF4UsdPNVo",
@@ -182,6 +210,7 @@ export const projects = [
     id: "valorant-web",
     title: "Valorant Web",
     image: valorant,
+    imageSrcSet: valorantSet,
     github: "https://github.com/AlehSouza/Valorant-Web",
     deploy: "https://valorant-web.vercel.app/",
     video_id: "v7-2ZHXoqwM",
@@ -205,7 +234,9 @@ export const projects = [
     id: "bagify",
     title: "Bagify",
     image: bagify,
+    imageSrcSet: bagifySet,
     phoneScreens: [bagifyPhone1, bagifyPhone2, bagifyPhone3],
+    phoneSrcSets: [bagifyPhone1Set, bagifyPhone2Set, bagifyPhone3Set],
     github: "https://github.com/mariana-santos/hackaton-copastur",
     figma:
       "https://www.figma.com/design/tyvf7T8X9Q4iEKbUC6Xqmy/Wireframe?node-id=23-2028&p=f&t=rzA5lfewKbvYaOYR-0",

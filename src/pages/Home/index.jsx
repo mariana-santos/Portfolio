@@ -4,34 +4,30 @@ import Experiences from "../../components/Experiences";
 import Expertise from "../../components/Expertise";
 import Modal from "../../components/Modal";
 import Projects from "../../components/Projects";
+import Seo from "../../components/Seo";
 
 import { Fragment } from "react";
 
 import { useConfig } from "../../contexts/config";
-
-import { useState } from "react";
-import { projects } from "../../data/projects";
+import { useModal } from "../../contexts/modal";
 
 function App() {
   const { t } = useConfig();
-
-  const [modalIsOpen, setIsOpen] = useState(false);
-  const [selected, setSelected] = useState(projects[0]);
+  const { activeProjectId } = useModal();
 
   return (
     <Fragment>
-      <Modal
-        show={modalIsOpen}
-        setIsOpen={setIsOpen}
-        selected={selected}
-        setSelected={setSelected}
-      />
+      {!activeProjectId && (
+        <Seo title={t("home.seo.title")} description={t("home.seo.description")} path="/" />
+      )}
+
+      <Modal />
 
       <Hero />
       <About />
-      <Experiences setIsOpen={setIsOpen} setSelected={setSelected} />
+      <Experiences />
       <Expertise />
-      <Projects setIsOpen={setIsOpen} setSelected={setSelected} />
+      <Projects />
     </Fragment>
   );
 }
