@@ -2,7 +2,7 @@ export const contact = {
   seo: {
     title: "Contato — Mariana Santos",
     description:
-      "Fale com Mariana Santos, Desenvolvedora Frontend, sobre o seu próximo projeto ou oportunidade.",
+      "Fale com Mariana Santos, Engenheira de Software Frontend, sobre o seu próximo projeto ou oportunidade.",
   },
   title: "Fale comigo!",
   subtitle:

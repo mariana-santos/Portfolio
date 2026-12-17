@@ -15,7 +15,7 @@ export const home = {
       lead: "Turning curiosity into",
       words: ["code", "interfaces", "products", "experiences"],
       "aria-label": "Turning curiosity into code, interfaces, products and experiences.",
-      role: "Frontend Engineer",
+      role: "Frontend Software Engineer",
     },
     actions: {
       primary: "View my work",
@@ -48,7 +48,7 @@ export const home = {
       "In addition, I have been working professionally as a <strong>Frontend Software Engineer</strong> since I was 18. (Literally. I signed the contract the exact day I turned 18.) Ever since then I have been enhancing my skills in prestigious companies, such as Agência Choveu (Marketing) and FTD Educação.",
     "milestones-empty-gallery": "More photos coming soon.",
     "engineer-intro":
-      "I have a lot of experience turning <span class=\"intro-highlight\">curiosity into code</span>. Today building for global clients as a Frontend Engineer. Here's my journey so far.",
+      "I have a lot of experience turning <span class=\"intro-highlight\">curiosity into code</span>. Today building for global clients as a Frontend Software Engineer. Here's my journey so far.",
     "person-intro":
       "I have a lot of interests <span class=\"highlight\">outside work</span>. Here are my choices for music, books, trips and a few hobbies I'm not very good at, and love anyway.",
     "milestones-hint": "Click a year to open its story",
