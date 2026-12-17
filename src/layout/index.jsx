@@ -1,4 +1,4 @@
-import { Route, Routes, BrowserRouter } from "react-router-dom";
+import { Route, Routes } from "react-router-dom";
 
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
@@ -7,7 +7,6 @@ import Email from "../components/Email";
 
 import Home from "../pages/Home";
 import Contact from "../pages/Contact";
-import CV from "../pages/CV";
 import { useConfig } from "../contexts/config";
 
 export default function AppLayout() {
@@ -15,20 +14,18 @@ export default function AppLayout() {
 
   return (
     <div className={`container-all ${theme}-theme`} id="smooth-wrapper">
-      <BrowserRouter>
-        <Navbar />
-        <SocialMedia />
-        <Email />
-        <div id="smooth-content">
-          <Routes>
-            <Route element={<Home />} path="/" />
-            <Route element={<Contact />} path="/contact" />
-            <Route element={<CV />} path="/resume" />
-          </Routes>
+      <Navbar />
+      <SocialMedia />
+      <Email />
+      <div id="smooth-content">
+        <Routes>
+          <Route element={<Home />} path="/" />
+          <Route element={<Home />} path="/projects/:projectId" />
+          <Route element={<Contact />} path="/contact" />
+        </Routes>
 
-          <Footer />
-        </div>
-      </BrowserRouter>
+        <Footer />
+      </div>
     </div>
   );
 }

@@ -36,7 +36,7 @@ export default function Modal() {
     dirRef.current = offset > 0 ? 1 : -1;
     const nextIndex =
       (activeIndex + offset + projects.length) % projects.length;
-    openProject(projects[nextIndex].id);
+    openProject(projects[nextIndex].id, { replace: true });
   }
 
   // Anima a entrada do conteúdo: um fade+subida com stagger na primeira

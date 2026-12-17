@@ -8,30 +8,21 @@ import Projects from "../../components/Projects";
 import { Fragment } from "react";
 
 import { useConfig } from "../../contexts/config";
-
-import { useState } from "react";
-import { projects } from "../../data/projects";
+import { useModal } from "../../contexts/modal";
 
 function App() {
   const { t } = useConfig();
-
-  const [modalIsOpen, setIsOpen] = useState(false);
-  const [selected, setSelected] = useState(projects[0]);
+  const { activeProjectId } = useModal();
 
   return (
     <Fragment>
-      <Modal
-        show={modalIsOpen}
-        setIsOpen={setIsOpen}
-        selected={selected}
-        setSelected={setSelected}
-      />
+      <Modal />
 
       <Hero />
       <About />
-      <Experiences setIsOpen={setIsOpen} setSelected={setSelected} />
+      <Experiences />
       <Expertise />
-      <Projects setIsOpen={setIsOpen} setSelected={setSelected} />
+      <Projects />
     </Fragment>
   );
 }

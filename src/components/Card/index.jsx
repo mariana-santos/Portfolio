@@ -1,21 +1,18 @@
 import "./style.css";
 import { BsStarFill } from "react-icons/bs";
+import { Link } from "react-router-dom";
 
 import { useConfig } from "../../contexts/config";
-import { useModal } from "../../contexts/modal";
 import { keys } from "../../locales/keys";
 import SkillIcon from "../Icon";
 
 const MAX_VISIBLE_SKILLS = 4;
 
 export default function Card({ project, comingSoon, hidden }) {
-  const { openProject } = useModal();
   const { t } = useConfig();
 
-  function handleClickCard() {
-    if (comingSoon || hidden) return;
-
-    openProject(project.id);
+  function handleClickCard(e) {
+    if (comingSoon || hidden) e.preventDefault();
   }
 
   const projectKeys = keys.project(project.id);
@@ -43,8 +40,11 @@ export default function Card({ project, comingSoon, hidden }) {
   const visibleSkills = project.skills.slice(0, MAX_VISIBLE_SKILLS);
   const hiddenSkillsCount = project.skills.length - visibleSkills.length;
 
+  const CardTag = comingSoon ? "article" : Link;
+
   return (
-    <article
+    <CardTag
+      to={comingSoon ? undefined : `/projects/${project.id}`}
       className={`card ${comingSoon ? "card--placeholder" : ""} ${
         hidden ? "card--hidden" : ""
       }`}
@@ -129,6 +129,6 @@ export default function Card({ project, comingSoon, hidden }) {
 
         <p className="card-sub">{subtitle}</p>
       </div>
-    </article>
+    </CardTag>
   );
 }

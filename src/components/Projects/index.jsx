@@ -7,7 +7,7 @@ import { useState } from "react";
 
 import { projects, comingSoonProjects } from "../../data/projects";
 
-export default function Projects({ setIsOpen, setSelected }) {
+export default function Projects() {
   const { t } = useConfig();
 
   const [filterSelected, setFilterSelected] = useState("all");
