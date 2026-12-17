@@ -51,11 +51,11 @@ export const home = {
         note: "// Eu tenho dois lados, escolha um",
       },
       engineer: {
-        title: "Trajetória profissional",
+        title: "O CNPJ",
         label: "O CNPJ",
       },
       person: {
-        title: "Fora do expediente",
+        title: "O CPF",
         label: "O CPF",
       },
     },
