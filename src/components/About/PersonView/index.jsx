@@ -38,7 +38,7 @@ import pilatesPhoto from "../../../assets/about/pilates.jpeg";
 
 const TOP_THREE_COVERS = [casuarinaCover, queenCover, abbaCover];
 const BOOK_COVERS = [bookNeverKnownMen, bookSolitude];
-const FAVOURITE_TRIP_PHOTOS = [santorini, viena, ilhabela, venice];
+const FAVOURITE_TRIP_PHOTOS = [santorini, venice, viena, ilhabela];
 const NEXT_TRIP_FLAGS = [flagBr, flagPe, flagNl];
 const OFFSCREEN_PHOTOS = [embroideringPhoto, paintingPhoto, bakingPhoto, bikePhoto, pilatesPhoto];
 const OFFSCREEN_AREAS = ["a", "b", "c", "d", "e"];
@@ -55,6 +55,8 @@ export default function PersonView() {
 
   return (
     <div className="about person-view">
+      <p className="person-intro">{t("home.about.person-intro")}</p>
+
       <div className="bento-grid">
 
         <div className="bento-card bento-music">
@@ -62,7 +64,6 @@ export default function PersonView() {
             <FiMusic />
             <span className="bento-card-title">{t("home.about.person.music.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.music.description")}</p>
           <p className="bento-card-text">{t("home.about.person.music.text")}</p>
 
           <div className="music-now-section">
@@ -108,7 +109,6 @@ export default function PersonView() {
             <IoLibraryOutline />
             <span className="bento-card-title">{t("home.about.person.reading.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.reading.description")}</p>
           <p className="bento-card-text">{t("home.about.person.reading.text")}</p>
 
           <div className="book-list">
@@ -141,11 +141,9 @@ export default function PersonView() {
             <PiAirplaneTilt />
             <span className="bento-card-title">{t("home.about.person.travel.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.travel.description")}</p>
           <p className="bento-card-text">{t("home.about.person.travel.text")}</p>
 
           <div className="bento-section">
-            <div className="bento-section-label">{t("home.about.person.travel.favourites-label")}</div>
             <div className="trip-grid">
               {favouriteTrips.map((trip, index) => (
                 <div
@@ -177,7 +175,6 @@ export default function PersonView() {
             <FaRegLightbulb />
             <span className="bento-card-title">{t("home.about.person.fun-fact.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.fun-fact.description")}</p>
 
           <p className="bento-card-text">{t("home.about.person.fun-fact.body")}</p>
 
@@ -198,7 +195,6 @@ export default function PersonView() {
             <FiActivity />
             <span className="bento-card-title">{t("home.about.person.off-screen.title")}</span>
           </div>
-          <p className="bento-card-description">{t("home.about.person.off-screen.description")}</p>
           <p className="bento-card-text">{t("home.about.person.off-screen.text")}</p>
 
           <div className="offscreen-grid">
@@ -206,8 +202,8 @@ export default function PersonView() {
               <figure className="offscreen-item" style={{ gridArea: OFFSCREEN_AREAS[index] }} key={item}>
                 <div className="offscreen-photo-wrap">
                   <img className="offscreen-photo" src={OFFSCREEN_PHOTOS[index]} alt={item} loading="lazy" />
+                  <figcaption className="offscreen-label">{item}</figcaption>
                 </div>
-                <figcaption className="offscreen-label">{item}</figcaption>
               </figure>
             ))}
           </div>

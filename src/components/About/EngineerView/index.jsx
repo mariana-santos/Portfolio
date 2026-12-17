@@ -142,6 +142,12 @@ export default function EngineerView() {
 
   return (
     <div className="about engineer-view">
+      <p className="ae-intro">{t("home.about.engineer-intro")}</p>
+
+      <p className="milestones-hint">
+        {t("home.about.milestones-hint")}
+        <span className="milestones-hint-arrow" aria-hidden="true">↓</span>
+      </p>
 
       <div className="ae">
         <ol className="ae-tl">
@@ -161,16 +167,7 @@ export default function EngineerView() {
               >
                 <span className="ae-y">{milestone.year}</span>
                 <span className="ae-tag">// {t(milestoneKeys.tag)}</span>
-                <span className="ae-t-row">
-                  <h3 className="ae-t">{t(milestoneKeys.title)}</h3>
-                  {!isActive && (
-                    <span className="ae-thumbs" aria-hidden="true">
-                      {milestone.images.slice(0, 3).map((image) => (
-                        <img key={image.id} className="ae-thumb" src={image.src} alt="" loading="lazy" />
-                      ))}
-                    </span>
-                  )}
-                </span>
+                <h3 className="ae-t">{t(milestoneKeys.title)}</h3>
                 {isActive && <p className="ae-d">{t(milestoneKeys.description)}</p>}
                 {isActive && renderGallery("inline")}
               </li>
