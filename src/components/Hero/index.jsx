@@ -12,7 +12,6 @@ import { SiTypescript, SiReact, SiNextdotjs, SiWebflow } from "react-icons/si";
 
 import { HashLink } from "react-router-hash-link";
 import { Link } from "react-router-dom";
-import { ScrollSmoother } from "gsap/ScrollSmoother";
 
 import { useConfig } from "../../contexts/config";
 import { scrollToHash } from "../../utils/scrollToHash";
@@ -106,20 +105,16 @@ export default function Hero() {
   }, []);
 
   useEffect(() => {
-    function getScrollY() {
-      return ScrollSmoother.get()?.scrollTop() ?? window.scrollY;
+    // The native position: ScrollSmoother's own value still lags when the
+    // scroll event fires.
+    function handleScroll() {
+      setHasScrolled(window.scrollY > SCROLL_HINT_THRESHOLD);
     }
 
-    let frameId;
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
-    function tick() {
-      setHasScrolled(getScrollY() > SCROLL_HINT_THRESHOLD);
-      frameId = requestAnimationFrame(tick);
-    }
-
-    frameId = requestAnimationFrame(tick);
-
-    return () => cancelAnimationFrame(frameId);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   function handleHeroMouseMove(e) {
