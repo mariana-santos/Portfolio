@@ -1,5 +1,6 @@
 export const contact = {
-  title: "Fale comigo!",
+  title: "Contato",
+  heading: "Vamos conversar",
   subtitle:
     "Se tiver alguma pergunta ou algo a me dizer, não hesite em falar comigo! Prometo responder assim que possível 💜",
   success: "Mensagem enviada com sucesso! Em breve te retorno 💜",

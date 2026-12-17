@@ -62,11 +62,16 @@ export default function Contact() {
         {loading && <Loader />}
 
         <form ref={form} onSubmit={sendEmail}>
-          <h1 className="gradient-text">{t("contact.title")}</h1>
-          <p>{t("contact.subtitle")}</p>
+          <div className="contact-heading">
+            <span className="contact-eyebrow">{`<${t("contact.title")}>`}</span>
+            <h1 className="contact-title">{t("contact.heading")}</h1>
+          </div>
+          <p className="contact-subtitle">{t("contact.subtitle")}</p>
 
           <label htmlFor="nome">
-            {t("contact.name-label")} <span className="required">*</span>
+            <span className="field-label">
+              {t("contact.name-label")} <span className="required">*</span>
+            </span>
             <input
               type="text"
               placeholder={t("contact.name-placeholder")}
@@ -78,7 +83,9 @@ export default function Contact() {
           </label>
 
           <label htmlFor="email">
-            {t("contact.email-label")} <span className="required">*</span>
+            <span className="field-label">
+              {t("contact.email-label")} <span className="required">*</span>
+            </span>
             <input
               type="email"
               placeholder={t("contact.email-placeholder")}
@@ -89,7 +96,9 @@ export default function Contact() {
           </label>
 
           <label htmlFor="mensagem">
-            {t("contact.message-label")} <span className="required">*</span>
+            <span className="field-label">
+              {t("contact.message-label")} <span className="required">*</span>
+            </span>
             <textarea
               placeholder={t("contact.message-placeholder")}
               rows={3}
@@ -99,7 +108,7 @@ export default function Contact() {
             />
           </label>
 
-          <button className="btn">
+          <button type="submit" className="contact-submit">
             {t("contact.send")}
             <IoSend />
           </button>
@@ -108,7 +117,6 @@ export default function Contact() {
 
       <div className="column wrapper-pic" data-aos="fade-left">
         <div className="pic">
-          <div className="line-element" />
           <img
             src={pic}
             alt={t("contact.image-alt")}
