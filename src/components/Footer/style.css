@@ -137,7 +137,10 @@
   border-bottom: 1px solid var(--border-color);
   mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
   cursor: default;
-  pointer-events: none;
+}
+
+.f-mq:hover .f-mq-tr {
+  animation-play-state: paused;
 }
 
 .f-mq-tr {
