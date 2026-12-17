@@ -25,9 +25,7 @@ import greece from "../../../assets/about/greece.jpeg";
 import colosseum from "../../../assets/about/colosseum.jpeg";
 import graduation from "../../../assets/about/graduation.jpeg";
 
-import { useEffect, useRef, useState } from "react";
-
-const HOVER_ACTIVATE_DELAY = 350;
+import { useState } from "react";
 
 const MILESTONES = [
   {
@@ -74,28 +72,15 @@ export default function EngineerView() {
 
   const [activeMilestone, setActiveMilestone] = useState(MILESTONES[0]);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
-  const hoverTimeoutRef = useRef(null);
-
-  useEffect(() => () => clearTimeout(hoverTimeoutRef.current), []);
 
   const activeMilestoneKeys = keys.milestone(activeMilestone.id);
   const images = activeMilestone.images;
   const activeImage = images[activeImageIndex] ?? images[0];
 
   function openMilestone(milestone) {
-    clearTimeout(hoverTimeoutRef.current);
     if (milestone.id === activeMilestone.id) return;
     setActiveMilestone(milestone);
     setActiveImageIndex(0);
-  }
-
-  function scheduleMilestone(milestone) {
-    clearTimeout(hoverTimeoutRef.current);
-    hoverTimeoutRef.current = setTimeout(() => openMilestone(milestone), HOVER_ACTIVATE_DELAY);
-  }
-
-  function cancelScheduledMilestone() {
-    clearTimeout(hoverTimeoutRef.current);
   }
 
   function goTo(offset) {
@@ -162,10 +147,15 @@ export default function EngineerView() {
                 tabIndex={0}
                 onClick={() => openMilestone(milestone)}
                 onFocus={() => openMilestone(milestone)}
-                onMouseEnter={() => scheduleMilestone(milestone)}
-                onMouseLeave={cancelScheduledMilestone}
               >
-                <span className="ae-y">{milestone.year}</span>
+                <span className="ae-y">
+                  {milestone.year.includes("-")
+                    ? (() => {
+                        const [from, to] = milestone.year.split("-");
+                        return <>{from}-<wbr />{to}</>;
+                      })()
+                    : milestone.year}
+                </span>
                 <span className="ae-tag">// {t(milestoneKeys.tag)}</span>
                 <h3 className="ae-t">{t(milestoneKeys.title)}</h3>
                 {isActive && <p className="ae-d">{t(milestoneKeys.description)}</p>}
