@@ -13,6 +13,7 @@ import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
 import Loader from "../../components/Loader";
+import Seo from "../../components/Seo";
 
 import { useState } from "react";
 
@@ -50,6 +51,12 @@ export default function Contact() {
 
   return (
     <section className="container" id="contact">
+      <Seo
+        title={t("contact.seo.title")}
+        description={t("contact.seo.description")}
+        path="/contact"
+      />
+
       <div className="column form">
         <ToastContainer
           position="bottom-left"

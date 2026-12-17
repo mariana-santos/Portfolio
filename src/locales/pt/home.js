@@ -1,4 +1,9 @@
 export const home = {
+  seo: {
+    title: "Mariana Santos — Engenheira de Software Frontend",
+    description:
+      "Portfólio de Mariana Santos, Engenheira de Software Frontend com mais de 5 anos de experiência em aplicações web e mobile responsivas e acessíveis.",
+  },
   name: "Mariana Santos",
   "role-title": "Desenvolvedora Frontend",
   subtitle:

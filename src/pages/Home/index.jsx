@@ -4,6 +4,7 @@ import Experiences from "../../components/Experiences";
 import Expertise from "../../components/Expertise";
 import Modal from "../../components/Modal";
 import Projects from "../../components/Projects";
+import Seo from "../../components/Seo";
 
 import { Fragment } from "react";
 
@@ -16,6 +17,10 @@ function App() {
 
   return (
     <Fragment>
+      {!activeProjectId && (
+        <Seo title={t("home.seo.title")} description={t("home.seo.description")} path="/" />
+      )}
+
       <Modal />
 
       <Hero />

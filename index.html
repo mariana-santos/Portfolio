@@ -1,16 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Mariana Santos: Desenvolvedora Frontend</title>
-    <meta name="description" content="Conheça o portfólio de Mariana Santos..." />
+    <!--
+      title is the only per-page tag kept static here: it's a singleton DOM
+      node that <Seo> safely overwrites on mount. Description, canonical,
+      hreflang, and OG/Twitter tags are NOT duplicated here — react-helmet-async
+      appends new nodes rather than replacing static ones, so keeping both
+      produces two conflicting <link rel="canonical"> tags. Those are fully
+      owned by the <Seo> component (src/components/Seo) per route instead.
+    -->
+    <title>Mariana Santos — Engenheira de Software Frontend</title>
 
     <link rel="apple-touch-icon" href="/logo163.png" />
     <link rel="manifest" href="/manifest.json" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mariana Santos",
+        "jobTitle": "Frontend Software Engineer",
+        "url": "https://marianasantos.tech/",
+        "image": "https://marianasantos.tech/og-image.png",
+        "sameAs": [
+          "https://github.com/mariana-santos",
+          "https://www.linkedin.com/in/mariana-santosf/",
+          "https://dev.to/marianasantos",
+          "https://www.instagram.com/maris.fs/"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

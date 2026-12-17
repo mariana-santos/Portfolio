@@ -1,4 +1,9 @@
 export const home = {
+  seo: {
+    title: "Mariana Santos — Frontend Software Engineer",
+    description:
+      "Portfolio of Mariana Santos, a Frontend Software Engineer with 5+ years of experience building accessible, responsive web and mobile applications.",
+  },
   name: "Mariana Santos",
   "role-title": "Frontend Developer",
   subtitle:

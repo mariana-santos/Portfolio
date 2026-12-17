@@ -7,6 +7,7 @@ import { keys } from "../../locales/keys";
 
 import { useEffect, useState } from "react";
 import SkillPills from "../SkillPills";
+import Seo, { SITE_URL } from "../Seo";
 
 function roleFor(project, t) {
   if (project.role === "frontend-design") return t("projects.role-frontend-design");
@@ -29,9 +30,18 @@ export default function ProjectDetails({ project, isOpen }) {
   const typeLabel = t(`projects.${project.category ?? "personal"}`);
   const outcome = t(projectKeys.story.outcome);
   const credits = t(projectKeys.story.credits);
+  const subtitle = t(projectKeys.subtitle);
 
   return (
     <div className="pd">
+      {isOpen && (
+        <Seo
+          title={`${project.title} — Mariana Santos`}
+          description={typeof subtitle === "string" ? subtitle : project.title}
+          path={`/projects/${project.id}`}
+          image={new URL(project.image, SITE_URL).href}
+        />
+      )}
       <div className="pd-media">
         {demoOpen && project.video_id ? (
           <iframe
