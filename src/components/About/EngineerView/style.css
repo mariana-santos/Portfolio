@@ -100,17 +100,41 @@
 }
 
 .ae-t {
-  margin: 4px 0 0;
+  width: fit-content;
+  max-width: 100%;
+  margin: 4px 0 0 -6px;
   font: 700 1.4rem/1.2 "Aleo", serif;
   letter-spacing: -.02em;
   color: var(--text-color);
   opacity: .7;
-  transition: opacity .25s;
+  transition: color .3s, opacity .3s;
 }
 
-.ae-it:hover .ae-t,
-.ae-it.on .ae-t {
+/* The marker sits on the span so that every line of a wrapped title gets it. */
+.ae-t span {
+  padding: 0 6px;
+  border-radius: 4px;
+  background: linear-gradient(rgba(150, 49, 244, .18), rgba(150, 49, 244, .18)) no-repeat 0 0 / 0% 100%;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-size .45s ease;
+}
+
+.ae-it:hover .ae-t {
+  color: var(--primary);
   opacity: 1;
+}
+
+.ae-it:focus-visible .ae-t,
+.ae-it.on .ae-t {
+  color: var(--primary-stronger);
+  opacity: 1;
+}
+
+.ae-it:hover .ae-t span,
+.ae-it:focus-visible .ae-t span,
+.ae-it.on .ae-t span {
+  background-size: 100% 100%;
 }
 
 .ae-it:focus-visible .ae-t {
@@ -119,10 +143,33 @@
   border-radius: 4px;
 }
 
-.ae-it:not(.on) .ae-t {
-  text-decoration: underline dotted;
-  text-decoration-color: var(--primary-transparency);
-  text-underline-offset: 4px;
+/* Story: grows from zero height, so opening and closing are both smooth. */
+.ae-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows .5s cubic-bezier(.4, 0, .2, 1), opacity .3s ease, visibility .5s;
+}
+
+.ae-body-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.ae-it.on .ae-body {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition: grid-template-rows .5s cubic-bezier(.4, 0, .2, 1), opacity .45s ease .15s, visibility .5s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ae-body,
+  .ae-it.on .ae-body,
+  .ae-t span {
+    transition: none;
+  }
 }
 
 .ae-d {
@@ -136,9 +183,8 @@
 .milestone-highlight {
   color: var(--primary-stronger);
   font-weight: 600;
-  background: rgba(150, 49, 244, .12);
-  padding: 1px 6px;
-  border-radius: 4px;
+  background: linear-gradient(rgba(150, 49, 244, .2), rgba(150, 49, 244, .2)) no-repeat 0 90% / 100% 40%;
+  padding: 0 4px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
@@ -279,16 +325,18 @@
 
 @media screen and (max-width: 768px) {
   .ae-tl::before {
-    left: 34px;
+    left: 26px;
   }
 
   .ae-it {
-    padding-left: 84px;
+    padding-left: 66px;
   }
 
   .ae-y {
-    left: 34px;
-    font-size: 1.3rem;
+    left: 26px;
+    /* min-content forces the break at the <wbr> in "2024-25" */
+    width: min-content;
+    font-size: 1.1rem;
     white-space: normal;
     text-align: center;
     line-height: 1.05;

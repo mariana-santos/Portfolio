@@ -25,7 +25,23 @@ import greece from "../../../assets/about/greece.jpeg";
 import colosseum from "../../../assets/about/colosseum.jpeg";
 import graduation from "../../../assets/about/graduation.jpeg";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { ScrollSmoother } from "gsap/ScrollSmoother";
+
+// Same breakpoint as the stacked timeline in style.css.
+const STACKED_LAYOUT = "(max-width: 1085px)";
+// Slightly longer than the .ae-body transition.
+const STORY_TRANSITION_MS = 520;
+const NAVBAR_CLEARANCE = 96;
+
+// The page is scrolled by GSAP ScrollSmoother, which native scrollIntoView
+// cannot move.
+function scrollToItem(item, smooth) {
+  const smoother = ScrollSmoother.get();
+
+  if (smoother) smoother.scrollTo(item, smooth, `top ${NAVBAR_CLEARANCE}px`);
+  else window.scrollBy({ top: item.getBoundingClientRect().top - NAVBAR_CLEARANCE, behavior: smooth ? "smooth" : "auto" });
+}
 
 const MILESTONES = [
   {
@@ -73,29 +89,47 @@ export default function EngineerView() {
   const [activeMilestone, setActiveMilestone] = useState(MILESTONES[0]);
   const [activeImageIndex, setActiveImageIndex] = useState(0);
 
-  const activeMilestoneKeys = keys.milestone(activeMilestone.id);
+  const scrollTimeoutRef = useRef(null);
   const images = activeMilestone.images;
-  const activeImage = images[activeImageIndex] ?? images[0];
 
-  function openMilestone(milestone) {
+  useEffect(() => () => clearTimeout(scrollTimeoutRef.current), []);
+
+  function openMilestone(milestone, item) {
     if (milestone.id === activeMilestone.id) return;
     setActiveMilestone(milestone);
     setActiveImageIndex(0);
+
+    if (!window.matchMedia(STACKED_LAYOUT).matches) return;
+
+    // Wait for the previous story to collapse, otherwise the item is still moving.
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    clearTimeout(scrollTimeoutRef.current);
+    scrollTimeoutRef.current = setTimeout(
+      () => scrollToItem(item, !reducedMotion),
+      reducedMotion ? 0 : STORY_TRANSITION_MS,
+    );
   }
 
   function goTo(offset) {
     setActiveImageIndex((index) => (index + offset + images.length) % images.length);
   }
 
-  const renderGallery = (variant) => (
-    <figure className={`ae-ph ae-ph-${variant}`} key={`${variant}-${activeMilestone.id}`}>
+  const renderGallery = (variant, milestone = activeMilestone) => {
+    const milestoneKeys = keys.milestone(milestone.id);
+    const { images } = milestone;
+    // A closing story keeps its photo while it collapses, starting from the first one.
+    const index = milestone.id === activeMilestone.id ? activeImageIndex : 0;
+    const image = images[index] ?? images[0];
+
+    return (
+    <figure className={`ae-ph ae-ph-${variant}`} key={`${variant}-${milestone.id}`}>
       <button type="button" className="ae-img" onClick={() => goTo(1)}>
         <img
-          key={activeImage.id}
-          src={activeImage.src}
-          alt={t(activeMilestoneKeys.image(activeImage.id))}
+          key={image.id}
+          src={image.src}
+          alt={t(milestoneKeys.image(image.id))}
           loading="lazy"
-          style={{ objectFit: activeImage.fit ?? "cover" }}
+          style={{ objectFit: image.fit ?? "cover" }}
         />
       </button>
 
@@ -109,7 +143,7 @@ export default function EngineerView() {
           <LuChevronLeft />
         </button>
         <span className="ae-cnt">
-          {String(activeImageIndex + 1).padStart(2, "0")} / {String(images.length).padStart(2, "0")}
+          {String(index + 1).padStart(2, "0")} / {String(images.length).padStart(2, "0")}
         </span>
         <button
           type="button"
@@ -121,9 +155,10 @@ export default function EngineerView() {
         </button>
       </div>
 
-      <figcaption>{t(activeMilestoneKeys.image(activeImage.id))}</figcaption>
+      <figcaption>{t(milestoneKeys.image(image.id))}</figcaption>
     </figure>
-  );
+    );
+  };
 
   return (
     <div className="about engineer-view">
@@ -145,8 +180,8 @@ export default function EngineerView() {
                 key={milestone.id}
                 className={`ae-it ${isActive ? "on" : ""}`.trim()}
                 tabIndex={0}
-                onClick={() => openMilestone(milestone)}
-                onFocus={() => openMilestone(milestone)}
+                onClick={(e) => openMilestone(milestone, e.currentTarget)}
+                onFocus={(e) => openMilestone(milestone, e.currentTarget)}
               >
                 <span className="ae-y">
                   {milestone.year.includes("-")
@@ -157,9 +192,15 @@ export default function EngineerView() {
                     : milestone.year}
                 </span>
                 <span className="ae-tag">// {t(milestoneKeys.tag)}</span>
-                <h3 className="ae-t">{t(milestoneKeys.title)}</h3>
-                {isActive && <p className="ae-d">{t(milestoneKeys.description)}</p>}
-                {isActive && renderGallery("inline")}
+                <h3 className="ae-t">
+                  <span>{t(milestoneKeys.title)}</span>
+                </h3>
+                <div className="ae-body">
+                  <div className="ae-body-inner">
+                    <p className="ae-d">{t(milestoneKeys.description)}</p>
+                    {renderGallery("inline", milestone)}
+                  </div>
+                </div>
               </li>
             );
           })}
