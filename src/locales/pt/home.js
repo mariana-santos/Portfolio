@@ -38,7 +38,7 @@ export const home = {
   },
 
   about: {
-    title: "Sobre mim",
+    title: "Sobre",
     heading: "Prazer em te conhecer",
     "image-alt": "Foto de Mariana Santos",
     body:
@@ -48,7 +48,7 @@ export const home = {
       "Em paralelo, já trabalho profissionalmente como <strong>Desenvolvedora Frontend</strong> desde os meus 18 anos. (Literalmente. Minha carteira de trabalho foi assinada no exato dia em que completei 18 anos.) Desenvolvo minhas habilidades em empresas de muito prestígio, como a Agência Choveu (marketing) e a FTD educação.",
     switch: {
       intro: {
-        note: "// Eu tenho dois lados, escolha um",
+        note: "Eu tenho dois lados. Escolha um.",
       },
       engineer: {
         title: "O CNPJ",
@@ -62,12 +62,13 @@ export const home = {
     "milestones-empty-gallery": "Mais fotos em breve.",
     "engineer-intro":
       "Tenho bastante experiência transformando <span class=\"intro-highlight\">curiosidade em código</span>. Hoje construo soluções para clientes globais como Engenheira de Software Frontend. Aqui está a minha jornada.",
-    "milestones-hint": "passe o mouse em um ano para abrir as fotos",
+    "person-intro":
+      "Tenho muitos interesses <span class=\"highlight\">fora do trabalho</span>. Aqui estão minhas escolhas de música, livros, viagens e alguns hobbies que não levo muito jeito, mas amo mesmo assim.",
+    "milestones-hint": "Clique em um ano para abrir sua história",
     person: {
       music: {
         title: "Música",
-        description: "O que tem na minha playlist?",
-        text: "Sempre tenho algo tocando no fone. Meus gêneros favorito são <span class=\"highlight\">rock, samba e MPB</span>. Aqui estão minhas três músicas favoritas, e o que eu estou ouvindo agora.",
+        text: "Dizer que amo música é bem clichê, mas aqui estamos. <span class=\"highlight\">Rock, samba e MPB</span> me animam. Minhas três favoritas:",
         "now-playing-label": "Ouvindo agora",
         "now-playing": {
           title: "Careless Whisper",
@@ -83,8 +84,7 @@ export const home = {
       },
       reading: {
         title: "Leitura",
-        description: "Sempre tenho um livro na mão.",
-        text: "<span class=\"highlight\">Ler</span> sempre foi uma paixão minha. Seja um clássico ou um romance contemporâneo, quase sempre estou <span class=\"highlight\">presa entre páginas</span>. Aqui estão alguns dos livros que eu amo.",
+        text: "Ler sempre foi uma <span class=\"highlight\">paixão</span> minha. Alguns dos livros que eu amo:",
         books: [
           { title: "Eu Que Nunca Conheci os Homens", author: "Jacqueline Harpman" },
           { title: "Cem Anos de Solidão", author: "Gabriel García Márquez" },
@@ -96,34 +96,30 @@ export const home = {
       },
       travel: {
         title: "Viagens",
-        description: "Por onde já passei e para onde quero ir.",
-        text: "Viajar é o momento em que me reconecto comigo mesma e expando meus horizontes. Meu destino ideal tem <span class=\"highlight\">história</span> para conhecer e <span class=\"highlight\">natureza</span> por perto — de preferência uma praia. Aqui estão alguns destaques.",
-        "favourites-label": "Viagens favoritas até agora",
+        text: "Viajar é como me reconecto comigo mesma. Meu destino ideal tem <span class=\"highlight\">história</span> para conhecer e <span class=\"highlight\">natureza</span> por perto — de preferência uma praia.",
         favourites: [
           { place: "Santorini, GR" },
+          { place: "Veneza, IT" },
           { place: "Viena, AT" },
           { place: "Ilhabela, BR" },
-          { place: "Veneza, IT" },
         ],
-        "next-label": "Para onde ainda quero ir",
+        "next-label": "Próximas",
         next: [
-          { place: "Minas Gerais" },
-          { place: "Cusco" },
-          { place: "Amsterdã" },
+          { place: "Minas Gerais, BR" },
+          { place: "Cusco, PE" },
+          { place: "Amsterdã, NL" },
         ],
       },
       "fun-fact": {
         title: "Fun Fact",
-        description: "O que todo mundo descobre, mais cedo ou mais tarde.",
         body:
-          "Sou um pouco obcecada por <span class=\"highlight\">The Office</span>. Já assisti um bilhão de vezes e minha primeira <span class=\"highlight\">tatuagem</span> tá aí para provar. Amo sitcoms em geral, mas The Office sempre vai ter um espaço enorme no meu coração.",
+          "Já assisti <span class=\"highlight\">The Office</span> mais vezes do que consigo contar — e minha primeira tatuagem tá aí para provar.",
         "tattoo-caption": "A tatuagem em questão.",
         "funko-caption": "Dwight, cuidando dos meus livros.",
       },
       "off-screen": {
         title: "Fora das telas",
-        description: "Hobbies e formas de me movimentar mais.",
-        text: "Trabalhar remoto é ótimo, mas garantir <span class=\"highlight\">tempo de qualidade fora das telas</span> e <span class=\"highlight\">atividade física</span> é essencial. Tenho tentado fazer isso de várias maneiras, e aqui estão algumas das minhas favoritas.",
+        text: "Hobbies e formas de <span class=\"highlight\">me movimentar mais</span> — não preciso ser boa em algo para gostar.",
         list: [
           "Bordado",
           "Pintura",
