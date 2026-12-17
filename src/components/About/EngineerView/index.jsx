@@ -5,7 +5,7 @@ import { keys } from "../../../locales/keys";
 import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
 
 // Childhood images
-import childhood1 from "../../../assets/about/soletrados.jpg";
+import childhood1 from "../../../assets/about/soletrados.webp";
 import childhood2 from "../../../assets/about/graduating.jpg";
 import childhood3 from "../../../assets/about/kid-me.webp";
 
@@ -18,7 +18,7 @@ import etec3 from "../../../assets/about/etec-team.webp";
 import fiapAward from "../../../assets/about/award.webp";
 import fiapGraduation from "../../../assets/about/fiap-graduation.webp";
 import fiapB3Presentation from "../../../assets/about/b3-presentation.webp";
-import coding from "../../../assets/main-picture.jpg";
+import coding from "../../../assets/main-picture.webp";
 
 // Global experience images
 import greece from "../../../assets/about/greece.webp";

@@ -7,6 +7,9 @@ import { keys } from "../../locales/keys";
 import SkillIcon from "../Icon";
 
 const MAX_VISIBLE_SKILLS = 4;
+// Rendered widths, so the browser picks the smallest file that stays sharp.
+const SCREENSHOT_SIZES = "(max-width: 768px) 90vw, 430px";
+const PHONE_SIZES = "(max-width: 768px) 28vw, 125px";
 
 export default function Card({ project, comingSoon, hidden }) {
   const { t } = useConfig();
@@ -61,15 +64,18 @@ export default function Card({ project, comingSoon, hidden }) {
         ) : phoneScreens ? (
           <div className="card-phones">
             <div className={`card-phone card-phone--l ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
-              <img className="card-phone-screen" src={phoneScreens[0]} alt="" />
+              <img className="card-phone-screen" src={phoneScreens[0]} srcSet={project.phoneSrcSets[0]} sizes={PHONE_SIZES} loading="lazy" alt="" />
             </div>
             <div className={`card-phone card-phone--r ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
-              <img className="card-phone-screen" src={phoneScreens[2]} alt="" />
+              <img className="card-phone-screen" src={phoneScreens[2]} srcSet={project.phoneSrcSets[2]} sizes={PHONE_SIZES} loading="lazy" alt="" />
             </div>
             <div className={`card-phone card-phone--front ${project.phoneBezel ? "card-phone--bezel" : ""}`.trim()}>
               <img
                 className="card-phone-screen"
                 src={phoneScreens[1]}
+                srcSet={project.phoneSrcSets[1]}
+                sizes={PHONE_SIZES}
+                loading="lazy"
                 alt={`${t("projects.video-thumbnail-alt")} ${title}`}
               />
             </div>
@@ -84,6 +90,9 @@ export default function Card({ project, comingSoon, hidden }) {
             <div className="card-window-view">
               <img
                 src={project.image}
+                srcSet={project.imageSrcSet}
+                sizes={SCREENSHOT_SIZES}
+                loading="lazy"
                 alt={`${t("projects.video-thumbnail-alt")} ${title}`}
               />
             </div>

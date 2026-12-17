@@ -20,9 +20,9 @@ import bookSolitude from "../../../assets/about/CEM_ANOS_DE_SOLIDAO.webp";
 import santorini from "../../../assets/about/santorini.webp";
 import viena from "../../../assets/about/viena.webp";
 import ilhabela from "../../../assets/about/ilhabela.webp";
-import flagBr from "../../../assets/about/br.png";
-import flagPe from "../../../assets/about/peru.png";
-import flagNl from "../../../assets/about/nl.png";
+import flagBr from "../../../assets/about/br.webp";
+import flagPe from "../../../assets/about/peru.webp";
+import flagNl from "../../../assets/about/nl.webp";
 import venice from "../../../assets/about/venice.webp";
 
 // Fun fact photos

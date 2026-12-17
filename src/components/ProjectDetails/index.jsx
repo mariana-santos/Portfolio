@@ -55,6 +55,8 @@ export default function ProjectDetails({ project, isOpen }) {
         ) : (
           <img
             src={project.image}
+            srcSet={project.imageSrcSet}
+            sizes="(max-width: 768px) 100vw, 600px"
             alt={`${t("projects.image-alt")} ${project.title}`}
           />
         )}
