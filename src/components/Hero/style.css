@@ -582,12 +582,9 @@
 .hero-role {
     display: flex;
     align-items: center;
-    gap: 10px;
-    font-family: 'Manrope', sans-serif;
-    font-size: .78rem;
-    font-weight: 600;
-    letter-spacing: .08em;
-    text-transform: uppercase;
+    font-family: 'Source Code Pro', monospace;
+    font-size: .85rem;
+    font-weight: 400;
     color: var(--text-secondary);
     animation: heroFadeInLeft .6s ease 1.3s backwards;
 }
@@ -597,12 +594,6 @@
     .hero-role {
         animation: none;
     }
-}
-
-.hero-role-divider {
-    width: 2px;
-    height: 14px;
-    background: var(--secondary);
 }
 
 @keyframes heroFadeInUp {

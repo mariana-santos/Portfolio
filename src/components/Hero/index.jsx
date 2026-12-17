@@ -171,8 +171,7 @@ export default function Hero() {
         <div className="hero-signature-wrap" data-aos="fade-up">
           <Signature className="hero-signature" />
           <span className="hero-role">
-            <span className="hero-role-divider" aria-hidden="true" />
-            {t("home.hero.heading.role")}
+            // {t("home.hero.heading.role")}
           </span>
         </div>
 
