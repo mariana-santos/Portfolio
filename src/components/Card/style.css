@@ -31,6 +31,7 @@
 
 .card-media{
     position: relative;
+    box-sizing: border-box;
     aspect-ratio: 16 / 10;
     border-radius: 22px 22px 22px 0;
     overflow: hidden;
@@ -396,6 +397,7 @@
     margin: 0;
     font-size: .92rem;
     line-height: 1.5;
+    min-height: 3em; /* always reserve two lines so cards match in height */
     color: var(--text-secondary);
     display: -webkit-box;
     -webkit-line-clamp: 2;
