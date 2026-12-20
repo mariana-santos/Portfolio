@@ -192,7 +192,7 @@ export const skills = [
   {
     id: "automated-tests",
     type: "other",
-    icon: null,
+    icon: { lib: "lu", name: "LuFlaskConical" },
     hide: true,
   },
   {

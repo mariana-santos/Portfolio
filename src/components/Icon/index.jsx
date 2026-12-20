@@ -30,6 +30,7 @@ import {
   LuPenTool,
   LuNetwork,
   LuTerminalSquare,
+  LuFlaskConical,
 } from "react-icons/lu";
 
 import './style.css'
@@ -79,6 +80,7 @@ const iconLibraries = {
     LuPenTool,
     LuNetwork,
     LuTerminalSquare,
+    LuFlaskConical,
   },
 };
 
