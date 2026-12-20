@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@emailjs/browser": "^3.11.0",
     "gsap": "^3.14.2",
     "html-react-parser": "^6.0.1",
     "react": "^18.2.0",

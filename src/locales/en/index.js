@@ -1,5 +1,4 @@
 import { common } from "./common";
-import { contact } from "./contact";
 import { cv } from "./cv";
 import { experiences } from "./experiences";
 import { expertise } from "./expertise";
@@ -10,7 +9,6 @@ import { skills } from "./skills";
 
 export const en = {
   common,
-  contact,
   cv,
   experiences,
   expertise,

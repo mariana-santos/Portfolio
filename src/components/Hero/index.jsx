@@ -11,7 +11,7 @@ import { IoAccessibility } from "react-icons/io5";
 import { SiTypescript, SiReact, SiNextdotjs, SiWebflow } from "react-icons/si";
 
 import { HashLink } from "react-router-hash-link";
-import { Link } from "react-router-dom";
+import { MAILTO } from "../../data/contact";
 
 import { useConfig } from "../../contexts/config";
 import { scrollToHash } from "../../utils/scrollToHash";
@@ -175,10 +175,10 @@ export default function Hero() {
           <HashLink to="/#projects" className="hero-cta" scroll={scrollToHash}>
             {t("home.hero.actions.primary")}
           </HashLink>
-          <Link to="/contact" className="hero-text-link">
+          <a href={MAILTO} className="hero-text-link">
             {t("home.hero.actions.secondary")}
             <FiArrowUpRight className="hero-text-link-icon" />
-          </Link>
+          </a>
         </div>
       </div>
 

@@ -8,8 +8,8 @@ import { FaDev } from "react-icons/fa";
 import Signature from "../Hero/Signature";
 import { useConfig } from "../../contexts/config";
 import { useState } from 'react';
+import { EMAIL, MAILTO } from "../../data/contact";
 
-const EMAIL = "marianasfernandessousa@gmail.com";
 
 const SOCIALS = [
     { href: "https://www.linkedin.com/in/mariana-santosf/", label: "LinkedIn", Icon: AiFillLinkedin },
@@ -45,7 +45,7 @@ export default function Footer() {
                         <h2 className="f-h">{t("common.footer-heading")}</h2>
                         <p className="f-sub">{t("common.footer-sub")}</p>
                         <div className="f-act">
-                            <a className="f-btn" href={`mailto:${EMAIL}`}>
+                            <a className="f-btn" href={MAILTO}>
                                 {EMAIL}
                                 <MdArrowOutward />
                             </a>
@@ -61,7 +61,7 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <a className="f-mq" href={`mailto:${EMAIL}`} aria-hidden="true" tabIndex={-1}>
+                <a className="f-mq" href={MAILTO} aria-hidden="true" tabIndex={-1}>
                     <span className="f-mq-tr">{marqueeItems}</span>
                 </a>
 
