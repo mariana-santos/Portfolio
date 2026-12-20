@@ -8,7 +8,7 @@ import { FaDev } from "react-icons/fa";
 import Signature from "../Hero/Signature";
 import { useConfig } from "../../contexts/config";
 import { useState } from 'react';
-import { EMAIL, MAILTO } from "../../data/contact";
+import { EMAIL, COMPOSE_URL } from "../../data/contact";
 
 
 const SOCIALS = [
@@ -45,7 +45,7 @@ export default function Footer() {
                         <h2 className="f-h">{t("common.footer-heading")}</h2>
                         <p className="f-sub">{t("common.footer-sub")}</p>
                         <div className="f-act">
-                            <a className="f-btn" href={MAILTO}>
+                            <a className="f-btn" href={COMPOSE_URL} target="_blank" rel="noopener noreferrer">
                                 {EMAIL}
                                 <MdArrowOutward />
                             </a>
@@ -61,7 +61,7 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <a className="f-mq" href={MAILTO} aria-hidden="true" tabIndex={-1}>
+                <a className="f-mq" href={COMPOSE_URL} target="_blank" rel="noopener noreferrer" aria-hidden="true" tabIndex={-1}>
                     <span className="f-mq-tr">{marqueeItems}</span>
                 </a>
 
