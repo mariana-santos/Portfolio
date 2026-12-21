@@ -16,7 +16,7 @@
 .about-intro-note {
   flex: 1 1 100%;
   margin: 0;
-  font-size: .95rem;
+  font: 400 .82rem "Source Code Pro", monospace;
   color: var(--text-secondary);
 }
 

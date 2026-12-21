@@ -50,11 +50,11 @@ export const home = {
     "engineer-intro":
       "I have a lot of experience turning <span class=\"intro-highlight\">curiosity into code</span>. Today building for global clients as a Frontend Software Engineer. Here's my journey so far.",
     "person-intro":
-      "I have a lot of interests <span class=\"highlight\">outside work</span>. Here are my choices for music, books, trips and a few hobbies I'm not very good at, and love anyway.",
+      "I have a lot of interests <span class=\"intro-highlight\">outside work</span>. Here are my choices for music, books, trips and a few hobbies I'm not very good at, and love anyway.",
     "milestones-hint": "Click a year to open its story",
     switch: {
       intro: {
-        note: "I have two sides. Pick one.",
+        note: "// two tabs: the one on my résumé, and the one that isn't",
       },
       engineer: {
         title: "The engineer",

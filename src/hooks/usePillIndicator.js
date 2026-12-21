@@ -22,6 +22,18 @@ export function usePillIndicator(activeKey, deps = []) {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   useLayoutEffect(moveIndicator, [activeKey, ...deps]);
 
+  // A translated label (or a late-loading font) that changes a pill's width
+  // moves the indicator too.
+  useEffect(() => {
+    if (typeof ResizeObserver === "undefined") return;
+
+    // Every pill: a sibling before the active one changing width moves it too.
+    const observer = new ResizeObserver(moveIndicator);
+    Object.values(itemRefs.current).forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeKey, ...deps]);
+
   useEffect(() => {
     window.addEventListener("resize", moveIndicator);
     return () => window.removeEventListener("resize", moveIndicator);

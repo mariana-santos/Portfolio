@@ -1,6 +1,5 @@
 .person-view {
   width: 100%;
-  margin-top: 2rem;
   animation: person-view-in .4s ease;
   max-width: 1200px;
 }
