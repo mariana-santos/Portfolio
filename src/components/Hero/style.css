@@ -786,6 +786,8 @@
 
     .hero-signature-wrap {
         margin-top: 1.5rem;
+        justify-content: center;
+        align-items: center;
     }
 
     #hero h1{

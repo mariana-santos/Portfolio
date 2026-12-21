@@ -31,10 +31,10 @@ export default function Contact() {
 
     emailjs
       .sendForm(
-        process.env.REACT_APP_EMAILJS_SERVICE,
-        process.env.REACT_APP_EMAILJS_TEMPLATE,
+        import.meta.env.VITE_EMAILJS_SERVICE,
+        import.meta.env.VITE_EMAILJS_TEMPLATE,
         form.current,
-        process.env.REACT_APP_EMAILJS_PUBLICKEY
+        import.meta.env.VITE_EMAILJS_PUBLICKEY
       )
       .then(
         (result) => {

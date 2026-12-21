@@ -42,7 +42,12 @@
   font-size: 1.85rem;
 }
 
-.expertise-card.highlighted .impact-badges span {
+.impact-badges span {
+  transition: color 0.3s;
+}
+
+.expertise-card.highlighted .impact-badges span,
+.expertise-card:hover .impact-badges span {
   color: var(--primary-stronger);
 }
 

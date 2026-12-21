@@ -1,4 +1,5 @@
 import { useConfig } from "../../contexts/config";
+import { EMAIL, COMPOSE_URL } from "../../data/contact";
 import "./style.css";
 
 import { AiOutlineGithub, AiFillLinkedin } from "react-icons/ai";
@@ -60,7 +61,7 @@ export default function CV() {
             <h3>
               <a
                 className="btn-secondary btn-line"
-                href="https://marianasantos.tech/contact"
+                href={COMPOSE_URL}
                 target="_blank"
               >
                 {t("cv.contact-title")}
@@ -76,13 +77,11 @@ export default function CV() {
             <p>
               <a
                 className="with-icon"
-                href="mailto:marianasfernandessousa@gmail.com"
+                href={COMPOSE_URL}
                 target="_blank"
               >
                 <IoMdMail />
-                marianasfernandessousa@
-                <br />
-                gmail.com
+                {EMAIL}
               </a>
             </p>
 

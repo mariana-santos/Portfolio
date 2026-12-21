@@ -10,6 +10,6 @@ export const common = {
   "footer-copy": "Copiar e-mail",
   "footer-copied": "Copiado!",
   "footer-marquee": "Vamos trabalhar juntos",
-  "footer-copyright": "© 2026 Mariana Santos · Desenvolvido por mim",
+  "footer-copyright": "© 2026 · Desenvolvido por mim",
   "footer-back-to-top": "Voltar ao topo",
 };

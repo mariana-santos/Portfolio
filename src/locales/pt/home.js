@@ -48,7 +48,7 @@ export const home = {
       "Em paralelo, já trabalho profissionalmente como <strong>Engenheira de Software Frontend</strong> desde os meus 18 anos. (Literalmente. Minha carteira de trabalho foi assinada no exato dia em que completei 18 anos.) Desenvolvo minhas habilidades em empresas de muito prestígio, como a Agência Choveu (marketing) e a FTD educação.",
     switch: {
       intro: {
-        note: "Eu tenho dois lados. Escolha um.",
+        note: "// duas abas: a do meu currículo e a que não cabe nele",
       },
       engineer: {
         title: "O CNPJ",
@@ -63,8 +63,8 @@ export const home = {
     "engineer-intro":
       "Tenho bastante experiência transformando <span class=\"intro-highlight\">curiosidade em código</span>. Hoje construo soluções para clientes globais como Engenheira de Software Frontend. Aqui está a minha jornada.",
     "person-intro":
-      "Tenho muitos interesses <span class=\"highlight\">fora do trabalho</span>. Aqui estão minhas escolhas de música, livros, viagens e alguns hobbies que não levo muito jeito, mas amo mesmo assim.",
-    "milestones-hint": "Clique em um ano para abrir sua história",
+      "Tenho muitos interesses <span class=\"intro-highlight\">fora do trabalho</span>. Aqui estão minhas escolhas de música, livros, viagens e alguns hobbies que não levo muito jeito, mas amo mesmo assim.",
+    "milestones-hint": "Clique em um ano para saber mais",
     person: {
       music: {
         title: "Música",

@@ -8,7 +8,6 @@ import { usePillIndicator } from "../../hooks/usePillIndicator";
 
 import { HashLink } from "react-router-hash-link";
 import { useLocation } from "react-router-dom";
-import { ScrollSmoother } from "gsap/ScrollSmoother";
 
 import resumePt from "../../assets/curriculo-mariana-2026.pdf";
 import resumeEn from "../../assets/resume-mariana-2026.pdf";
@@ -44,30 +43,28 @@ export default function Navbar() {
   }, [language]);
 
   useEffect(() => {
-    function getScrollY() {
-      return ScrollSmoother.get()?.scrollTop() ?? window.scrollY;
-    }
+    // The native position: ScrollSmoother's own value still lags when the
+    // scroll event fires.
+    let lastY = window.scrollY;
 
-    let lastY = getScrollY();
-    let frameId;
-
-    function tick() {
-      const y = getScrollY();
+    function handleScroll() {
+      const y = window.scrollY;
+      // Read now: the state updater below may run after lastY has moved on.
+      const delta = y - lastY;
+      lastY = y;
 
       setScrolled(y > 80);
       setHidden((prev) => {
-        if (y > lastY + 6 && y > 320) return true;
-        if (y < lastY - 6 || y <= 320) return false;
+        if (delta > 6 && y > 320) return true;
+        if (delta < -6 || y <= 320) return false;
         return prev;
       });
-
-      lastY = y;
-      frameId = requestAnimationFrame(tick);
     }
 
-    frameId = requestAnimationFrame(tick);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
-    return () => cancelAnimationFrame(frameId);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   useEffect(() => {

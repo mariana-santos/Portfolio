@@ -6,37 +6,37 @@ import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
 
 // Childhood images
 import childhood1 from "../../../assets/about/soletrados.webp";
-import childhood1Set from "../../../assets/about/soletrados.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import childhood1Set from "../../../assets/about/soletrados.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 import childhood2 from "../../../assets/about/graduating.jpg";
-import childhood2Set from "../../../assets/about/graduating.jpg?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import childhood2Set from "../../../assets/about/graduating.jpg?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 import childhood3 from "../../../assets/about/kid-me.webp";
-import childhood3Set from "../../../assets/about/kid-me.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import childhood3Set from "../../../assets/about/kid-me.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 
 // ETEC images
 import etec1 from "../../../assets/about/selfie-etec.webp";
-import etec1Set from "../../../assets/about/selfie-etec.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import etec1Set from "../../../assets/about/selfie-etec.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 import etec4 from "../../../assets/about/tcc-etec.webp";
-import etec4Set from "../../../assets/about/tcc-etec.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import etec4Set from "../../../assets/about/tcc-etec.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 import etec3 from "../../../assets/about/etec-team.webp";
-import etec3Set from "../../../assets/about/etec-team.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import etec3Set from "../../../assets/about/etec-team.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 
 // FIAP images
 import fiapAward from "../../../assets/about/award.webp";
-import fiapAwardSet from "../../../assets/about/award.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import fiapAwardSet from "../../../assets/about/award.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 import fiapGraduation from "../../../assets/about/fiap-graduation.webp";
-import fiapGraduationSet from "../../../assets/about/fiap-graduation.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import fiapGraduationSet from "../../../assets/about/fiap-graduation.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 import fiapB3Presentation from "../../../assets/about/b3-presentation.webp";
-import fiapB3PresentationSet from "../../../assets/about/b3-presentation.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
-import coding from "../../../assets/main-picture.webp";
-import codingSet from "../../../assets/main-picture.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import fiapB3PresentationSet from "../../../assets/about/b3-presentation.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
+import coding from "../../../assets/main-picture-hd.webp";
+import codingSet from "../../../assets/main-picture-hd.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 
 // Global experience images
 import greece from "../../../assets/about/greece.webp";
-import greeceSet from "../../../assets/about/greece.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import greeceSet from "../../../assets/about/greece.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 import colosseum from "../../../assets/about/colosseum.webp";
-import colosseumSet from "../../../assets/about/colosseum.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import colosseumSet from "../../../assets/about/colosseum.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 import graduation from "../../../assets/about/graduation.webp";
-import graduationSet from "../../../assets/about/graduation.webp?w=320;480;720&format=webp&quality=78&withoutEnlargement&as=srcset";
+import graduationSet from "../../../assets/about/graduation.webp?w=480;720;960;1280&format=webp&quality=88&withoutEnlargement&as=srcset";
 
 import { useEffect, useRef, useState } from "react";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
@@ -72,7 +72,7 @@ const MILESTONES = [
     images: [
       { id: "badge", src: etec1, srcSet: etec1Set },
       { id: "final-project", src: etec4, srcSet: etec4Set, fit: "contain" },
-      { id: "classmates", src: etec3, srcSet: etec3Set },
+      { id: "classmates", src: etec3, srcSet: etec3Set, fit: "contain" },
     ],
   },
   {
@@ -141,7 +141,7 @@ export default function EngineerView() {
           key={image.id}
           src={image.src}
           srcSet={image.srcSet}
-          sizes={variant === "side" ? "320px" : "(max-width: 480px) 65vw, 320px"}
+          sizes={variant === "side" ? "640px" : "(max-width: 480px) 130vw, 640px"}
           alt={t(milestoneKeys.image(image.id))}
           loading="lazy"
           style={{ objectFit: image.fit ?? "cover" }}

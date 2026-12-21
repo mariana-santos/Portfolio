@@ -1,7 +1,7 @@
 import "./style.css";
 
-import pic from "../../assets/main-picture.webp";
-import picSrcSet from "../../assets/main-picture.webp?w=480;720;1000&format=webp&quality=80&as=srcset";
+import pic from "../../assets/main-picture-hd.webp";
+import picSrcSet from "../../assets/main-picture-hd.webp?w=260;360;480;720;1000;1400&format=webp&quality=88&as=srcset";
 
 import { React, useEffect, useLayoutEffect, useRef, useState } from "react";
 
@@ -11,8 +11,7 @@ import { IoAccessibility } from "react-icons/io5";
 import { SiTypescript, SiReact, SiNextdotjs, SiWebflow } from "react-icons/si";
 
 import { HashLink } from "react-router-hash-link";
-import { Link } from "react-router-dom";
-import { ScrollSmoother } from "gsap/ScrollSmoother";
+import { COMPOSE_URL } from "../../data/contact";
 
 import { useConfig } from "../../contexts/config";
 import { scrollToHash } from "../../utils/scrollToHash";
@@ -106,20 +105,16 @@ export default function Hero() {
   }, []);
 
   useEffect(() => {
-    function getScrollY() {
-      return ScrollSmoother.get()?.scrollTop() ?? window.scrollY;
+    // The native position: ScrollSmoother's own value still lags when the
+    // scroll event fires.
+    function handleScroll() {
+      setHasScrolled(window.scrollY > SCROLL_HINT_THRESHOLD);
     }
 
-    let frameId;
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
-    function tick() {
-      setHasScrolled(getScrollY() > SCROLL_HINT_THRESHOLD);
-      frameId = requestAnimationFrame(tick);
-    }
-
-    frameId = requestAnimationFrame(tick);
-
-    return () => cancelAnimationFrame(frameId);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   function handleHeroMouseMove(e) {
@@ -180,10 +175,10 @@ export default function Hero() {
           <HashLink to="/#projects" className="hero-cta" scroll={scrollToHash}>
             {t("home.hero.actions.primary")}
           </HashLink>
-          <Link to="/contact" className="hero-text-link">
+          <a href={COMPOSE_URL} target="_blank" rel="noopener noreferrer" className="hero-text-link">
             {t("home.hero.actions.secondary")}
             <FiArrowUpRight className="hero-text-link-icon" />
-          </Link>
+          </a>
         </div>
       </div>
 
@@ -194,7 +189,7 @@ export default function Hero() {
               className="hero-photo"
               src={pic}
               srcSet={picSrcSet}
-              sizes="(max-width: 768px) 60vw, 430px"
+              sizes="(max-width: 768px) min(60vw, 420px), min(calc(40vw - 96px), 420px)"
               alt={t("home.hero.image-alt")}
               fetchpriority="high"
             />

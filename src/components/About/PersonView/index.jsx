@@ -127,10 +127,10 @@ export default function PersonView() {
 
           <div className="external-links">
             <span className="external-links-label">{t("home.about.person.reading.social-label")}</span>
-            <a className="external-link" href="https://www.skoob.com.br/" target="_blank" rel="noreferrer">
+            <a className="external-link" href="https://www.skoob.com.br/pt/user/67bd1fc670c4abc337ff33d7/bookshelf" target="_blank" rel="noreferrer">
               {t("home.about.person.reading.skoob-link")}
             </a>
-            <a className="external-link" href="https://www.goodreads.com/" target="_blank" rel="noreferrer">
+            <a className="external-link" href="https://www.goodreads.com/user/show/184623441-mariana-santos" target="_blank" rel="noreferrer">
               {t("home.about.person.reading.goodreads-link")}
             </a>
           </div>
