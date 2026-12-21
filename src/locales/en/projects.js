@@ -41,7 +41,7 @@ export const projects = {
         build:
           "A React Native app backed by a Java/Spring API that automates quotes between companies and suppliers, centralizes communication and uses AI to suggest prices, deadlines and suppliers.",
         outcome:
-          "2nd place in FIAP's annual competition among all the challenges built from the same brief.",
+          "1st place in FIAP's annual competition among all the challenges built from the same brief.",
         credits: "Gustavo Sanches, Kaue Caponero, Natan Cruz, Vitor Rubim",
       },
     },

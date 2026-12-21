@@ -10,7 +10,7 @@ export const projects = {
   all: "Todos",
   "more-info": "Mais informações",
   test: "Testar",
-  "watch-demo": "Assistir à demonstração",
+  "watch-demo": "Ver demonstração",
   "video-thumbnail-alt": "Thumbnail do vídeo demonstrando o projeto",
   "image-alt": "Imagem do projeto",
   "tech-logo-alt": "Logo da tecnologia",
@@ -42,7 +42,7 @@ export const projects = {
         build:
           "Um app em React Native com uma API em Java/Spring que automatiza cotações entre empresas e fornecedores, centraliza a comunicação e usa IA para sugerir preços, prazos e fornecedores.",
         outcome:
-          "2º lugar na competição anual da FIAP entre todos os desafios criados a partir do mesmo briefing.",
+          "1º lugar na competição anual da FIAP entre todos os desafios criados a partir do mesmo briefing.",
         credits: "Gustavo Sanches, Kaue Caponero, Natan Cruz, Vitor Rubim",
       },
     },

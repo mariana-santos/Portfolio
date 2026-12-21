@@ -54,7 +54,7 @@
 
 #hero .hero-heading {
     margin: 0;
-    font: 800 clamp(2.6rem, 5.2vw, 4.6rem) / 1.08 'Aleo', serif;
+    font: 800 clamp(2rem, 5.2vw, 4.6rem) / 1.08 'Aleo', serif;
     letter-spacing: -.045em;
     color: var(--text-color);
 }
@@ -800,9 +800,9 @@
 
     #hero .wrapper-pic {
         flex: 0 1 auto;
-        width: 70%;
+        width: 56%;
         margin: auto;
-        max-width: 70%;
+        max-width: 56%;
     }
 
     .hero-photo-stat-value {

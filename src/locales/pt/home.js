@@ -158,7 +158,7 @@ export const home = {
         description:
           "Com o caminho da carreira já definido, me dediquei e conquistei uma <span class=\"milestone-highlight\">bolsa de estudos 100%</span> para cursar Análise e Desenvolvimento de Sistemas na FIAP. Meu empenho e minha perseverança valeram a pena quando meu grupo foi selecionado para apresentar nosso projeto diretamente para a <span class=\"milestone-highlight\">B3</span>, a Bolsa de Valores brasileira.",
         images: {
-          award: "Comemorando no palco após ganhar o segundo lugar em uma das competições da FIAP.",
+          award: "Comemorando no palco após ganhar o primeiro lugar em uma das competições da FIAP.",
           graduation: "Dia da formatura — graduação em Análise e Desenvolvimento de Sistemas.",
           hackathon: "Concentrada programando durante um hackathon na FIAP.",
           "b3-presentation": "Apresentando nosso projeto sobre IPO diretamente para a B3, a Bolsa de Valores brasileira.",

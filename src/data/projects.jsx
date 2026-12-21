@@ -132,7 +132,6 @@ export const projects = [
     image: investium,
     imageSrcSet: investiumSet,
     relevant: true,
-    deploy: "https://investium-fiap.vercel.app/",
     github: "https://github.com/mariana-santos/repo_challenge",
     figma:
       "https://www.figma.com/design/UugKtNr32F4NW7UR14p5Ml/DEVZILLA?node-id=1-2&p=f&t=ReL7Qn4DE6Yp4J1D-0",

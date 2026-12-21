@@ -158,7 +158,7 @@ export const home = {
         description:
           "With my career path chosen, I dedicated myself and earned a <span class=\"milestone-highlight\">100% scholarship</span> to study Analysis and Systems Development at FIAP. My commitment and perseverance paid off when my group was selected to present our project directly to <span class=\"milestone-highlight\">B3</span>, the Brazilian Stock Exchange.",
         images: {
-          award: "Celebrating on stage after getting second place on one of FIAP's competitions.",
+          award: "Celebrating on stage after winning first place at one of FIAP's competitions.",
           graduation: "Graduation day — degree in Analysis and Systems Development.",
           hackathon: "Heads down coding during a FIAP hackathon.",
           "b3-presentation": "Presenting our tech project about IPOs directly to B3, the Brazilian Stock Exchange.",
