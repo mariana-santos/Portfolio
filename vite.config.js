@@ -13,7 +13,7 @@ function preloadHeroImage() {
       order: 'post',
       handler(html, { bundle }) {
         const srcSet = Object.values(bundle)
-          .map((file) => file.code?.match(/"([^"]*main-picture-[\w-]+\.webp 260w,[^"]*1000w)"/)?.[1])
+          .map((file) => file.code?.match(/"([^"]*main-picture-[\w-]+\.webp 260w,[^"]*1400w)"/)?.[1])
           .find(Boolean)
         if (!srcSet) throw new Error('preload-hero-image: hero srcset not found in the bundle')
 

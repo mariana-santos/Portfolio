@@ -1,7 +1,7 @@
 import "./style.css";
 
-import pic from "../../assets/main-picture.webp";
-import picSrcSet from "../../assets/main-picture.webp?w=260;360;480;720;1000&format=webp&quality=80&as=srcset";
+import pic from "../../assets/main-picture-hd.webp";
+import picSrcSet from "../../assets/main-picture-hd.webp?w=260;360;480;720;1000;1400&format=webp&quality=88&as=srcset";
 
 import { React, useEffect, useLayoutEffect, useRef, useState } from "react";
 
